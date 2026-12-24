@@ -11,6 +11,7 @@ for l in open('falas-20min.txt'):
     q,t=l.split(': ',1)
     if q=='CRI':
         if c!=cap: continue
+        if t not in GRITO: print('FALTA GRAVAR',t);continue
         n,(a,b)='cri1',V['cri1'][GRITO[t]]
     else: n,(a,b)=next(K[q])
     if c<cap: continue
