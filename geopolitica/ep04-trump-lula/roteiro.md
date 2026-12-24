@@ -22,7 +22,7 @@ Regra do episódio: zoar os três lados igual. Fraude só como fala deles, sempr
 | 15 | CAR | Bate e depois abraça? Safado! | |
 | 16 | POM | Corta pra 2026. Em julho, mais uma tarifa. Vinte e cinco por cento. | placa +25% |
 | 17 | CAR | Caralho, de novo?! | |
-| 18 | POM | Em agosto, cancelaram o visto da embaixadora do Brasil. Porque o Brasil tava enrolando pra aceitar o embaixador deles. | passaporte rasgado |
+| 18 | POM | Em agosto, cancelaram o visto da embaixadora do Brasil. Disseram que o Brasil tava enrolando pra aceitar o embaixador deles. O Brasil negou. | passaporte rasgado |
 | 19 | CAR | Bloqueou no zap! | |
 | 20 | CRI | BLOQUEADO! | |
 | 21 | POM | Em outubro, eleição. Lula contra Flávio Bolsonaro, filho do Jair. | urna no Brasil |
@@ -53,7 +53,7 @@ Regra do episódio: zoar os três lados igual. Fraude só como fala deles, sempr
 - Acordo de 22/12/2026: https://agenciabrasil.ebc.com.br/en/internacional/noticia/2026-12/brazil-approves-us-ambassador-countries-reach-agreement
 
 ## Cuidados
-- O Brasil negou que estivesse atrasando de propósito: disse que não há prazo e que os motivos dos EUA eram falsos. A linha 18 dá a versão americana; pôr na tela "segundo os EUA".
+- O Brasil negou que estivesse atrasando de propósito: disse que não há prazo e que os motivos dos EUA eram falsos. A linha 18 dá os dois lados.
 - TSE: resultado confirmado, testes sem irregularidades. Pôr na tela na linha 23.
 - Reconferir a tarifa de 25% no dia da gravação e da postagem.
 - Usar bandeiras, mapas e objetos, não o rosto dos políticos.
