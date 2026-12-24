@@ -1,0 +1,223 @@
+# fundo | desenho@palavra ; +junta ; T:texto grande ; P:lugar:rotulo ; S:carimbo ; = mantem o anterior ; zoom = rosto (uma linha por fala)
+br | T:DITADURA/MILITAR@ditadura
+br | arvore@Natal
+br | tio@tio
+br | placaD@direita ; +placaE@esquerda ; troca@troca
+zoom
+br | balanca@briga
+zoom
+cri
+br | S:DISCUTÍVEL@DISCUTÍVEL ; +S:FATO@FATO
+zoom
+cri
+br | T:21 ANOS@anos ; cap5@generais ; trofeu@Copa ; boleto@conta
+br | luvas@briga
+# 2
+br | T:1964@1964 ; T:1954@1954 ; palacio@palácio
+=
+br | brasilia@Brasília ; P:BRASILIA:Brasília@Brasília ; T:1961@1961 ; vassoura@vassoura
+=
+br | dinheiro@corrupção ; galo@galo
+zoom
+br | T:7 MESES@sete ; carta@renunciou ; povo@povo
+zoom
+br | brasilia@Congresso ; +S:ACEITO@aceitou
+zoom
+cri
+br | T:JOÃO GOULART/“JANGO”@João ; aviao@visita ; china@China
+=
+sul | farda@militares ; P:POA:Rio Grande do Sul@Rio ; radio@rádio ; T:QUASE/GUERRA CIVIL@guerra
+zoom
+br | faixa@presidente ; +ministro@primeiro
+br | controle@controle
+br | urnasn@plebiscito ; faixa@devolveu
+cri
+# 3
+am | guerrafria@Guerra ; P:CUBA:Cuba@Cuba ; inflacao@inflação ; greve@greve
+=
+se | comicio@comício ; P:RIO:Rio@Rio ; ancora@marinheiro ; farda@quartel
+br | fazenda@fazendeiro ; brasilia@Congresso ; tanquex@tanque
+se | marcha@Marcha ; P:SP:São Paulo@São
+se | comicio@comício ; partido@rachado
+br | zap@grupo
+cri
+am | T:VIRAR/COMUNISTA?@comunista ; livros@historiadores ; medo@medo
+am | bandeira@Estados
+am | navio@frota ; +barril@petroleiro ; +bomba@munição ; T:OPERAÇÃO/BROTHER SAM@Operação
+zoom
+se | T:31 DE MARÇO@31 ; tanque@tropas ; P:MINAS:Minas@Minas ; paz@resistir
+br | cadeira@vago
+sul | lua@madrugada ; P:POA:Porto Alegre@Porto
+zoom
+br | tanque@tropa ; +semurna@voto
+cri
+=
+br | T:1964@aconteceu
+# 4
+br | cap5@elenco
+br | gen1@Castelo ; casa@casa
+zoom
+br | crono@mandato ; T:PARTIDOS/EXTINTOS@partidos ; semurna@voto
+br | cafe@café
+br | gen2@Costa ; ai5@AI-5
+zoom
+br | hospital@derrame ; cap3@junta
+zoom
+cri
+br | gen3@Médici ; cresce@milagre ; +cadeado@repressão
+zoom
+br | gen4@Geisel ; porta@abertura
+zoom
+br | T:11 ANOS@Onze
+br | porta@portão
+br | ai5x@AI-5 ; gen5@Figueiredo ; cavalo@cavalo
+zoom
+br | gen5@saída
+br | celular@vídeo
+cri
+# 5
+br | cresce@economia ; T:10%/AO ANO@dez ; fogos@fogos
+cri
+se | ponte@Ponte ; P:RIO:Rio-Niterói@Ponte ; itaipu@Itaipu ; P:ITAIPU:Itaipu@Itaipu ; estrada@Estrada ; +telefone@telefone ; +fabrica@fábrica ; geladeira@geladeira
+br | geladeira@melhorou ; coracao@saudade
+zoom
+br | geladeira@pergunta
+=
+am | dinheiro@empréstimo ; divida@dívida
+br | cartao@cartão
+br | bolo@bolo ; fatias@fatia
+br | bolo@bolo
+br | bolo@bolo ; garfo@garfo
+br | barril@petróleo
+br | barril@petróleo ; fiado@fiado ; bum@explodiu
+br | inflacao@inflação
+br | inflacao@Caiu ; T:+ DE 200%/AO ANO@duzentos
+br | pao@pão
+br | bomba@bomba ; real@Real
+amaz | transam@Transamazônica
+amaz | transam@estrada
+br | balanca@bom
+cri
+br | cresce@Cresceu ; +boleto@conta
+# 6
+br | bola@Copa ; trofeu@Tricampeão
+cri
+br | trofeu@taça ; disco@musiquinha ; adesivo@adesivo
+br | bola@torcer
+=
+br | tesoura@censura
+br | jornal@Jornal ; +tv@novela ; +disco@música ; tesoura@cortava
+br | jornalb@buraco
+br | jornalc@Estadão ; +jornalr@Jornal
+br | bolo@bolo
+br | bolo@davam ; jornalb@aviso
+zoom
+br | disco@música ; mascara@falso ; disco@passava
+br | mascara@fake
+cri
+br | calice@Cálice
+zoom
+br | crono@Demorou
+br | jornalr@bolo
+br | seringa@meningite ; jornalb@proibiu
+zoom
+br | jornalb@imprensa
+# 7
+preto | vela@Agora
+preto | T:13 DE DEZEMBRO/DE 1968@Treze ; ai5@Ato ; brasilia@Congresso ; hcx@habeas
+preto | hc@Habeas ; grade@levada
+preto | T:TORTURA@tortura ; predio@prédio
+preto | T:OUTUBRO/DE 1975@outubro ; T:VLADIMIR/HERZOG@Vladimir ; vela@morto ; T:ERA MENTIRA@Era
+preto | catedral@culto
+preto | T:ARAGUAIA@Araguaia ; vela@executados ; cadeirav@famílias
+preto | n434@quatrocentos
+preto | T:8.350/INDÍGENAS@oito ; T:SÓ 10 POVOS/ESTUDADOS@Olhando
+preto | cadeirav@famílias
+preto | cadeirav@Tem
+cri
+# 8
+br | troca@troca
+br | placaD@direita ; banco@banco ; +bomba@bomba ; +carro@sequestro ; vela@inocente
+zoom
+cri
+br | cadeado@portas
+br | livros@historiador ; semurna@eleição ; T:REVOLUÇÃO/SOCIALISTA@revolução
+zoom
+br | livros@universidades
+cri
+br | banco@banco ; martelo@julga ; grade@pendurar
+br | trofeu@melhor
+zoom
+br | farda@militares ; vela@vítimas
+br | vela@Vítima ; +vela@coisa
+cri
+br | dinheiro@corrupção
+br | jornalb@jornal
+br | T:LUTFALLA/CAPEMI/COROA-BRASTEL@Lutfalla ; cap5@generais
+zoom
+br | porta@porta
+br | fazenda@campo ; tesoura@censura
+cri
+br | T:TODO MUNDO/ERA MONSTRO?@monstro
+br | avo@avó ; +inflacao@inflação ; +jornalb@jornal
+br | T:ENTENDER@entender ; T:IMPERDOÁVEL@imperdoável
+zoom
+# 9
+cone | P:BRASIL:Brasil@Brasil
+cone | P:PAR:Paraguai@Paraguai ; P:BOL:Bolívia@Bolívia ; P:CHILE:Chile@Chile ; P:URU:Uruguai@Uruguai ; P:ARG:Argentina@Argentina
+=
+cone | T:1975@1975 ; P:CHILE:Chile@Chile ; condor@Condor
+cone | zap@zap
+cone | lista@nomes
+zoom
+cone | P:CHILE:+ de 3 mil@Chile ; P:ARG:30 mil (entidades)@Argentina
+zoom
+cone | cadeirav@mãe
+cri
+cone | martelo@julgou ; P:ARG:Argentina@Argentina ; grade@prendeu
+# 10
+zoom
+se | fabrica@metalúrgicos ; P:SP:ABC@ABC ; anistia@Anistia ; aviao@exilados ; coracao@chorando
+=
+br | anistia@lei
+zoom
+br | balanca@preço ; T:2010@2010 ; martelo@Supremo
+cri
+se | osso@osso ; P:RIO:Riocentro@Riocentro ; microfone@show ; carrobomba@bomba
+=
+se | farda@sargento
+zoom
+se | comicio@povo ; P:SP:São Paulo@São ; T:DIRETAS/JÁ!@Diretas
+zoom
+br | T:FALTARAM/22 VOTOS@Faltaram
+zoom
+br | brasilia@colégio ; T:TANCREDO/NEVES@Tancredo ; hospital@hospital ; vela@Morreu
+zoom
+br | faixa@vice ; T:JOSÉ/SARNEY@José
+zoom
+cri
+br | constituicao@Constituição ; T:1989@89 ; urna@votou
+# 11
+br | martelo@juiz
+cri
+br | cresce@economia
+cri
+br | cartao@dívida
+cri
+br | medo@medo
+cri
+br | T:VIRAR/COMUNISTA?@comunista
+cri
+br | T:GOLPE@golpe ; T:GOLPE/CENSURA@censura ; T:GOLPE/CENSURA/TORTURA@tortura
+cri
+zoom
+cri
+br | placaD@direita ; placaE@esquerda ; balanca@Pensar
+br | microfone@xingando ; grade@prender
+br | coracao@democracia
+zoom
+cri
+br | celular@comentários
+br | tio@tio
+zoom
+cri
