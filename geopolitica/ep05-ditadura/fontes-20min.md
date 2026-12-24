@@ -1,0 +1,4 @@
+# Conferência dos fatos (versão de 20 minutos)
+Vistos em resumos de busca: renúncia de Jânio e Jango na China; plebiscito de 1963; Comício da Central e Marcha da Família; Brother Sam; 434 nomes e 8.350 indígenas (CNV); dívida de US$ 3 bi (1964) a cerca de US$ 95-100 bi (1985); crescimento perto de 10% ao ano; Riocentro 1981; sequestro de Elbrick 1969; Diretas (298 votos, faltaram 22); debate Aarão Reis x Ridenti.
+Fontes divergem: inflação do fim do regime (164% a mais de 215% em 1984).
+De memória, conferir antes de publicar: Congresso declarar a vaga com Jango em Porto Alegre; vice Pedro Aleixo impedido; frases de Figueiredo; Camões, receitas de bolo e Julinho da Adelaide; meningite; missa de Herzog; Araguaia; Condor e números de Chile e Argentina; STF e Anistia (2010); Tancredo e Sarney; escândalos de corrupção.
