@@ -1,0 +1,127 @@
+{
+ "T": {
+  "legalidade": [
+   "Leonel Brizola",
+   "Cartaz da campanha para governador do RS",
+   ""
+  ],
+  "dep15": [
+   "Tanques nas ruas",
+   "Golpe de 1964",
+   "Arquivo Nacional"
+  ],
+  "dep28": [
+   "Soldados nas ruas",
+   "Golpe de 1964",
+   "Arquivo Nacional"
+  ],
+  "itaipu": [
+   "Usina de Itaipu",
+   "Rio Paraná, Brasil e Paraguai",
+   ""
+  ],
+  "pele": [
+   "Pelé na Copa de 1970",
+   "Gol contra a Tchecoslováquia, no México",
+   ""
+  ],
+  "censura": [
+   "Parecer da Censura",
+   "Veto à música “Partido Alto”, de Chico Buarque, 1972",
+   "Arquivo Nacional"
+  ],
+  "cnv": [
+   "Comissão Nacional da Verdade",
+   "Entrega do relatório final, 2014",
+   ""
+  ],
+  "condor": [
+   "Ata da Operação Condor",
+   "Documento secreto, 28 de novembro de 1975",
+   ""
+  ],
+  "pinochet": [
+   "Augusto Pinochet",
+   "Ditador do Chile, 1973–1990",
+   ""
+  ],
+  "protesto": [
+   "Protesto por Vladimir Herzog",
+   "",
+   ""
+  ],
+  "anistia": [
+   "Campanha pela Anistia",
+   "",
+   ""
+  ],
+  "diretas1": [
+   "Diretas Já",
+   "1984",
+   ""
+  ],
+  "diretas2": [
+   "Diretas Já",
+   "1984",
+   ""
+  ],
+  "constit": [
+   "Constituição de 1988",
+   "Página de assinaturas",
+   "Arquivo Nacional"
+  ],
+  "mazzilli": [
+   "Posse de Ranieri Mazzilli",
+   "Abril de 1964",
+   ""
+  ],
+  "ai5-9": [
+   "Assinaturas do AI-5",
+   "13 de dezembro de 1968",
+   "Arquivo Nacional / domínio público"
+  ],
+  "transam": [
+   "Transamazônica",
+   "BR-230, Pará",
+   ""
+  ],
+  "livros": [
+   "Livros apreendidos",
+   "UnB, 1964",
+   "Arquivo Nacional"
+  ]
+ },
+ "EX": {
+  "censura": {
+   "y": 0.38,
+   "m": [
+    0.31,
+    0.595,
+    0.33,
+    0.065
+   ]
+  },
+  "constit": {
+   "y": 0.45
+  },
+  "ai5-9": {
+   "y": 0.22
+  },
+  "dou64": {
+   "y": 0.32,
+   "m": [
+    0.33,
+    0.462,
+    0.35,
+    0.03
+   ]
+  },
+  "pele": {
+   "fy": 0.5
+  },
+  "dep15": {
+   "fy": 1,
+   "cy": 600
+  }
+ }
+}

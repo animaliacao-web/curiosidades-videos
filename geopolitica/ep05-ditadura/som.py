@@ -17,6 +17,17 @@ for i,f in enumerate(F):
     elif i: put(fx,vento(.2),f['a']-.16,.16)
 for n,t,_ in C:
     if n!=7: put(fx,vento(.45),t-.1,.5);put(fx,bum,t+.22,.45);[put(fx,dedo(m+12,.5),t+.3+k*.11,.10) for k,m in enumerate((57,60,64,69))]
+# sons de foto (clique de camera), papel, desenho e corte
+import os
+if len(sys.argv)>4:
+    S=json.load(open(sys.argv[4]));cl=np.random.default_rng(3).standard_normal(int(.05*SR))*np.exp(-T(.05)*90)
+    for t,k in S['foto']:
+        if c7<=t<c8: continue
+        if k=='F': put(fx,cl,t,.30);put(fx,cl,t+.075,.22)
+        else: put(fx,vento(.28),t-.05,.5);put(fx,tom(90,60,.1),t+.2,.3)
+    for t in S['obj']:
+        if not c7<=t<c8: put(fx,tom(420,880,.07),t,.10)
+    for t in S['corte']: put(fx,vento(.1),t-.04,.22)
 # trilha: baixo dedilhado; tom, desenho e andamento mudam a cada capitulo; capitulo 7 fica sem trilha
 SEQ=[[45,None,48,None,52,51,48,None,43,None,47,None,50,47,45,None],[45,45,None,52,None,50,48,None,41,41,None,48,None,47,43,None],[45,None,None,48,50,None,51,52,None,None,48,None,43,None,44,None],[45,None,52,None,57,None,52,None,41,None,48,None,43,None,50,None]]
 L=[[1,0.,'']]+C
