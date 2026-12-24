@@ -46,6 +46,14 @@ function balao(f,t,box){
 const selo=(x,y,s,a,b)=>`<g transform="translate(${x} ${y}) rotate(-11) scale(${s})" filter="url(#ink)"><rect x="-230" y="-96" width="460" height="192" rx="20" fill="#fff3cf" stroke="#c4123a" stroke-width="13"/><rect x="-211" y="-77" width="422" height="154" rx="11" fill="none" stroke="#c4123a" stroke-width="5"/><text y="-28" font-size="42" fill="#c4123a">${a}</text><text y="54" font-size="${b.length>8?72:84}" fill="#c4123a">${b}</text></g>`;
 const SELO={'INVADIDO':['LITORAL','INVADIDO'],'NEGADO':['CORREDOR','NEGADO'],'DE NOVO':['CORTE DE HAIA','NEGADO'],'PRÓXIMO':['CASO','ENCERRADO']};
 // cenas: camera [x0,y0,d0, x1,y1,d1]; rotulos [texto,X,Y,h,tam,cor]; objetos [nome,bloco,palavra,x,y,escala,giro]
+// faixa do corredor: divisa real Chile-Peru (Natural Earth), deslocada 5 px para dentro do Chile e apoiada no relevo
+const FAIXA=(()=>{const V=[[636.3,1105.2],[639.8,1104.4],[647,1104.6],[651.4,1102.4],[654.8,1101.7],[657.8,1098.5],[660.4,1096],[664.2,1088.1],[663.7,1085.4],[662.4,1081.7],[660.7,1076.3],[662.5,1072.7],[668.6,1072.5],[676.5,1065.4],[680,1062]];
+  const at1=(a,q)=>{let L=0;const S=a.slice(1).map((v,i)=>Math.hypot(v[0]-a[i][0],v[1]-a[i][1])),tot=S.reduce((x,y)=>x+y);q*=tot;for(let i=0;i<S.length;i++){if(L+S[i]>=q||i==S.length-1){const z=Math.min(1,(q-L)/S[i]);return[lp(a[i][0],a[i+1][0],z),lp(a[i][1],a[i+1][1],z)]}L+=S[i]}};
+  const N=90,sm=(a,n)=>{for(let k=0;k<n;k++)a=a.map((v,i)=>i&&i<a.length-1?v.map((c,j)=>(a[i-1][j]+2*c+a[i+1][j])/4):v);return a};
+  let P=sm(Array.from({length:N+1},(_,i)=>at1(V,i/N)),6);
+  P=sm(P.map((v,i)=>{const a=P[Math.max(0,i-1)],b=P[Math.min(N,i+1)],dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy);return[v[0]-dy/l*5,v[1]+dx/l*5]}),8);
+  const H=(X,Y)=>{let q=0,n=0;for(let y=-8;y<=8;y+=4)for(let x=-8;x<=8;x+=4){const j=(Math.round(Y+y)*mw+Math.round(X+x))*4;q+=(D[j]*256+D[j+1])/65535*2;n++}return q/n};
+  return sm(P.map(v=>[...v,H(v[0],v[1])]),10)})();
 const N0=['BOLÍVIA',890,1045,.9,100,'#fff'],CO=[745,1290,.92,745,1290,.84],LB=['LITORAL',690,1345,1,70,'#fff'],CH=['CHILE',668,1500,.5,84,'#fff'];
 const C={
  dois:{cam:[820,1085,1.12,820,1085,1.05],rot:[N0]},
@@ -79,7 +87,7 @@ window.renderFrame=t=>{
   // rotulos e objetos
   let h='';
   if(c.lago){const P=[[628,948],[648,938],[668,958],[692,985],[708,1010],[700,1022],[680,1012],[660,985],[640,968]].map(v=>pr(v[0],v[1],.62));h+=`<path d="M${P.map(v=>v.join(' ')).join('L')}Z" fill="#1fa2ff" stroke="#e9fbff" stroke-width="10" stroke-linejoin="round"/>`;const a=pr(lp(650,690,cl(u/5)),lp(955,1000,cl(u/5)),.66);h+=cart(a[0],a[1]+Math.sin(t*6)*4,.95,1,Math.sin(t*4)*6)+obj.barco+'</g>'}
-  if(c.cor){const A=pr(638,1101,.3),B=pr(676,1062,.75),k=c.cor==2?1:io((t-f.blocos[1][3].s)/.6);if(k>0){const X=lp(A[0],B[0],k),Y=lp(A[1],B[1],k);h+=`<path d="M${A}L${X} ${Y}" stroke="#2b0412" stroke-width="50" stroke-linecap="round"/><path d="M${A}L${X} ${Y}" stroke="#ffc400" stroke-width="32" stroke-linecap="round"/><path d="M${A}L${X} ${Y}" stroke="#fff" stroke-width="6" stroke-dasharray="22 18"/>`;h+=`<text class="t" x="${A[0]-60}" y="${A[1]+95}" font-size="54" stroke-width="12" fill="#ffc400">CORREDOR (1975)</text>`}}
+  if(c.cor){const k=c.cor==2?1:io((t-f.blocos[1][3].s)/.9);if(k>0){const Q=FAIXA.map(v=>pr(v[0],v[1],v[2]+.03)),A=Q[0],n=k*(Q.length-1),q=Math.floor(n),L=Q.slice(0,q+1);if(q<Q.length-1)L.push([lp(Q[q][0],Q[q+1][0],n-q),lp(Q[q][1],Q[q+1][1],n-q)]);const dd='M'+L.map(v=>v[0].toFixed(1)+' '+v[1].toFixed(1)).join('L');h+=[['#2b0412',44,''],['#ffc400',28,''],['#fff',6,'stroke-dasharray="20 15"']].map(([co,l,e])=>`<path d="${dd}" fill="none" stroke="${co}" stroke-width="${l}" stroke-linecap="${e?'butt':'round'}" stroke-linejoin="round" ${e}/>`).join('');h+=`<text class="t" x="${A[0]-60}" y="${A[1]+95}" font-size="54" stroke-width="12" fill="#ffc400">CORREDOR (1975)</text>`}}
   for(const [s,X,Y,hh,fs,co] of c.rot||[]){const a=pr(X,Y,hh),k=i==0?pop((t-1.45)/.25):pop((u-.05)/.2);if(k>0)h+=`<g transform="translate(${a[0]} ${a[1]}) scale(${k})"><text class="t" font-size="${fs}" stroke-width="${fs*.2}" fill="${co}" filter="url(#s)">${s}</text></g>`}
   if(c.num&&t>f.blocos[0][2].s){const k=pop((t-f.blocos[0][2].s-.1)/.25),n=Math.round(5000*io((t-f.blocos[0][2].s)/.9)/10)*10;h+=`<g transform="translate(290 1440) scale(${k})"><text class="t" font-size="130" stroke-width="28" fill="#ffc400">${n.toLocaleString('pt-BR')}</text><text class="t" y="70" font-size="42" stroke-width="12" fill="#fff">MARINHEIROS (APROX.)</text></g>`}
   if(c.apx)h+='<text class="t" x="40" y="170" text-anchor="start" font-size="32" stroke-width="8" fill="#fff3cf">fronteiras antigas aproximadas</text>';
