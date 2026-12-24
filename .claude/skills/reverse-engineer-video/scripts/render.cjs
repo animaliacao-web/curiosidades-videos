@@ -66,7 +66,7 @@ async function render(opts) {
   const { src, start = 0, end, fps = 30, out, audio, gpu = false, onProgress = () => {} } = opts;
   const workers = Math.max(1, opts.workers || 2);
   const N = Math.round((end - start) * fps), per = Math.ceil(N / workers);
-  const dir = path.join(path.dirname(path.resolve(out)), `.frames_${start}_${end}_${fps}`); fs.mkdirSync(dir, { recursive: true });
+  const dir = path.join(path.dirname(path.resolve(out)), `.frames_${path.basename(out)}_${(opts.size || ["auto"]).join("x")}_${start}_${end}_${fps}`); fs.mkdirSync(dir, { recursive: true });
   const srv = await staticServer(src), port = srv.address().port; let done = 0;
   try {
     let size = opts.size;
