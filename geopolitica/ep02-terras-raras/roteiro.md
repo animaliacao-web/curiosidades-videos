@@ -12,7 +12,7 @@ Abertura na tela: **O BRASIL TÁ RICO?!**
 | CARAMELO | E isso serve pra quê? | close |
 | POMBO | Pra fazer ímã. Vai em celular, carro elétrico, turbina e até míssil. | ícones pipocando |
 | CARAMELO | Míssil?! Quero! | close |
-| POMBO | Calma. No ano passado, a China produziu umas duzentas e setenta mil toneladas. | barra gigante subindo na China |
+| POMBO | Calma. Em 2025, a China produziu umas duzentas e setenta mil toneladas. | barra gigante subindo na China |
 | CARAMELO | E a gente? | close |
 | POMBO | Duas mil. | barrinha minúscula no Brasil |
 | CARIMBO | VERGONHA! | carimbada |
@@ -54,5 +54,4 @@ Abertura na tela: **O BRASIL TÁ RICO?!**
 - Não citar o tamanho da reserva em toneladas: há fontes com 21 milhões e outras com 11 milhões.
 - Não usar o "contrato de dez anos com a China": só uma fonte cita, e outras apontam o contrato de 15 anos com os EUA.
 - "o que eles não querem pagar mais caro" é interpretação do Pombo, não declaração oficial.
-- "No ano passado" = 2025; se postar em 2027, trocar por "em 2025".
 - Na tela: "Dados de 24/12/2026".
