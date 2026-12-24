@@ -4,7 +4,7 @@ mascaras.png: R=Brasil, G=Goias, B=Estados Unidos (parte continental)."""
 import json,math,sys
 import numpy as np
 from PIL import Image,ImageDraw,ImageFilter
-T,G,B,O=sys.argv[1:5]; X0,Y0,NX,NY,Z=4,10,10,12,5; W,H=NX*256,NY*256
+T,G,B,O=sys.argv[1:5]; X0,Y0,NX,NY,Z=1,2,14,20,5; W,H=NX*256,NY*256  # norte completo: Canada, Alasca e Groenlandia
 e=np.zeros((H,W),np.float32)
 for i in range(NX):
     for j in range(NY):
@@ -13,7 +13,7 @@ for i in range(NX):
 def px(lon,lat):
     n=2**Z; s=math.radians(max(-85,min(85,lat)))
     return ((lon+180)/360*n-X0)*256,((1-math.asinh(math.tan(s))/math.pi)/2*n-Y0)*256
-C={'Brazil':'#1fae4b','United States of America':'#3f7fe8','Canada':'#e2304f','Mexico':'#ff9a1f','Bolivia':'#ff7a3d','Chile':'#e8407a','Peru':'#ffb020','Argentina':'#4aa8f0','Paraguay':'#9a55e0','Uruguay':'#ff8fc0','Ecuador':'#ff9a1f','Colombia':'#e8407a','Venezuela':'#9a55e0','Guyana':'#ff8fc0','Suriname':'#ff7a3d','France':'#4aa8f0','Cuba':'#ff9a1f'}
+C={'Brazil':'#1fae4b','United States of America':'#3f7fe8','Canada':'#e2304f','Mexico':'#ff9a1f','Bolivia':'#ff7a3d','Chile':'#e8407a','Peru':'#ffb020','Argentina':'#4aa8f0','Paraguay':'#9a55e0','Uruguay':'#ff8fc0','Ecuador':'#ff9a1f','Colombia':'#e8407a','Venezuela':'#9a55e0','Guyana':'#ff8fc0','Suriname':'#ff7a3d','France':'#4aa8f0','Cuba':'#ff9a1f','Greenland':'#dfeef7','Iceland':'#9a55e0'}
 S=1.5; col=Image.new('RGBA',(int(W*S),int(H*S)),(92,13,38,0)); d=ImageDraw.Draw(col)
 M={k:Image.new('L',(W,H),0) for k in('base','Brazil','GO','United States of America')}; D={k:ImageDraw.Draw(v) for k,v in M.items()}; lines=[]
 for f in json.load(open(G))['features']:
