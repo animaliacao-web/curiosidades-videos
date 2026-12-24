@@ -1,5 +1,5 @@
 <!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:L;src:url(fonts/lilita-one-latin-400-normal.woff2)}
-html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#7d0a33;font-family:L}#w{position:absolute;width:1920px;height:1080px}canvas,svg{position:absolute;left:0;top:0}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#7d0a33;font-family:L}#w{position:absolute;width:1080px;height:1920px}canvas,svg{position:absolute;left:0;top:0}
 .t{paint-order:stroke;stroke:#2b0412;stroke-linejoin:round}</style>
 <script type="importmap">{"imports":{"three":"/three/build/three.module.js"}}</script></head><body><div id="w"></div>
 <script type="module">
@@ -10,7 +10,7 @@ const [hi,ci,mi,rot]=await Promise.all([img('relevo.png'),img('cores.png'),img('
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lp=(a,b,k)=>a+(b-a)*k,io=x=>{x=cl(x);return x*x*(3-2*x)},pop=x=>{x=cl(x);const c=2.2;return x==0?0:1+(c+1)*(x-1)**3+c*(x-1)**2};
 const shk=(t,t0,a)=>t<t0?[0,0]:[a*Math.exp(-(t-t0)*7)*Math.sin((t-t0)*95),a*Math.exp(-(t-t0)*7)*Math.cos((t-t0)*80)];
 // ---- mapa
-const w=document.getElementById('w'),R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(1920,1080);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;w.append(R.domElement);
+const w=document.getElementById('w'),R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(1080,1920);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;w.append(R.domElement);
 const px=i=>{const c=document.createElement('canvas');c.width=i.width;c.height=i.height;const g=c.getContext('2d');g.drawImage(i,0,0);return g.getImageData(0,0,c.width,c.height).data};
 const D=px(hi),M=px(mi),mw=1792,mh=2048,W=17.92,H=20.48,nx=597,ny=682;
 const geo=new THREE.PlaneGeometry(W,H,nx,ny).rotateX(-Math.PI/2),p=geo.attributes.position,h0=new Float32Array(p.count),mb=h0.slice(),ml=h0.slice();
@@ -25,9 +25,9 @@ for(let k=0;k<70;k++){q.strokeStyle=k%5?'rgba(255,120,150,.20)':'rgba(255,196,0,
 const sea=new THREE.Mesh(new THREE.PlaneGeometry(40,40),new THREE.MeshStandardMaterial({map:T(wc,1),roughness:1}));sea.rotation.x=-Math.PI/2;sea.position.y=-.004;sea.receiveShadow=true;sc.add(sea);
 sc.add(new THREE.HemisphereLight('#fff1dc','#7a1236',1.5));const at=(X,Y,h=0)=>new THREE.Vector3(X/100-W/2,h,Y/100-H/2);
 const C0=at(820,1130),sun=new THREE.DirectionalLight('#fff0cc',3.4);sun.position.copy(C0).add(new THREE.Vector3(-9,8,-7));sun.target.position.copy(C0);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-10,right:10,top:10,bottom:-10,far:40});sun.shadow.bias=-.0008;sun.shadow.normalBias=.03;sc.add(sun,sun.target);
-const cam=new THREE.PerspectiveCamera(32,16/9,.1,200),view=(X,Y,d)=>{const c=at(X,Y);cam.position.copy(c).add(new THREE.Vector3(0,11.5*d,7.2*d));cam.lookAt(c);cam.updateMatrixWorld()},pr=(X,Y,h)=>{const v=at(X,Y,h).project(cam);return[(v.x+1)*960,(1-v.y)*540]};
+const cam=new THREE.PerspectiveCamera(36,9/16,.1,200),view=(X,Y,d)=>{d*=1.3;const c=at(X,Y+12*d);cam.position.copy(c).add(new THREE.Vector3(0,11.5*d,7.2*d));cam.lookAt(c);cam.updateMatrixWorld()},pr=(X,Y,h)=>{const v=at(X,Y,h).project(cam);return[(v.x+1)*540,(1-v.y)*960]};
 // ---- camada 2D
-w.insertAdjacentHTML('beforeend',`<svg width="1920" height="1080" viewBox="0 0 1920 1080" text-anchor="middle">${defs}
+w.insertAdjacentHTML('beforeend',`<svg width="1080" height="1920" viewBox="0 0 1080 1920" text-anchor="middle">${defs}
 <g id="mapa"></g><g id="barco" style="display:none"><g stroke="#2b0412" stroke-width="7" stroke-linejoin="round"><path d="M-55 0H55L36 32H-38Z" fill="#fff"/><path d="M0-4V-74L44-14Z" fill="#ffc400"/><path d="M-8-4V-60L-40-14Z" fill="#2f7d4b"/></g></g>
 <g id="car" filter="url(#s)" stroke="#2b0412" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">${caramelo}</g><g id="pom" filter="url(#s)" stroke="#2b0412" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">${pombo}</g>
 <g id="car2"></g><g id="selo"></g><g id="cri" filter="url(#s)" stroke="#2b0412" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">${carimbo}</g><g id="bal"></g></svg>`);
@@ -46,22 +46,22 @@ function balao(f,t,box){
 const selo=(x,y,s,a,b)=>`<g transform="translate(${x} ${y}) rotate(-11) scale(${s})" filter="url(#ink)"><rect x="-230" y="-96" width="460" height="192" rx="20" fill="#fff3cf" stroke="#c4123a" stroke-width="13"/><rect x="-211" y="-77" width="422" height="154" rx="11" fill="none" stroke="#c4123a" stroke-width="5"/><text y="-28" font-size="42" fill="#c4123a">${a}</text><text y="54" font-size="${b.length>8?72:84}" fill="#c4123a">${b}</text></g>`;
 const SELO={'INVADIDO':['LITORAL','INVADIDO'],'NEGADO':['CORREDOR','NEGADO'],'DE NOVO':['CORTE DE HAIA','NEGADO'],'PRÓXIMO':['CASO','ENCERRADO']};
 // cenas: camera [x0,y0,d0, x1,y1,d1]; rotulos [texto,X,Y,h,tam,cor]; objetos [nome,bloco,palavra,x,y,escala,giro]
-const N0=['BOLÍVIA',890,1045,.9,88,'#fff'],CO=[660,1290,.92,690,1290,.85],LB=['LITORAL',668,1345,1,58,'#fff'],CH=['CHILE',655,1530,.5,80,'#fff'];
+const N0=['BOLÍVIA',890,1045,.9,100,'#fff'],CO=[745,1290,.92,745,1290,.84],LB=['LITORAL',690,1345,1,70,'#fff'],CH=['CHILE',668,1500,.5,84,'#fff'];
 const C={
- dois:{cam:[820,1085,1.12,820,1085,1.07],rot:[N0]},
- marujos:{cam:[760,1060,1.15,760,1050,1.05],rot:[['BOLÍVIA',890,1080,.9,80,'#fff']],obj:[['marujos',0,2,420,540,1.15,-6]],num:1},
- lago:{cam:[650,962,.5,660,962,.42],rot:[['LAGO TITICACA',632,1022,.8,66,'#fff']],lago:1},
- moeda:{cam:[700,1130,1,700,1130,.92],obj:[['moeda',1,3,520,640,1.45,-8]]},
- antes:{cam:CO,lit:1,rot:[LB,CH],obj:[['coco',1,3,330,620,1.15,-5]],apx:1},
- riqueza:{cam:CO,lit:1,rot:[LB,CH],obj:[['coco',0,0,190,400,.75,-8],['adubo',1,1,300,680,1.05,-5],['tnt',2,2,640,560,1.05,6]],apx:1},
- imposto:{cam:CO,lit:1,rot:[LB,CH],obj:[['fabrica',0,1,330,520,1.2,-3],['mais10',1,4,360,800,1.15,-5]],apx:1},
- leilao:{cam:CO,lit:1,rot:[LB,CH],obj:[['leilao',1,3,360,600,1.25,-4]],apx:1},
- peru:{cam:[660,900,1.05,680,960,.98],rot:[['PERU',480,800,.6,96,'#fff'],['BOLÍVIA',890,1010,.9,72,'#fff'],['CHILE',660,1330,.5,64,'#fff']],obj:[['briga',1,1,330,760,1.15,-8]]},
- tratado:{cam:CO,rot:[['LITORAL',668,1345,.6,58,'#fff'],CH],obj:[['tratado',0,1,340,600,1.35,-5]]},
- corredor:{cam:[640,1110,.62,650,1090,.5],rot:[['PERU',585,1035,.5,64,'#fff'],['BOLÍVIA',745,1100,.9,60,'#fff'],['CHILE',668,1190,.5,54,'#fff']],cor:1},
- naotopou:{cam:[650,1090,.5,640,1070,.46],rot:[['PERU',585,1035,.5,72,'#fff'],['BOLÍVIA',745,1100,.9,60,'#fff'],['CHILE',668,1180,.5,54,'#fff']],cor:2,obj:[['xis',1,3,0,0,.9,0]]},
- haia:{cam:[760,1130,1.05,760,1130,.98],obj:[['haia',0,5,480,640,1.5,-3]],rot:[]},
- diadomar:{cam:[820,1085,1.1,760,1110,1],rot:[['BOLÍVIA',890,1045,.9,80,'#fff']],obj:[['calendario',1,2,430,640,1.35,-5]]},
+ dois:{cam:[820,1085,1.12,820,1085,1.05],rot:[N0]},
+ marujos:{cam:[830,1060,1.1,830,1060,1.02],rot:[N0],obj:[['marujos',0,2,285,1190,1.05,-6]],num:1},
+ lago:{cam:[655,975,.55,665,975,.47],rot:[['LAGO TITICACA',640,1040,.8,78,'#fff']],lago:1},
+ moeda:{cam:[800,1080,1.05,800,1080,.97],obj:[['moeda',1,3,290,1300,1.35,-8]]},
+ antes:{cam:CO,lit:1,rot:[LB],obj:[['coco',1,3,270,1330,1.25,-5]],apx:1},
+ riqueza:{cam:CO,lit:1,rot:[LB],obj:[['coco',0,0,165,1110,.75,-8],['adubo',1,1,200,1430,1,-5],['tnt',2,2,440,1240,.95,6]],apx:1},
+ imposto:{cam:CO,lit:1,rot:[LB],obj:[['fabrica',0,1,260,1250,1,-3],['mais10',1,4,290,1470,1.15,-5]],apx:1},
+ leilao:{cam:CO,lit:1,rot:[LB],obj:[['leilao',1,3,285,1300,1.2,-4]],apx:1},
+ peru:{cam:[690,960,1.1,710,990,1.02],rot:[['PERU',520,870,.6,96,'#fff'],['BOLÍVIA',880,1030,.9,84,'#fff'],['CHILE',668,1215,.5,70,'#fff']],obj:[['briga',1,1,235,1420,1.1,-8]]},
+ tratado:{cam:CO,rot:[['LITORAL',690,1345,.6,70,'#ffc400']],obj:[['tratado',0,1,275,1300,1.25,-5]]},
+ corredor:{cam:[660,1100,.64,665,1095,.54],rot:[['PERU',590,1030,.5,84,'#fff'],['BOLÍVIA',750,1080,.9,76,'#fff'],['CHILE',672,1200,.5,68,'#fff']],cor:1},
+ naotopou:{cam:[665,1095,.54,660,1085,.48],rot:[['PERU',590,1030,.5,96,'#fff'],['BOLÍVIA',750,1080,.9,76,'#fff'],['CHILE',672,1190,.5,68,'#fff']],cor:2,obj:[['xis',1,3,0,0,1.1,0]]},
+ haia:{cam:[820,1100,1.08,820,1100,1],obj:[['haia',0,5,300,1300,1.3,-3]],rot:[]},
+ diadomar:{cam:[830,1085,1.1,810,1100,1],rot:[N0],obj:[['calendario',1,2,280,1300,1.3,-5]]},
  solo:{},queda:{}};
 let ult='dois';for(const f of rot.falas){if(f.q=='cri')f.fundo=ult;else if(f.m!='solo')ult=f.m}
 const LUGAR={INVADIDO:[655,1330],NEGADO:[655,1090],'DE NOVO':[640,1200],'PRÓXIMO':[655,1330]};
@@ -70,9 +70,9 @@ window.renderFrame=t=>{
   const en=f.env[Math.floor((t-f.a)*30)]||0,bc=t<f.a?0:en,fa=n=>q==n?bc:0;
   // camera e relevo
   const hist=cri?f.m=='INVADIDO':c.lit||solo&&i>=11&&i<20,SL=f.a-.03,cai=cri&&f.m=='INVADIDO'?io((t-SL-.05)/.55):0;
-  if(i==0){const k=io(t/1);view(lp(700,820,k),lp(1160,1085,k),lp(1.4,1.12,k))}
-  else if(solo)view(q=='pom'?700:980,1130,.88-.05*pr1);
-  else if(cri){const L=LUGAR[f.m];f.m=='NEGADO'?view(720,1110,lp(.7,.64,io(u))):view(800,1130,lp(1.04,.96,io(u)))}
+  if(i==0){const k=io(t/1);view(lp(780,820,k),lp(1130,1085,k),lp(1.3,1.12,k))}
+  else if(solo)view(q=='pom'?760:880,1120,.95-.06*pr1);
+  else if(cri){const L=LUGAR[f.m];f.m=='NEGADO'?view(700,1110,lp(.78,.72,io(u))):view(800,1130,lp(1.08,1,io(u)))}
   else{const k=io(pr1),m=c.cam;view(lp(m[0],m[3],k),lp(m[1],m[4],k),lp(m[2],m[5],k))}
   relevo(i==0?pop((t-.2)/.6):1,hist?1-cai:0);U.uO.value=hist&&cai<1?1:0;U.uW.value=1-lp(1415,1305,cai)/2048;
   R.render(sc,cam);
@@ -80,30 +80,31 @@ window.renderFrame=t=>{
   let h='';
   if(c.lago){const P=[[628,948],[648,938],[668,958],[692,985],[708,1010],[700,1022],[680,1012],[660,985],[640,968]].map(v=>pr(v[0],v[1],.62));h+=`<path d="M${P.map(v=>v.join(' ')).join('L')}Z" fill="#1fa2ff" stroke="#e9fbff" stroke-width="10" stroke-linejoin="round"/>`;const a=pr(lp(650,690,cl(u/5)),lp(955,1000,cl(u/5)),.66);h+=cart(a[0],a[1]+Math.sin(t*6)*4,.95,1,Math.sin(t*4)*6)+obj.barco+'</g>'}
   if(c.cor){const A=pr(638,1101,.3),B=pr(676,1062,.75),k=c.cor==2?1:io((t-f.blocos[1][3].s)/.6);if(k>0){const X=lp(A[0],B[0],k),Y=lp(A[1],B[1],k);h+=`<path d="M${A}L${X} ${Y}" stroke="#2b0412" stroke-width="50" stroke-linecap="round"/><path d="M${A}L${X} ${Y}" stroke="#ffc400" stroke-width="32" stroke-linecap="round"/><path d="M${A}L${X} ${Y}" stroke="#fff" stroke-width="6" stroke-dasharray="22 18"/>`;h+=`<text class="t" x="${A[0]-60}" y="${A[1]+95}" font-size="54" stroke-width="12" fill="#ffc400">CORREDOR (1975)</text>`}}
-  for(const [s,X,Y,hh,fs,co] of c.rot||[]){const a=pr(X,Y,hh),k=i==0?pop((t-.6)/.25):pop((u-.05)/.2);if(k>0)h+=`<g transform="translate(${a[0]} ${a[1]}) scale(${k})"><text class="t" font-size="${fs}" stroke-width="${fs*.2}" fill="${co}" filter="url(#s)">${s}</text></g>`}
-  if(c.num&&t>f.blocos[0][2].s){const k=pop((t-f.blocos[0][2].s-.1)/.25),n=Math.round(5000*io((t-f.blocos[0][2].s)/.9)/10)*10;h+=`<g transform="translate(420 800) scale(${k})"><text class="t" font-size="130" stroke-width="28" fill="#ffc400">${n.toLocaleString('pt-BR')}</text><text class="t" y="70" font-size="52" stroke-width="14" fill="#fff">MARINHEIROS (APROX.)</text></g>`}
-  if(c.apx)h+='<text class="t" x="24" y="1056" text-anchor="start" font-size="26" stroke-width="7" fill="#fff3cf">fronteiras antigas aproximadas</text>';
+  for(const [s,X,Y,hh,fs,co] of c.rot||[]){const a=pr(X,Y,hh),k=i==0?pop((t-1.45)/.25):pop((u-.05)/.2);if(k>0)h+=`<g transform="translate(${a[0]} ${a[1]}) scale(${k})"><text class="t" font-size="${fs}" stroke-width="${fs*.2}" fill="${co}" filter="url(#s)">${s}</text></g>`}
+  if(c.num&&t>f.blocos[0][2].s){const k=pop((t-f.blocos[0][2].s-.1)/.25),n=Math.round(5000*io((t-f.blocos[0][2].s)/.9)/10)*10;h+=`<g transform="translate(290 1440) scale(${k})"><text class="t" font-size="130" stroke-width="28" fill="#ffc400">${n.toLocaleString('pt-BR')}</text><text class="t" y="70" font-size="42" stroke-width="12" fill="#fff">MARINHEIROS (APROX.)</text></g>`}
+  if(c.apx)h+='<text class="t" x="40" y="170" text-anchor="start" font-size="32" stroke-width="8" fill="#fff3cf">fronteiras antigas aproximadas</text>';
   for(const [n,b,w0,x,y,s,g] of c.obj||[]){let X=x,Y=y;if(n=='xis')[X,Y]=pr(652,1086,.6);const w1=f.blocos[b][w0].s,k=pop((t-w1)/.24);h+=k>0?cart(X,Y+Math.sin(t*3+x)*6,s,k,g+Math.sin(t*2.3+x)*2.5)+obj[n]+'</g>':''}
-  if(solo&&f.blocos[0][0].w=='Cocô'){const k=t-f.blocos[0][2].s;if(k>0)h+=cart(1330,700,.95,pop(k/.2),k*14)+obj.bum+'</g>'}
-  if(i==0){const k=cl((t-1.6)/1.9),a=pr(lp(430,628,k*k),1295,.12);if(t>1.6)h+=cart(a[0],a[1]+Math.sin(t*9)*4,1,1,Math.sin(t*7)*6)+obj.barco+'</g>'}
+  if(solo&&f.blocos[0][0].w=='Cocô'){const k=t-f.blocos[0][2].s;if(k>0)h+=cart(800,820,.85,pop(k/.2),k*14)+obj.bum+'</g>'}
+  if(i==0){const k=cl((t-1.6)/1.9),a=pr(lp(470,632,k*k),1175,.12);if(t>1.6)h+=cart(a[0],a[1]+Math.sin(t*9)*4,1,1,Math.sin(t*7)*6)+obj.barco+'</g>'}
+  if(i==0&&t<1.6){const g=(s,y,fs,c,a)=>{const k=pop((t-a)/.2)*(1-io((t-1.42)/.15));return k>0?`<g transform="translate(540 ${y}) rotate(-4) scale(${k})"><text class="t" font-size="${fs}" stroke-width="${fs*.2}" fill="${c}" filter="url(#s)">${s}</text></g>`:''};h+=g('MARINHA',745,200,'#fff',-.2)+g('SEM MAR?!',950,180,'#ffc400',.12)}
   $('#mapa').innerHTML=h;
   // personagens
   const ent=pop(u/.2),re=Math.sin(t*3.2)*.012,pu=cri&&t>SL?Math.max(0,Math.sin((t-SL)/.42*Math.PI))*(t<SL+.42?110:0):0,susto=q=='car'&&/susto|CENTAVOS/.test(JSON.stringify(f.blocos));
   const vc=solo?q=='car':(md=='dois'||cri),vp=solo?q=='pom':true;E.car.style.display=vc?'':'none';E.pom.style.display=vp?'':'none';
-  if(solo)tf(E.car,560+(susto?Math.sin(t*70)*7:0),800-fa('car')*30-(susto?Math.max(0,Math.sin(u/.35*Math.PI))*(u<.35?90:0):0),lp(1.5,1.68,ent),Math.sin(t*5)*2.5,1-re,1+re);
-  else tf(E.car,250,835-fa('car')*34-pu+(i==0?lp(520,0,pop((t-.1)/.3)):0),q=='car'?1.02:.94,q=='car'?Math.sin(t*7)*4:-3,1-re,1+re);
-  if(solo)tf(E.pom,1390,775-fa('pom')*8,lp(1.5,1.66,ent),0,-1-re,1-re);
-  else tf(E.pom,1670,840-fa('pom')*9-pu*.8+(i==0?lp(520,0,pop((t-.35)/.35)):0),q=='pom'?1.04:.94,cri&&t>SL?7:0,-1-re,1-re);
+  if(solo)tf(E.car,500+(susto?Math.sin(t*70)*7:0),1400-fa('car')*36-(susto?Math.max(0,Math.sin(u/.35*Math.PI))*(u<.35?90:0):0),lp(1.85,2.08,ent),Math.sin(t*5)*2.5,1-re,1+re);
+  else tf(E.car,cri?230:265,(cri?1700:1590)-fa('car')*34-pu+(i==0?lp(520,0,pop((t-.1)/.3)):0),q=='car'?1.18:1.05,q=='car'?Math.sin(t*7)*4:-3,1-re,1+re);
+  if(solo)tf(E.pom,560,1380-fa('pom')*10,lp(1.75,1.95,ent),0,-1-re,1-re);
+  else tf(E.pom,cri?860:810,(cri?1700:1590)-fa('pom')*9-pu*.8+(i==0?lp(520,0,pop((t-.35)/.35)):0),q=='pom'?1.15:1.02,cri&&t>SL?7:0,-1-re,1-re);
   $('.rabo',E.car).setAttribute('transform',`rotate(${Math.sin(t*(q=='car'?20:9))*14} 112 130)`);
   $('.boca',E.car).setAttribute('transform',`translate(0 -6) scale(1 ${.68+fa('car')*.95}) translate(0 6)`);
   const ol=q=='car'?(susto?[Math.sin(t*40)*4,-3]:[Math.sin(t*2.4)*6,0]):[13,2];$('.pup',E.car).setAttribute('transform',`translate(${ol[0]} ${ol[1]})`);
   $('.bico',E.pom).setAttribute('transform',`rotate(${fa('pom')*28} 92 -106)`);
   E.cri.style.display=cri&&t>SL-.27?'':'none';
-  if(cri){const k=cl((t-SL+.27)/.27),am=t>SL?Math.exp(-(t-SL)*9)*Math.cos((t-SL)*28)*.3:-.12,d=t-SL-.45,x=1010+150*io(d/.3);tf(E.cri,x,lp(-420,740,k*k)-(d>0&&d<.3?Math.sin(d/.3*Math.PI)*120:0)-fa('cri')*12,1.1,Math.sin(t*13)*3*bc,1+am,1-am)}
+  if(cri){const k=cl((t-SL+.27)/.27),am=t>SL?Math.exp(-(t-SL)*9)*Math.cos((t-SL)*28)*.3:-.12,d=t-SL-.45,x=540;tf(E.cri,x,lp(-420,1110,k*k)-(d>0&&d<.3?Math.sin(d/.3*Math.PI)*60:0)-fa('cri')*14,1.2,Math.sin(t*13)*3*bc,1+am,1-am)}
   $('.boca',E.cri).setAttribute('transform',`scale(1 ${.5+fa('cri')*.75})`);
-  let sl='';if(cri&&t>SL){sl=selo(690,760,1.12*lp(1.5,1,io((t-SL)/.1)),...SELO[f.m])}$('#selo').innerHTML=sl;
+  let sl='';if(cri&&t>SL){sl=selo(540,690,1.6*lp(1.5,1,io((t-SL)/.1)),...SELO[f.m])}$('#selo').innerHTML=sl;
   // balao
-  const B=solo?(q=='pom'?{x:560,y:300,larg:800,fs:100,cauda:[230,430,110]}:{x:1330,y:290,larg:860,fs:98,cauda:[-270,-440,110]}):cri?{x:1160,y:190,larg:1000,fs:f.m=='DE NOVO'?84:116,cauda:[0,0,70]}:md=='dois'?{x:590,y:200,larg:880,fs:80,cauda:[-210,-290,120]}:{x:1180,y:165,larg:1080,fs:72,cauda:[330,440,95]};
+  const B=solo?{x:540,y:430,larg:860,fs:108,cauda:q=='pom'?[40,10,130]:[-60,-30,130]}:cri?{x:540,y:350,larg:880,fs:f.m=='DE NOVO'?96:140,cauda:[0,0,60]}:md=='dois'?{x:530,y:400,larg:860,fs:92,cauda:[-200,-250,130]}:{x:540,y:370,larg:880,fs:82,cauda:[260,300,115]};
   $('#bal').innerHTML=balao(f,t,B);
   const s1=cri?shk(t,SL,26):susto?shk(t,f.a,14):[0,0],z=1+(i&&u<.16?.035*(1-u/.16):0)+Math.max(Math.abs(s1[0]),Math.abs(s1[1]))*.0022;w.style.transform=`translate(${s1[0]}px,${s1[1]}px) scale(${z})`;
 };window.READY=true;
