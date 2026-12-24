@@ -50,7 +50,7 @@ window.renderFrame=t=>{
   // desenhos
   let h='',vis=[],pin=[];for(const e of EV){if(e.t>t)break;if(e.zera)vis=[];else if(e.mais)vis.push(e);else vis=[e]}for(const e of PN){if(e.t>t)break;if(e.zera)pin=[];else{pin=pin.filter(p=>p.k!=e.k);pin.push(e)}}
   // foto ou documento real em tela cheia
-  const fo=zoom?null:[...vis].reverse().find(e=>/^[FD]:/.test(e.a)),ft=$('#ft');ft.style.display=fo?'':'none';if(fo)$('#esc').style.display='none';let tarja='';
+  vis=vis.filter(e=>!/^[FD]:/.test(e.a)||!F.some(g=>(g.q=='cri'||g.z)&&g.a>e.t&&g.a<=t));const fo=zoom||cri?null:[...vis].reverse().find(e=>/^[FD]:/.test(e.a)),ft=$('#ft');ft.style.display=fo?'':'none';if(fo)$('#esc').style.display='none';let tarja='';
   if(fo){vis=vis.filter(e=>e.t>fo.t);pin=[];const[tp,k]=fo.a.split(':'),I=FT[k],v=t-fo.t,nx=EV.find(e=>e.t>fo.t&&!e.mais),du=Math.max(3,Math.min(14,(nx?nx.t:t+3)-fo.t)),p=cl(v/du),fd=q7?io(v/.6):io(v/.12);
     if(ft.dataset.k!=k){ft.dataset.k=k;$('#fs').src=FI[k].src;$('#fb').src=FI[k+'-b'].src}
     const ar=I.w/I.h,B=$('#fb').style,G=$('#fs').style,M=$('#mk').style;B.left='-60px';B.top='-34px';B.width='2040px';B.height='1148px';B.objectFit='cover';ft.style.opacity=q7?fd:1;M.display='none';
