@@ -10,11 +10,6 @@
    "Golpe de 1964",
    "Arquivo Nacional"
   ],
-  "dep28": [
-   "Soldados nas ruas",
-   "Golpe de 1964",
-   "Arquivo Nacional"
-  ],
   "itaipu": [
    "Usina de Itaipu",
    "Rio Paraná, Brasil e Paraguai",
@@ -45,14 +40,9 @@
    "Ditador do Chile, 1973–1990",
    ""
   ],
-  "protesto": [
-   "Protesto por Vladimir Herzog",
-   "",
-   ""
-  ],
   "anistia": [
-   "Campanha pela Anistia",
-   "",
+   "Leonel Brizola",
+   "Com o broche “Anistia ampla”",
    ""
   ],
   "diretas1": [
@@ -81,13 +71,18 @@
    "Arquivo Nacional / domínio público"
   ],
   "transam": [
-   "Transamazônica",
-   "BR-230, Pará",
+   "Transamazônica hoje",
+   "BR-230 em Vitória do Xingu, Pará",
    ""
   ],
   "livros": [
    "Livros apreendidos",
    "UnB, 1964",
+   "Arquivo Nacional"
+  ],
+  "queluz": [
+   "Tropas em Queluz (SP)",
+   "Golpe de 1964",
    "Arquivo Nacional"
   ]
  },

@@ -52,7 +52,7 @@ zoom
 br | F:tanques@tropa ; semurna@voto
 cri
 br | D:dou64@revolução
-br | F:dep28|T:1964@aconteceu
+br | F:queluz|T:1964@aconteceu
 # 4
 br | cap5@elenco
 br | F:castelo|gen1@Castelo ; casa@casa
@@ -95,7 +95,7 @@ br | inflacao@Caiu ; T:+ DE 200%/AO ANO@duzentos
 br | pao@pão
 br | bomba@bomba ; real@Real
 amaz | transam@Transamazônica
-amaz | F:transam|transam@estrada
+amaz | F:transam|transam@estrada ; transam@trecho
 br | balanca@bom
 cri
 br | cresce@Cresceu ; +boleto@conta
@@ -128,7 +128,7 @@ preto | T:13 DE DEZEMBRO/DE 1968@Treze ; D:ai5-1@Ato ; brasilia@Congresso ; D:ai
 preto | hc@Habeas ; grade@levada
 preto | T:TORTURA@tortura ; predio@prédio
 preto | T:OUTUBRO/DE 1975@outubro ; F:herzog@Vladimir ; vela@morto ; T:ERA MENTIRA@Era
-preto | F:protesto|catedral@culto
+preto | catedral@culto
 preto | T:ARAGUAIA@Araguaia ; vela@executados ; cadeirav@famílias
 preto | F:cnv|vela@Comissão ; n434@quatrocentos
 preto | T:8.350/INDÍGENAS@oito ; T:SÓ 10 POVOS/ESTUDADOS@Olhando
