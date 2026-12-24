@@ -23,7 +23,7 @@ F.forEach((f,i)=>{const l=L[i];f.z=l=='zoom';const [b,p]=l.split(' | ');if(f.cap
   f.bg=bg});
 const w=document.getElementById('w'),B=document.getElementById('bg');
 // cortes: um novo enquadramento a cada pedaco de fala (minimo .85 s)
-F.forEach((f,i)=>{f.k=[f.a-.1];if(f.cap!=7&&f.q!='cri')for(const l of f.l){if(l[0].s-.06-f.k.at(-1)>.85)f.k.push(l[0].s-.06)}});
+F.forEach((f,i)=>{f.k=[f.a-.1];if(f.cap!=7&&f.q!='cri')for(const o of f.w){const h=o.s-.06-f.k.at(-1),ini=f.l.some(l=>l[0]==o);if(h>.85&&ini||h>1.35&&o.w.length>3)f.k.push(o.s-.06)}});
 window.SONS={foto:EV.filter(e=>/^[FD]:/.test(e.a||'')).map(e=>[e.t,e.a[0]]),obj:EV.filter(e=>e.a&&!/^[FD]:/.test(e.a)).map(e=>e.t),corte:F.flatMap(f=>f.cap==7?[]:f.k.slice(1))};
 w.insertAdjacentHTML('beforeend',`<svg width="1920" height="1080" viewBox="0 0 1920 1080" text-anchor="middle">${defs}<defs><radialGradient id="lz"><stop offset="0" stop-color="#5b3a1a"/><stop offset=".45" stop-color="#24121a"/><stop offset="1" stop-color="#0c0609"/></radialGradient><radialGradient id="vg" r=".75"><stop offset=".55" stop-color="#2b0412" stop-opacity="0"/><stop offset="1" stop-color="#2b0412" stop-opacity=".6"/></radialGradient></defs>
 <rect id="vin" width="1920" height="1080" fill="url(#vg)"/><rect id="esc" width="1920" height="1080" fill="url(#lz)"/><g id="cena"><g id="raio"></g><g id="obj"></g>
