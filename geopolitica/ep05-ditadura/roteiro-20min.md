@@ -452,7 +452,7 @@ Conta usada: 1,68 crédito por letra, a média medida no episódio 4. É estimat
 
 **POMBO:** Você pode ser de direita e condenar a ditadura. Pode ser de esquerda e condenar a luta armada. Pensar dá trabalho, mas é de graça.
 
-**CARAMELO:** E sabe qual é o melhor? A gente passou vinte minutos xingando presidente, general e guerrilheiro, e ninguém veio prender a gente.
+**CARAMELO:** E sabe qual é o melhor? A gente xingando presidente, general e guerrilheiro, e ninguém veio prender a gente.
 
 **POMBO:** Isso se chama democracia, Caramelo.
 

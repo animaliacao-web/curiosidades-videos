@@ -12,6 +12,8 @@ for l in open('falas-20min.txt'):
     q,t=l.split(': ',1)
     n,(a,b)=('cri5',V['cri5'][0]) if t=='PRÓXIMO!' else ('cri4',V['cri4'][R4[t]]) if q=='CRI' and t in R4 else ('cri1',V['cri1'][GRITO[t]]) if q=='CRI' else next(K[q])
     F.append(dict(cap=c,tit=tit,q=q.lower(),t=t,n=n,x=[a,b]))
+for f in F:
+    if f['t'].startswith('E sabe qual'): f['n'],f['x']='ajuste1',[.05,6.1]  # sem 'passou vinte minutos'
 assert all(next(k,None) is None for k in K.values()),'sobrou audio'
 def le(f):
     a,b=f['x'];g=-22 if f['t']=='Fato.' else -16
