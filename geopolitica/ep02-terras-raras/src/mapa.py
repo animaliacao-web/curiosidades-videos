@@ -13,7 +13,7 @@ for i in range(NX):
 def px(lon,lat):
     n=2**Z; s=math.radians(max(-85,min(85,lat)))
     return ((lon+180)/360*n-X0)*256,((1-math.asinh(math.tan(s))/math.pi)/2*n-Y0)*256
-C={'Brazil':'#ffc400','United States of America':'#3f7fe8','Canada':'#e2304f','Mexico':'#43b649','Bolivia':'#ff7a3d','Chile':'#e8407a','Peru':'#12b8a6','Argentina':'#4aa8f0','Paraguay':'#9a55e0','Uruguay':'#ff8fc0','Ecuador':'#ff9a1f','Colombia':'#e8407a','Venezuela':'#9a55e0','Guyana':'#43b649','Suriname':'#ff7a3d','France':'#4aa8f0','Cuba':'#ff9a1f'}
+C={'Brazil':'#1fae4b','United States of America':'#3f7fe8','Canada':'#e2304f','Mexico':'#ff9a1f','Bolivia':'#ff7a3d','Chile':'#e8407a','Peru':'#ffb020','Argentina':'#4aa8f0','Paraguay':'#9a55e0','Uruguay':'#ff8fc0','Ecuador':'#ff9a1f','Colombia':'#e8407a','Venezuela':'#9a55e0','Guyana':'#ff8fc0','Suriname':'#ff7a3d','France':'#4aa8f0','Cuba':'#ff9a1f'}
 S=1.5; col=Image.new('RGBA',(int(W*S),int(H*S)),(92,13,38,0)); d=ImageDraw.Draw(col)
 M={k:Image.new('L',(W,H),0) for k in('base','Brazil','GO','United States of America')}; D={k:ImageDraw.Draw(v) for k,v in M.items()}; lines=[]
 for f in json.load(open(G))['features']:
