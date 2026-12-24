@@ -1,0 +1,40 @@
+# arquivo | cena | pausa antes | texto ( / troca o balao) | inicio de cada palavra no audio + fim
+car1|abre|0|Tropa! / Fofoca internacional! / O Trump tá namorando!|.073 .72 1.28 2.48 2.64 2.96 3.16 3.82
+pom1|dip|.3|Não é namoro, Caramelo. / É diplomacia.|.08 .28 .48 .88 1.84 1.92 2.75
+car1|solo|.2|E tem diferença?|5.25 5.52 5.68 6.43
+pom1|t50|.3|Hoje, pouca. / Em 2025, o Trump botou 50% de tarifa em vários produtos do Brasil.|4.046 4.48 5.427 5.52 6.72 6.8 7.12 7.56 8.48 8.68 9.08 9.24 9.6 10.04 10.12 10.8
+car1|solo|.15|P#RRA! Por quê?|7.806 8.4 8.64 9.07
+pom1|julg|.25|Em parte, porque o amigo dele, / Jair Bolsonaro, tava sendo julgado.|11.44 11.8 12.267 12.44 12.56 12.88 13.28 13.56 14.24 14.48 14.72 15.5
+car1|solo|.25|Então quem pagou o pato foi o café?|10.24 10.64 10.88 11.12 11.32 11.68 11.84 12.04 12.9
+pom1|cafe|.3|O café e a carne.|16.08 16.24 16.8 16.92 17.04 17.9
+cri1|CIUMENTO|.4|CIUMENTO!|.224 1.05
+pom1|onu|.35|Aí, em setembro, ele cruzou com o Lula na ONU. / Os dois se abraçaram.|18.24 18.747 18.92 19.52 19.72 20.08 20.2 20.32 20.64 20.8 21.52 21.72 21.88 22 22.98
+car1|solo|.12|Se abraçaram?!|13.747 13.84 14.78
+pom1|quim|.25|39 segundos. / O Trump disse que rolou uma química excelente.|23.587 24.24 25.2 25.28 25.6 25.84 26 26.28 26.44 27.12 28.05
+car1|solo|.2|Eu já casei com menos!|15.92 16.08 16.24 16.56 16.88 17.34
+pom1|disc|.3|E o Lula tinha acabado de meter o pau nas tarifas, no discurso.|28.309 28.36 28.48 28.8 29.04 29.56 29.68 30 30.16 30.4 30.6 31.173 31.32 32.25
+car1|solo|.2|Bate e depois abraça? / Safado!|18.56 18.907 18.96 19.36 20.32 21.31
+pom1|t25|.35|Corta pra 2026. / Em julho, mais uma tarifa. / 25%.|32.32 32.64 32.76 34.08 34.28 34.88 35.2 35.4 36.08 37.36
+car1|solo|.1|C#RALHO, de novo?!|22.613 23.2 23.36 23.9
+pom2|visto|.3|Em agosto, cancelaram o visto / da embaixadora do Brasil. / Disseram que o Brasil tava enrolando / pra aceitar o embaixador deles. / O Brasil negou.|.137 .28 1.12 1.68 1.8 2.12 2.2 2.76 2.88 3.84 4.12 4.2 4.28 4.56 4.76 5.36 5.52 5.787 5.84 6.4 7.16 7.24 7.52 8.6
+car1|solo|.2|Bloqueou no zap!|25.04 25.52 25.68 26.3
+cri1|BLOQUEADO|.35|BLOQUEADO!|2.7 3.58
+pom2|eleicao|.35|Em outubro, eleição. / Lula contra Flávio Bolsonaro, filho do Jair.|9.68 9.84 10.68 11.64 12 12.4 12.76 13.6 13.8 13.88 14.9
+car2|solo|.15|E quem ganhou?|.064 .16 .48 .92
+pom2|placar|.3|O Lula. / O Trump disse que parecia fraudada. / Sem mostrar prova.|15.52 15.64 16.44 16.56 16.96 17.2 17.36 17.76 18.72 18.96 19.36 20.42
+car2|solo|.2|E o Flávio?|2.464 2.52 2.64 3.1
+pom2|flavio|.25|Disse que ganhou. / Também sem prova.|20.88 21.12 21.28 22.08 22.4 22.64 23.6
+car2|solo|.2|Então eu também ganhei!|4.4 4.8 4.92 5.44 5.98
+pom2|solo|.3|Você nem era candidato.|23.68 24 24.24 24.4 25.68
+car2|solo|.2|E o Trump vai fazer o quê?|7.104 7.2 7.44 7.68 7.84 8.04 8.16 8.46
+pom2|governa|.25|Perguntaram. / Ele respondeu: eu não governo o Brasil.|25.76 26.8 26.96 27.76 27.92 28.08 28.507 28.56 29.76
+car2|solo|.2|Ué, então larga o osso!|9.68 10 10.4 10.72 10.88 11.34
+pom2|gosta|.3|E em dezembro falou que gosta do Lula.|29.835 29.92 30.08 30.72 30.96 31.2 31.6 31.76 32.8
+car2|solo|.1|P#TA QUE PARIU, decide!|12.56 12.96 13.2 13.68 14.51
+pom2|pazes|.35|Aí, dia 22, as pazes. / O Brasil aceita o embaixador, / e eles devolvem o visto.|32.88 33.44 33.6 34.56 34.72 35.48 35.56 35.96 36.28 36.36 37.08 37.16 37.44 37.8 37.88 38.8
+car2|solo|.2|E a tarifa?|15.6 15.68 15.84 16.55
+pom2|depois|.35|Essa ficou pra depois.|38.88 39.28 39.52 39.68 40.38
+car2|solo|.2|Voltaram, / mas ele não devolveu o dinheiro!|17.44 18.16 18.44 18.6 18.8 19.173 19.28 19.82
+cri1|TÓXICO|.4|TÓXICO!|5.107 5.92
+car2|fim|.35|Atualiza o status: / é complicado.|21.04 21.48 22.04 22.64 22.8 23.5
+cri0|PRÓXIMO|.45|PRÓXIMO!|8.133 8.82
