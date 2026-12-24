@@ -31,8 +31,9 @@ for a in t['arcs']:
     for q in a: x+=q[0]; y+=q[1]; o.append((x*k['scale'][0]+k['translate'][0],y*k['scale'][1]+k['translate'][1]))
     arcs.append(o)
 gm=[q for q in t['objects']['bra']['geometries'] if q['properties'].get('name')=='Goiás'][0]
-go=[]
-for p in (gm['arcs'] if gm['type']=='MultiPolygon' else [gm['arcs']]):
+df=[q for q in t['objects']['bra']['geometries'] if q.get('id')=='BR.DF' or q['properties'].get('name')=='Distrito Federal'][0]
+go=[]  # o Distrito Federal entra junto, senao abre um buraco no bloco de Goias
+for p in [p for g in(gm,df) for p in (g['arcs'] if g['type']=='MultiPolygon' else [g['arcs']])]:
     o=[]
     for i in p[0]: o+=arcs[i] if i>=0 else arcs[~i][::-1]
     r=[px(*q) for q in o]; D['GO'].polygon(r,fill=255); go.append([(x*S,y*S) for x,y in r])
@@ -45,7 +46,11 @@ for _ in range(2):
     for ax in(0,1): em=(np.roll(em,1,ax)+2*em+np.roll(em,-1,ax))/4
 h=(np.clip(bs+(em/6500)**.55*.95,0,2)/2*65535).astype(np.uint16)
 Image.fromarray(np.dstack([h>>8,h&255,h*0]).astype(np.uint8)).save(f'{O}/relevo.png'); col.save(f'{O}/cores.png')
+M['GO']=M['GO'].filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(5)).filter(ImageFilter.GaussianBlur(3)).point(lambda v:255 if v>127 else 0)
 f=lambda q:np.asarray(M[q].filter(ImageFilter.GaussianBlur(1.2)))
 Image.fromarray(np.dstack([f('Brazil'),f('GO'),f('United States of America')])).save(f'{O}/mascaras.png')
 for q in((-52,-10),(-48.22,-13.53),(-98,39),(-49.5,-16)): print(q,px(*q))
 print(W,H)
+# contorno.png: distancia (px*8) para dentro da borda, usada para a linha branca de Brasil, Goias e EUA
+from scipy.ndimage import distance_transform_edt as dt
+Image.fromarray(np.dstack([np.clip(dt(np.asarray(M[q])>0)*8,0,255) for q in('Brazil','GO','United States of America')]).astype(np.uint8)).save(f'{O}/contorno.png')
