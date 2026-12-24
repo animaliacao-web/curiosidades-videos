@@ -255,7 +255,7 @@ Conta usada: 1,68 crédito por letra, a média medida no episódio 4. É estimat
 
 **CARAMELO:** Mas pera. Se era só música e bolo, dava pra levar na brincadeira.
 
-**POMBO:** Não era só isso. Nos anos 70, teve um surto grave de meningite, e o governo segurou a informação.
+**POMBO:** Não era só isso. Nos anos 70, teve uma epidemia de meningite, e a censura proibiu jornal de publicar os números.
 
 **CARAMELO:** Esconderam uma doença?
 
@@ -274,7 +274,7 @@ Conta usada: 1,68 crédito por letra, a média medida no episódio 4. É estimat
 
 **POMBO:** Em outubro de 1975, o jornalista Vladimir Herzog se apresentou pra depor em São Paulo. Saiu de lá morto. Disseram que foi suicídio. Era mentira.
 
-**POMBO:** Milhares de pessoas foram à missa dele na Catedral da Sé. Um padre, um rabino e um pastor, juntos, com a polícia em volta.
+**POMBO:** Milhares de pessoas foram ao culto em memória dele, na Catedral da Sé. Um cardeal, um rabino e um pastor, juntos.
 
 **POMBO:** Na região do Araguaia, o Exército cercou um grupo de guerrilheiros. Muitos foram executados depois de presos. A maioria das famílias nunca recebeu um corpo.
 
@@ -325,7 +325,7 @@ Conta usada: 1,68 crédito por letra, a média medida no episódio 4. É estimat
 
 **CARAMELO:** Com jornal censurado, quem é que ia contar?!
 
-**POMBO:** E, mesmo assim, vazaram vários escândalos.
+**POMBO:** E, mesmo assim, estouraram escândalos: Lutfalla, Capemi, Coroa-Brastel. Mas é justo dizer: denúncia direta contra os generais presidentes, não apareceu.
 
 **CARAMELO:** Imagina o que não vazou!
 
@@ -352,7 +352,7 @@ Conta usada: 1,68 crédito por letra, a média medida no episódio 4. É estimat
 
 **CARAMELO:** O mapa inteiro de farda!
 
-**POMBO:** E elas trabalhavam juntas. Em 1975, nasceu no Chile a Operação Condor. Os países trocavam informação e caçavam opositores do outro lado da fronteira.
+**POMBO:** E elas trabalhavam juntas. Em 1975, nasceu no Chile a Operação Condor. Os países trocavam informação e caçavam opositores do outro lado da fronteira. O Brasil entrou depois.
 
 **CARAMELO:** Um grupo de zap de ditador!
 
@@ -403,19 +403,19 @@ Conta usada: 1,68 crédito por letra, a média medida no episódio 4. É estimat
 
 **CARAMELO:** Vinte e dois?! Que ódio!
 
-**POMBO:** Em janeiro de 85, o Congresso escolheu Tancredo Neves. Na véspera da posse, ele foi parar no hospital. Morreu em abril, sem assumir.
+**POMBO:** Em janeiro de 85, um colégio eleitoral escolheu Tancredo Neves. Na véspera da posse, ele foi parar no hospital. Morreu em abril, sem assumir.
 
 **CARAMELO:** Esse roteirista é maluco!
+
+
+# ⛔ ATÉ AQUI GASTOU 10.000 CRÉDITOS (cerca de 9882)
+# ▶ PARTE 3
 
 **POMBO:** Assumiu o vice, José Sarney, que tinha sido do partido dos militares.
 
 **CARAMELO:** Não! Mentira!
 
 **CARIMBO:** FATO!
-
-
-# ⛔ ATÉ AQUI GASTOU 10.000 CRÉDITOS (cerca de 9778)
-# ▶ PARTE 3
 
 **POMBO:** Em 88, veio a Constituição nova. E, em 89, o brasileiro votou pra presidente pela primeira vez em vinte e nove anos.
 
@@ -469,4 +469,4 @@ Conta usada: 1,68 crédito por letra, a média medida no episódio 4. É estimat
 **CARIMBO:** PRÓXIMO!
 
 
-# ⛔ FIM DO ROTEIRO. A PARTE 3 GASTOU CERCA DE 1377 CRÉDITOS
+# ⛔ FIM DO ROTEIRO. A PARTE 3 GASTOU CERCA DE 1523 CRÉDITOS
