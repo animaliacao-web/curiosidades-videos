@@ -138,7 +138,7 @@ CRI: Fato.
 # CAPÍTULO 8: TROCA DE LADO
 CAR: Agora troca. Eu sou a esquerda.
 POM: E eu, a direita. Então me responde: e a luta armada? Teve assalto a banco, teve bomba, teve sequestro de embaixador. Teve gente inocente que morreu.
-CAR: É... teve.
+CAR: Teve, sim.
 CRI: FATO!
 CAR: Mas foi reação à ditadura! Fecharam todas as portas!
 POM: Em parte. Só que tem historiador que diz que vários desses grupos não queriam eleição. Queriam uma revolução socialista.
@@ -150,7 +150,7 @@ POM: Boa, Caramelo. Esse é o melhor argumento do vídeo.
 CAR: Eu pensei sozinho!
 POM: Tem mais um. Dizem que os militares também foram atacados, e que ninguém lembra das vítimas deles.
 CAR: Então lembra! Vítima é vítima! Só que uma coisa não apaga a outra!
-CRI: BOA!
+CRI: MUITO BEM!
 POM: Próximo. Dizem que naquele tempo não tinha corrupção.
 CAR: Com jornal censurado, quem é que ia contar?!
 POM: E, mesmo assim, estouraram escândalos: Lutfalla, Capemi, Coroa-Brastel. Mas é justo dizer: denúncia direta contra os generais presidentes, não apareceu.

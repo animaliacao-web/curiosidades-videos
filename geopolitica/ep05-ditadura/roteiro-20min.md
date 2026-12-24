@@ -295,7 +295,7 @@ Conta usada: 1,68 crédito por letra, a média medida no episódio 4. É estimat
 
 **POMBO:** E eu, a direita. Então me responde: e a luta armada? Teve assalto a banco, teve bomba, teve sequestro de embaixador. Teve gente inocente que morreu.
 
-**CARAMELO:** É... teve.
+**CARAMELO:** Teve, sim.
 
 **CARIMBO:** FATO!
 
@@ -319,7 +319,7 @@ Conta usada: 1,68 crédito por letra, a média medida no episódio 4. É estimat
 
 **CARAMELO:** Então lembra! Vítima é vítima! Só que uma coisa não apaga a outra!
 
-**CARIMBO:** BOA!
+**CARIMBO:** MUITO BEM!
 
 **POMBO:** Próximo. Dizem que naquele tempo não tinha corrupção.
 
@@ -408,7 +408,7 @@ Conta usada: 1,68 crédito por letra, a média medida no episódio 4. É estimat
 **CARAMELO:** Esse roteirista é maluco!
 
 
-# ⛔ ATÉ AQUI GASTOU 10.000 CRÉDITOS (cerca de 9882)
+# ⛔ ATÉ AQUI GASTOU 10.000 CRÉDITOS (cerca de 9892)
 # ▶ PARTE 3
 
 **POMBO:** Assumiu o vice, José Sarney, que tinha sido do partido dos militares.
