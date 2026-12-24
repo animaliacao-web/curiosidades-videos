@@ -1,4 +1,4 @@
-# Episódio 2: O servidor de mentira
+# Episódio 3: O servidor de mentira
 
 Formato: Shorts 1080x1920, cerca de 2 min. Notícia em andamento: apurado em 24/12/2026, **conferir de novo no dia de postar**.
 Abertura na tela: **CHIP DE MENTIRA?!**
