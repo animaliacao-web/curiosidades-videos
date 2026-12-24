@@ -6,7 +6,7 @@ D=sys.argv[1];O='src/fotos'
 AN='Arquivo Nacional';GB='Governo do Brasil';DP=' / domínio público'
 # chave: (nome na tarja, cargo, credito)
 T={'getulio':('Getúlio Vargas','Presidente, 1930–45 e 1951–54',GB+DP),'jk':('Juscelino Kubitschek','Presidente, 1956–1961',GB+DP),'janio':('Jânio Quadros','Presidente em 1961',GB+DP),'jango':('João Goulart','Presidente, 1961–1964',GB+DP),
-'brizola':('Leonel Brizola','Governador do Rio Grande do Sul',''),'legalidade':('Campanha da Legalidade','Porto Alegre, 1961',''),'castelo':('Castelo Branco','Presidente, 1964–1967',GB+DP),'costa':('Costa e Silva','Presidente, 1967–1969',GB+DP),'medici':('Emílio Médici','Presidente, 1969–1974',GB+DP),'geisel':('Ernesto Geisel','Presidente, 1974–1979',GB+DP),'figueiredo':('João Figueiredo','Presidente, 1979–1985',GB+DP),
+'castelo':('Castelo Branco','Presidente, 1964–1967',GB+DP),'costa':('Costa e Silva','Presidente, 1967–1969',GB+DP),'medici':('Emílio Médici','Presidente, 1969–1974',GB+DP),'geisel':('Ernesto Geisel','Presidente, 1974–1979',GB+DP),'figueiredo':('João Figueiredo','Presidente, 1979–1985',GB+DP),
 'herzog':('Vladimir Herzog','Jornalista, 1937–1975','Comissão da Verdade de SP / CC BY 4.0'),'tancredo':('Tancredo Neves','Eleito em janeiro de 1985',''),'sarney':('José Sarney','Presidente, 1985–1990',''),
 'tanques':('Brasília, abril de 1964','Tanque em frente ao Congresso Nacional','Arquivo Público do DF, via Agência Senado'+DP),'ai5-1':('','',AN+DP),'dou64':('','','Diário Oficial, 9 de abril de 1964'+DP)}
 EX={'tanques':dict(fy=.95,cy=560),'ai5-1':dict(y=.139,m=[.23,.127,.64,.022])}
