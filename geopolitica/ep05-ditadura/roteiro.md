@@ -60,9 +60,10 @@ POM: E eu, a direita. Então responde: e a luta armada? Teve assalto a banco, bo
 CAR: É... teve.
 CRI: FATO!
 CAR: Mas foi reação à ditadura!
-POM: Uma parte foi. Só que vários desses grupos não queriam eleição. Queriam outra ditadura, a deles.
-CAR: Ah, merda. Isso é verdade?
-CRI: FATO!
+POM: Uma parte foi. Só que tem historiador que diz que vários desses grupos queriam revolução socialista, não eleição.
+CAR: Ah, merda. E os outros historiadores?
+POM: Dizem que era resistência, sim.
+CRI: DISCUTÍVEL!
 CAR: Mas pera! Crime de guerrilheiro, a lei prende e julga. O Estado não pode torturar!
 POM: Boa, Caramelo. Esse é o melhor argumento do vídeo.
 CAR: Eu pensei sozinho!
@@ -95,6 +96,6 @@ CAR: Agora briga aí nos comentários. Com educação, caralho!
 CRI: PRÓXIMO!
 
 ## Conferir antes de gravar
-Pesquisado (resumos de busca): 434 nomes e 377 agentes (CNV); dívida de US$ 3,28 bi em 1967 a US$ 12,57 bi em 1973; crescimento perto de 10% ao ano; Gini de 50 (1960) a 62 (1977); Brother Sam cancelada em 2/4/1964.
-Ainda de memória, falta fonte: dívida acima de US$ 90 bi e inflação acima de 200% em 1985; frase sobre objetivos da luta armada; mortes causadas por grupos armados (não achei fonte segura para um número, por isso não há número); datas de 1961 a 1989.
+Pesquisado (resumos de busca): 434 nomes e 377 agentes (CNV); dívida de US$ 3,28 bi em 1967 a US$ 12,57 bi em 1973; crescimento perto de 10% ao ano; Gini de 50 (1960) a 62 (1977); Brother Sam cancelada em 2/4/1964; objetivos da luta armada são debate aberto (Aarão Reis x Ridenti).
+Ainda de memória, falta fonte: dívida acima de US$ 90 bi em 1985; inflação de 1985 (só achei "mais de 200% ao ano" a partir de 1983, Simonsen); mortes causadas por grupos armados (não achei fonte segura para um número, por isso não há número); datas de 1961 a 1989.
 Imagens: mapas, objetos e silhuetas. Nenhuma foto ou encenação de vítima. No capítulo 4, tela escura e nomes/números em texto.
