@@ -123,7 +123,7 @@ br | seringa@meningite ; jornalb@proibiu
 zoom
 br | jornalb@imprensa
 # 7
-preto | vela@Agora
+preto | F:i_vela@Agora
 preto | T:13 DE DEZEMBRO/DE 1968@Treze ; D:ai5-1@Ato ; brasilia@Congresso ; D:ai5-9|hcx@políticos ; hcx@habeas
 preto | hc@Habeas ; F:r_m10@levada
 preto | T:TORTURA@tortura ; F:r_pe@prédio
@@ -145,7 +145,7 @@ br | livros@historiador ; semurna@eleição ; T:REVOLUÇÃO/SOCIALISTA@revoluç�
 zoom
 br | F:r_m627@universidades
 cri
-br | banco@banco ; martelo@julga ; grade@pendurar
+br | banco@banco ; F:i_martelo~A LEI PRENDE/E *JULGA*@julga ; grade@pendurar
 br | trofeu@melhor
 zoom
 br | F:r_dep26@militares ; vela@vítimas
@@ -198,7 +198,7 @@ zoom
 cri
 br | D:constit|constituicao@Constituição ; T:1989@89 ; urna@votou
 # 11
-br | martelo@juiz
+br | F:i_martelo~QUEM *GANHOU*?@juiz
 cri
 br | F:r_ponte2@economia
 cri

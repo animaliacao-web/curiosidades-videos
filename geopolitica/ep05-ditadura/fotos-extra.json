@@ -444,6 +444,16 @@
    "LEGENDA PROVISÓRIA",
    "em checagem",
    "crédito em checagem"
+  ],
+  "i_vela": [
+   "",
+   "em checagem",
+   "crédito em checagem"
+  ],
+  "i_martelo": [
+   "",
+   "em checagem",
+   "crédito em checagem"
   ]
  },
  "EX": {
@@ -568,6 +578,12 @@
   "r_trans3": {
    "fy": 1,
    "cy": 640
+  },
+  "i_vela": {
+   "il": 1
+  },
+  "i_martelo": {
+   "il": 1
   }
  }
 }

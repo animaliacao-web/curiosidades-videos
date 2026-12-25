@@ -763,5 +763,21 @@
 "nome": "LEGENDA PROVISÓRIA",
 "sub": "em checagem",
 "cred": "Foto: crédito em checagem"
+},
+"i_vela": {
+"w": 960,
+"h": 1280,
+"nome": "",
+"sub": "em checagem",
+"cred": "Imagem: crédito em checagem",
+"il": 1
+},
+"i_martelo": {
+"w": 960,
+"h": 960,
+"nome": "",
+"sub": "em checagem",
+"cred": "Imagem: crédito em checagem",
+"il": 1
 }
 }
