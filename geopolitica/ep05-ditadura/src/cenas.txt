@@ -187,11 +187,11 @@ se | osso@osso ; F:r_rioc@Riocentro ; microfone@show ; carrobomba@bomba
 =
 se | farda@sargento
 zoom
-se | F:r_dir4@povo ; F:diretas1@milhão ; F:r_socr@Diretas
+se | F:diretas2@povo ; F:diretas1@milhão ; F:r_socr@Diretas
 zoom
 br | T:FALTARAM/22 VOTOS@Faltaram
 zoom
-br | F:r_dir6@colégio ; F:tancredo@Tancredo ; F:i_leito2~INTERNADO NA *VÉSPERA*@hospital ; vela@Morreu
+br | F:r_dir4@colégio ; F:tancredo@Tancredo ; F:i_leito2~INTERNADO NA *VÉSPERA*@hospital ; vela@Morreu
 zoom
 br | faixa@vice ; F:sarney|T:JOSÉ/SARNEY@José
 zoom
