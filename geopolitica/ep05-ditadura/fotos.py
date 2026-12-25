@@ -20,5 +20,5 @@ for k,(n,s,c) in T.items():
     if w<900: i=i.resize((900,round(h*900/w)),Image.LANCZOS)
     i.thumbnail((2000,2600));i.save(f'{O}/{k}.jpg',quality=90)
     b=ImageOps.fit(i,(480,270)).filter(ImageFilter.GaussianBlur(9)).point(lambda v:v*.55);b.save(f'{O}/{k}-b.jpg',quality=80)
-    R[k]=dict(w=i.width,h=i.height,nome=n,sub=s,cred=('Foto: ' if n else 'Documento: ')+c,**EX.get(k,{}))
+    R[k]=dict(w=i.width,h=i.height,nome=n,sub=s,cred=('Imagem: ' if EX.get(k,{}).get('il') else 'Foto: ' if n else 'Documento: ')+c,**EX.get(k,{}))
 json.dump(R,open('src/fotos.json','w'),ensure_ascii=False,indent=0);print(len(R),'prontas')
