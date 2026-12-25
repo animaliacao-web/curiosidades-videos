@@ -1,6 +1,6 @@
 # fundo | desenho@palavra ; +junta ; T:texto grande ; P:lugar:rotulo ; S:carimbo ; = mantem o anterior ; zoom = rosto (uma linha por fala)
 br | T:DITADURA/MILITAR@ditadura
-br | arvore@Natal
+br | F:i_natal2~FELIZ *NATAL*, FAMÍLIA@Natal
 br | tio@tio
 br | placaD@direita ; +placaE@esquerda ; troca@troca
 zoom
@@ -10,61 +10,61 @@ cri
 br | S:DISCUTÍVEL@DISCUTÍVEL ; +S:FATO@FATO
 zoom
 cri
-br | T:21 ANOS@anos ; cap5@generais ; trofeu@Copa ; boleto@conta
+br | T:21 ANOS@anos ; cap5@generais ; F:r_copa1@Copa ; F:i_cartao~E A *CONTA*?@conta
 br | luvas@briga
 # 2
-br | T:1964@1964 ; T:1954@1954 ; F:getulio|palacio@Getúlio ; palacio@palácio
+br | T:1964@1964 ; T:1954@1954 ; F:getulio@Getúlio ; F:r_catete@palácio
 =
-br | F:jk@Juscelino ; brasilia@Brasília ; P:BRASILIA:Brasília@Brasília ; F:janio|T:1961@Jânio ; vassoura@vassoura
+br | F:jk@Juscelino ; F:r_bsb1@Brasília ; F:janio@Jânio ; F:i_vassoura~A *VASSOURA* DO JÂNIO@vassoura
 =
-br | dinheiro@corrupção ; galo@galo
+br | dinheiro@corrupção ; F:i_galo~BRIGA DE GALO:/*PROIBIDA*@galo
 zoom
-br | T:7 MESES@sete ; F:janio|carta@renunciou ; povo@povo
+br | T:7 MESES@sete ; F:janio@renunciou ; povo@povo
 zoom
 br | brasilia@Congresso ; +S:ACEITO@aceitou
 zoom
 cri
 br | F:jango@João ; aviao@visita ; china@China
 =
-sul | farda@militares ; F:legalidade|T:LEONEL/BRIZOLA@Leonel ; P:POA:Rio Grande do Sul@Rio ; radio@rádio ; T:QUASE/GUERRA CIVIL@guerra
+sul | farda@militares ; F:legalidade@Leonel ; F:i_radio~CHAMOU O POVO/PELO *RÁDIO*@rádio ; F:r_legal2@guerra
 zoom
-br | F:jango@Jango ; faixa@presidente ; +ministro@primeiro
-br | controle@controle
-br | urnasn@plebiscito ; faixa@devolveu
+br | F:r_trio@Jango ; ministro@primeiro
+br | F:i_controle~CONTROLE *DESLIGADO*@controle
+br | urnasn@plebiscito ; F:r_jangobriz@devolveu
 cri
 # 3
-am | guerrafria@Guerra ; P:CUBA:Cuba@Cuba ; inflacao@inflação ; greve@greve
+am | F:r_muro3@Guerra ; F:r_fidel1@Cuba ; inflacao@inflação ; greve@greve
 =
-se | comicio@comício ; P:RIO:Rio@Rio ; ancora@marinheiro ; farda@quartel
-br | fazenda@fazendeiro ; brasilia@Congresso ; tanquex@tanque
-se | marcha@Marcha ; P:SP:São Paulo@São
-se | comicio@comício ; partido@rachado
+se | comicio@comício ; P:RIO:Rio@Rio ; ancora@marinheiro ; F:r_dep22@quartel
+br | F:i_fazenda2~RICO E *FAZENDEIRO*@fazendeiro ; brasilia@Congresso ; F:dep15@tanque
+se | F:r_marcha2@Marcha ; F:r_marcha@São
+se | comicio@comício ; F:r_brizmanif@rachado
 br | zap@grupo
 cri
-am | T:VIRAR/COMUNISTA?@comunista ; livros@historiadores ; medo@medo
+am | T:VIRAR/COMUNISTA?@comunista ; livros@historiadores ; F:r_marcha2@medo
 am | bandeira@Estados
-am | navio@frota ; +barril@petroleiro ; +bomba@munição ; T:OPERAÇÃO/BROTHER SAM@Operação
+am | F:r_forr1@frota ; F:r_forr2@munição ; +T:OPERAÇÃO/BROTHER SAM@Operação
 zoom
-se | T:31 DE MARÇO@31 ; F:dep15|tanque@tropas ; P:MINAS:Minas@Minas ; paz@resistir
-br | F:mazzilli|cadeira@Congresso ; cadeira@vago
+se | T:31 DE MARÇO@31 ; F:r_dep13@tropas ; F:r_dep30@Minas ; F:r_goul@Jango
+br | F:mazzilli@Congresso ; cadeira@vago
 sul | lua@madrugada ; P:POA:Porto Alegre@Porto
 zoom
 br | F:tanques@tropa ; semurna@voto
 cri
 br | D:dou64@revolução
-br | F:queluz|T:1964@aconteceu
+br | F:queluz@Pode ; F:r_dep16@aconteceu
 # 4
 br | cap5@elenco
 br | F:castelo|gen1@Castelo ; casa@casa
 zoom
-br | crono@mandato ; T:PARTIDOS/EXTINTOS@partidos ; semurna@voto
+br | crono@mandato ; F:r_cassa@partidos ; semurna@voto
 br | cafe@café
-br | F:costa@Costa ; D:ai5-1@AI-5
+br | F:costa@Costa ; F:r_tq68@dezembro ; D:ai5-1@AI-5
 zoom
-br | hospital@derrame ; cap3@junta
+br | F:i_leito2~UM *DERRAME*@derrame ; cap3@junta
 zoom
 cri
-br | F:medici|gen3@Médici ; cresce@milagre ; +cadeado@repressão
+br | F:medici@Médici ; cresce@milagre ; F:r_m10@repressão
 zoom
 br | F:geisel@Geisel ; porta@abertura
 zoom
@@ -76,43 +76,43 @@ br | F:figueiredo@saída
 br | celular@vídeo
 cri
 # 5
-br | cresce@economia ; T:10%/AO ANO@dez ; fogos@fogos
+br | cresce@economia ; T:10%/AO ANO@dez ; F:i_fogos~CRESCEU 3%? *FOGOS!*@fogos
 cri
-se | ponte@Ponte ; P:RIO:Rio-Niterói@Ponte ; F:itaipu|itaipu@Itaipu ; P:ITAIPU:Itaipu@Itaipu ; estrada@Estrada ; +telefone@telefone ; +fabrica@fábrica ; geladeira@geladeira
-br | geladeira@melhorou ; coracao@saudade
+se | F:r_ponte1@Ponte ; F:itaipu@Itaipu ; F:r_trans3@Estrada ; F:i_fone~*TELEFONE*@telefone ; fabrica@fábrica ; F:i_gelad~*GELADEIRA* NOVA@geladeira
+br | F:i_fabrica@melhorou ; coracao@saudade
 zoom
-br | geladeira@pergunta
+br | F:i_gelad2~QUEM *PAGOU* A GELADEIRA?@geladeira
 =
 am | dinheiro@empréstimo ; divida@dívida
-br | cartao@cartão
-br | bolo@bolo ; fatias@fatia
-br | bolo@bolo
-br | bolo@bolo ; garfo@garfo
-br | barril@petróleo
-br | barril@petróleo ; fiado@fiado ; bum@explodiu
+br | F:i_cartao~PASSARAM O *CARTÃO*@cartão
+br | F:i_bolo2~O BOLO *CRESCEU*@bolo ; F:i_fatia~A *FATIA* NÃO FOI IGUAL@fatia
+br | F:i_bolo2~PRIMEIRO *CRESCER*,/DEPOIS *DIVIDIR*@bolo
+br | F:i_bolo~O BOLO *CRESCEU*@bolo ; F:i_garfo~CADÊ O *GARFO*?@garfo
+br | F:i_petro@petróleo
+br | F:i_petro2@petróleo ; fiado@fiado ; bum@explodiu
 br | inflacao@inflação
 br | inflacao@Caiu ; T:+ DE 200%/AO ANO@duzentos
-br | pao@pão
+br | F:i_pao2~PÃO TRÊS VEZES/*MAIS CARO*@pão
 br | bomba@bomba ; real@Real
 amaz | transam@Transamazônica
-amaz | F:transam|transam@estrada ; transam@trecho
+amaz | F:transam@estrada ; transam@trecho
 br | balanca@bom
 cri
 br | cresce@Cresceu ; +boleto@conta
 # 6
-br | bola@Copa ; F:pele|bola@Pelé ; trofeu@Tricampeão
+br | F:r_copa1@Copa ; F:pele@Pelé ; trofeu@Tricampeão
 cri
 br | trofeu@taça ; disco@musiquinha ; adesivo@adesivo
-br | bola@torcer
+br | F:r_copa2@torcer
 =
-br | tesoura@censura
-br | jornal@Jornal ; +tv@novela ; +disco@música ; F:livros|tesoura@cortava
+br | D:r_teat777@censura ; D:r_teat787@lendo
+br | F:r_jb@Jornal ; F:i_tv~*NOVELA*@novela ; D:r_teat780@peça ; disco@música ; F:livros@cortava
 br | jornalb@buraco
 br | jornalc@Estadão ; +jornalr@Jornal
-br | bolo@bolo
-br | bolo@davam ; jornalb@aviso
+br | F:i_bolo~RECEITA DE *BOLO*?!@bolo
+br | F:i_bolo2~NEM *DAVA CERTO*@davam ; jornalb@aviso
 zoom
-br | disco@música ; D:censura|disco@marcado ; mascara@falso ; disco@passava
+br | F:r_chico@Chico ; D:censura@marcado ; mascara@falso ; disco@passava
 br | mascara@fake
 cri
 br | calice@Cálice
@@ -125,8 +125,8 @@ br | jornalb@imprensa
 # 7
 preto | vela@Agora
 preto | T:13 DE DEZEMBRO/DE 1968@Treze ; D:ai5-1@Ato ; brasilia@Congresso ; D:ai5-9|hcx@políticos ; hcx@habeas
-preto | hc@Habeas ; grade@levada
-preto | T:TORTURA@tortura ; predio@prédio
+preto | hc@Habeas ; F:r_m10@levada
+preto | T:TORTURA@tortura ; F:r_pe@prédio
 preto | T:OUTUBRO/DE 1975@outubro ; F:herzog@Vladimir ; vela@morto ; T:ERA MENTIRA@Era
 preto | catedral@culto
 preto | T:ARAGUAIA@Araguaia ; vela@executados ; cadeirav@famílias
@@ -140,15 +140,15 @@ br | troca@troca
 br | placaD@direita ; banco@banco ; +bomba@bomba ; +carro@sequestro ; vela@inocente
 zoom
 cri
-br | cadeado@portas
+br | F:r_m140@reação ; cadeado@portas
 br | livros@historiador ; semurna@eleição ; T:REVOLUÇÃO/SOCIALISTA@revolução
 zoom
-br | livros@universidades
+br | F:r_m627@universidades
 cri
 br | banco@banco ; martelo@julga ; grade@pendurar
 br | trofeu@melhor
 zoom
-br | farda@militares ; vela@vítimas
+br | F:r_dep26@militares ; vela@vítimas
 br | vela@Vítima ; +vela@coisa
 cri
 br | dinheiro@corrupção
@@ -156,42 +156,42 @@ br | jornalb@jornal
 br | T:LUTFALLA/CAPEMI/COROA-BRASTEL@Lutfalla ; cap5@generais
 zoom
 br | porta@porta
-br | fazenda@campo ; tesoura@censura
+br | F:i_fazenda2~*MAIS GENTE* NO CAMPO@campo ; D:r_teat783@censura
 cri
 br | T:TODO MUNDO/ERA MONSTRO?@monstro
-br | avo@avó ; +inflacao@inflação ; +jornalb@jornal
+br | avo@avó ; F:r_marcha2@medo ; inflacao@inflação ; jornalb@jornal
 br | T:ENTENDER@entender ; T:IMPERDOÁVEL@imperdoável
 zoom
 # 9
 cone | P:BRASIL:Brasil@Brasil
 cone | P:PAR:Paraguai@Paraguai ; P:BOL:Bolívia@Bolívia ; P:CHILE:Chile@Chile ; P:URU:Uruguai@Uruguai ; P:ARG:Argentina@Argentina
-=
-cone | T:1975@1975 ; P:CHILE:Chile@Chile ; D:condor|condor@Condor
+cone | F:r_pinstro@mapa
+cone | T:1975@1975 ; D:condor@Condor ; D:r_ciex@informação
 cone | zap@zap
 cone | lista@nomes
 zoom
-cone | F:pinochet|P:CHILE:Chile@Chile ; P:CHILE:+ de 3 mil@três ; P:ARG:30 mil (entidades)@Argentina
+cone | F:pinochet@Chile ; +T:+ DE 3 MIL@três ; F:r_videla@Argentina ; +T:30 MIL/(ENTIDADES)@trinta
 zoom
 cone | cadeirav@mãe
 cri
-cone | martelo@julgou ; P:ARG:Argentina@Argentina ; grade@prendeu
+cone | F:r_junta@julgou ; F:r_kirch@prendeu ; P:BRASIL:Brasil@Brasil
 # 10
 zoom
 se | fabrica@metalúrgicos ; P:SP:ABC@ABC ; F:anistia|anistia@Anistia ; aviao@exilados ; coracao@chorando
 =
 br | anistia@lei
 zoom
-br | balanca@preço ; T:2010@2010 ; martelo@Supremo
+br | balanca@preço ; T:2010@2010 ; F:r_stf@Supremo
 cri
-se | osso@osso ; P:RIO:Riocentro@Riocentro ; microfone@show ; carrobomba@bomba
+se | osso@osso ; F:r_rioc@Riocentro ; microfone@show ; carrobomba@bomba
 =
 se | farda@sargento
 zoom
-se | F:diretas1|comicio@povo ; P:SP:São Paulo@São ; F:diretas2|T:DIRETAS/JÁ!@Diretas
+se | F:r_dir4@povo ; F:diretas1@São ; F:r_socr@Diretas
 zoom
 br | T:FALTARAM/22 VOTOS@Faltaram
 zoom
-br | brasilia@colégio ; F:tancredo|T:TANCREDO/NEVES@Tancredo ; hospital@hospital ; vela@Morreu
+br | F:r_dir6@colégio ; F:tancredo@Tancredo ; F:i_leito2~INTERNADO NA *VÉSPERA*@hospital ; vela@Morreu
 zoom
 br | faixa@vice ; F:sarney|T:JOSÉ/SARNEY@José
 zoom
@@ -200,21 +200,21 @@ br | D:constit|constituicao@Constituição ; T:1989@89 ; urna@votou
 # 11
 br | martelo@juiz
 cri
-br | cresce@economia
+br | F:r_ponte2@economia
 cri
-br | cartao@dívida
+br | F:i_cartao2~E A *DÍVIDA*?@dívida
 cri
-br | medo@medo
+br | F:r_marcha2@medo
 cri
 br | T:VIRAR/COMUNISTA?@comunista
 cri
-br | F:tanques@golpe ; D:censura|T:CENSURA@censura ; F:herzog@tortura
+br | F:r_dep33@golpe ; D:r_teat777@censura ; F:herzog@tortura
 cri
 zoom
 cri
 br | placaD@direita ; placaE@esquerda ; balanca@Pensar
 br | microfone@xingando ; grade@prender
-br | coracao@democracia
+br | F:diretas2@democracia
 zoom
 cri
 br | celular@comentários
