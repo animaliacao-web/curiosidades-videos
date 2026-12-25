@@ -486,7 +486,9 @@
 "h": 720,
 "nome": "LEGENDA PROVISÓRIA",
 "sub": "em checagem",
-"cred": "Foto: crédito em checagem"
+"cred": "Foto: crédito em checagem",
+"fy": 1,
+"cy": 640
 },
 "i_fone": {
 "w": 960,
@@ -592,9 +594,9 @@
 "y": 0.665,
 "m": [
 0.08,
-0.64,
+0.625,
 0.62,
-0.055
+0.07
 ]
 },
 "r_teat787": {
@@ -722,7 +724,9 @@
 "h": 638,
 "nome": "LEGENDA PROVISÓRIA",
 "sub": "em checagem",
-"cred": "Foto: crédito em checagem"
+"cred": "Foto: crédito em checagem",
+"fy": 1,
+"cy": 640
 },
 "r_socr": {
 "w": 960,

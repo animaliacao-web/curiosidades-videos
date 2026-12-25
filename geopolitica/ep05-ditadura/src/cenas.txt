@@ -187,7 +187,7 @@ se | osso@osso ; F:r_rioc@Riocentro ; microfone@show ; carrobomba@bomba
 =
 se | farda@sargento
 zoom
-se | F:r_dir4@povo ; F:diretas1@São ; F:r_socr@Diretas
+se | F:r_dir4@povo ; F:diretas1@milhão ; F:r_socr@Diretas
 zoom
 br | T:FALTARAM/22 VOTOS@Faltaram
 zoom
