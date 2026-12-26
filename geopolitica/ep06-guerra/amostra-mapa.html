@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:A;src:url(fonts/anton-latin-400-normal.woff2)}@font-face{font-family:L;src:url(fonts/lilita-one-latin-400-normal.woff2)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#b8ab85}#m{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}svg{position:absolute;left:0;top:0}</style></head><body><img id="m"><div id="w"></div>
+<script type="module">
+// amostra animada do estilo "mapa antigo"
+import {defs,pombo,caramelo} from './personagens.js';
+const m=document.getElementById('m'),w=document.getElementById('w');m.src='mapa.jpg';const AR=await fetch('areas.json').then(r=>r.json());await Promise.all([m.decode(),document.fonts.load('50px A'),document.fonts.load('50px L')]);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lp=(a,b,k)=>a+(b-a)*k,io=x=>{x=cl(x);return x*x*(3-2*x)},pop=x=>{x=cl(x);const c=2;return x==0?0:1+(c+1)*(x-1)**3+c*(x-1)**2};
+const BSB=[2841,1341],NM=[['ARGENTINA',2095,2275,74],['BOLÍVIA',2116,1396,52],['PERU',1650,1072,52],['COLÔMBIA',1746,480,52],['VENEZUELA',2051,300,50],['PARAGUAI',2390,1690,40],['URUGUAI',2487,2180,40]];
+// camera: tempo, x, y, zoom (px de tela por px de placa)
+const CAM=[[0,2600,1300,.5],[2.9,2620,1290,.6],[3.4,2790,1370,2.1],[6.1,2800,1360,2.3],[6.65,2400,1090,.5],[9.9,2430,1060,.53],[10.45,3040,1200,.62],[13,3020,1220,.65],[13.5,2700,1300,.54],[17,2700,1300,.6]];
+const cam=t=>{let i=0;while(i<CAM.length-2&&t>CAM[i+1][0])i++;const a=CAM[i],b=CAM[i+1],k=(t-a[0])/(b[0]-a[0]),e=b[0]-a[0]<.9?io(k):cl(k);return[1,2,3].map(j=>j==3?a[3]*(b[3]/a[3])**e:lp(a[j],b[j],e))};
+const SETA=[[4150,620,3330,860,.2,13.7],[4250,1500,3180,1430,-.16,14.1],[3950,2180,2980,1740,-.2,14.5]];
+const seta=(a,t)=>{const[x0,y0,x1,y1,c,t0]=a,k=io((t-t0)/.75);if(k<=0)return'';const mx=(x0+x1)/2-(y1-y0)*c,my=(y0+y1)/2+(x1-x0)*c,B=u=>[(1-u)**2*x0+2*u*(1-u)*mx+u*u*x1,(1-u)**2*y0+2*u*(1-u)*my+u*u*y1],n=u=>{const p=B(u),q=B(u+.01),d=Math.hypot(q[0]-p[0],q[1]-p[1]);return[-(q[1]-p[1])/d,(q[0]-p[0])/d]},L=[],R=[],W=46+4*Math.sin(t*9+x0),e=k*.8;for(let i=0;i<=26;i++){const u=e*i/26,p=B(u),v=n(u),g=W*(.25+.75*i/26);L.push([p[0]+v[0]*g,p[1]+v[1]*g]);R.unshift([p[0]-v[0]*g,p[1]-v[1]*g])}const p=B(e),v=n(e),T=B(e+.2*Math.max(k,.35)),h=W*2.3,f=[...L,[p[0]+v[0]*h,p[1]+v[1]*h],T,[p[0]-v[0]*h,p[1]-v[1]*h],...R];return`<path d="M${f.map(q=>q.map(z=>z.toFixed(1)).join(' ')).join('L')}Z" fill="#b3121f" stroke="#4d0510" stroke-width="9" stroke-linejoin="round" filter="url(#s)"/>`};
+const nome=(s,x,y,f,o=1)=>`<text x="${x}" y="${y+f*.36}" font-size="${f}" opacity="${o}" letter-spacing="${f*.1}" fill="#3a1f0a" stroke="#f0dcae" stroke-opacity=".75" stroke-width="${f*.13}" paint-order="stroke" stroke-linejoin="round">${s}</text>`;
+const est=r=>'M'+Array.from({length:10},(_,i)=>{const a=-Math.PI/2+i*Math.PI/5,q=i%2?r*.42:r;return`${(q*Math.cos(a)).toFixed(1)} ${(q*Math.sin(a)).toFixed(1)}`}).join('L')+'Z';
+const TIT=[[.35,2.8,'E SE O BRASIL ENTRASSE','EM *GUERRA*?'],[15,17,'TÃO *ATACANDO!*']];
+const LEG=[[.3,2.8,'Tropa! O Brasil entrou em guerra!','c'],[3.7,6,'Primeiro alvo: Brasília.','p'],[7,9.7,'E qual deles tá atacando?','c'],[10.6,12.9,'Calma. Olha o tamanho da fronteira.','p'],[14.6,17,'Fodeu, tropa!','c']];
+// contorno que se desenha e depois pinta: caminho, inicio, cor, fim
+const area=(k,t,a,cor,z,fim=99,op=.8,dur=.8)=>{if(t<a||t>fim+.3)return'';const d=io((t-a)/dur),f=pop((t-a-dur*.7)/.3)*op,o=1-cl((t-fim)/.3),b=t>a+dur?Math.max(0,1-(t-a-dur)/.35):0,l=(7+b*9)/z;return`<g opacity="${o.toFixed(3)}"><path d="${AR[k]}" fill="${cor}" fill-opacity="${cl(f).toFixed(3)}" ${f>0?'filter="url(#sa)"':''}/><path d="${AR[k]}" pathLength="1" fill="none" stroke="#fff8e4" stroke-width="${l.toFixed(2)}" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 2" stroke-dashoffset="${(1-d).toFixed(4)}"/></g>`};
+const linha=(k,t,a,cor,z,fim)=>{if(t<a||t>fim+.3)return'';const s=x=>`<path d="${AR[k]}" pathLength="1" fill="none" stroke="${x[0]}" stroke-width="${x[1]/z}" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 2" stroke-dashoffset="${(1-io((t-a)/1.1)).toFixed(4)}"/>`;return`<g opacity="${1-cl((t-fim)/.3)}">${s(['#2a1204',22])}${s([cor,12])}</g>`};
+// circulo de caneta, duas voltas tortas
+const circ=(x,y,rx,ry,t,a,fim,z)=>{if(t<a||t>fim+.3)return'';const k=io((t-a)/.7),p=[];for(let i=0;i<=90*k;i++){const u=i/90*4*Math.PI-2.2,w=1+.035*Math.sin(u*.5+1);p.push(`${(x+rx*w*Math.cos(u)).toFixed(1)} ${(y+ry*(2-w)*Math.sin(u+.04)).toFixed(1)}`)}return p.length<2?'':`<path d="M${p.join('L')}" fill="none" stroke="#ffc400" stroke-width="${9/z}" stroke-linecap="round" stroke-linejoin="round" opacity="${1-cl((t-fim)/.3)}" filter="url(#sa)"/>`};
+// etiqueta preta que abre para o lado, na tela
+const etq=(s,x,y,t,a,fim,e=1)=>{if(t<a||t>fim)return'';const W=s.length*36+60,k=io((t-a)/.22),q=s.slice(0,Math.ceil(s.length*cl((t-a-.1)/.35)));return`<g transform="translate(${x} ${y}) scale(${e})"><rect x="${-W/2*k}" y="-50" width="${W*k}" height="100" fill="#140a06"/><text y="25" font-size="68" letter-spacing="2" fill="#fff">${q}</text></g>`};
+const VIZ=[['GF',2580,480],['SR'],['GY'],['VE'],['CO'],['PE'],['BO'],['PY'],['AR'],['UY']];
+w.innerHTML=`<svg width="1920" height="1080" viewBox="0 0 1920 1080" text-anchor="middle">${defs}<defs><filter id="sa" x="-10%" y="-10%" width="125%" height="125%"><feDropShadow dx="7" dy="10" stdDeviation="7" flood-color="#1c0c02" flood-opacity=".6"/></filter><radialGradient id="vg" r=".74"><stop offset=".5" stop-color="#3b1c06" stop-opacity="0"/><stop offset="1" stop-color="#2a1204" stop-opacity=".78"/></radialGradient></defs><g id="mp" font-family="A"></g><rect width="1920" height="1080" fill="url(#vg)"/><g id="tt" font-family="A"></g><g id="car" filter="url(#s)" stroke="#2b0412" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">${caramelo}</g><g id="pom" filter="url(#s)" stroke="#2b0412" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">${pombo}</g><g id="lg" font-family="L"></g><rect id="fl" width="1920" height="1080" fill="#fff3cf"/></svg>`;
+const $=s=>w.querySelector(s);$('#pom .txt')?.setAttribute('transform','scale(-1 1)');
+const cor=(s)=>{let o=0;return s.split('*').map((p,i)=>p?`<tspan fill="${i%2?'#ffc400':'#fff'}">${p}</tspan>`:'').join('')};
+window.renderFrame=t=>{const[cx,cy,z]=cam(t),tre=[14.4,14.8,15.2].reduce((s,q)=>s+(t>q?16*Math.exp(-(t-q)*7)*Math.sin((t-q)*80):0),0),X=960-cx*z+tre,Y=540-cy*z+tre*.6;m.style.transform=`translate(${X}px,${Y}px) scale(${z})`;
+
+ const v=Math.abs(Math.log(cam(t+.02)[2]/cam(t-.02)[2]))*26+Math.hypot(cam(t+.02)[0]-cam(t-.02)[0],cam(t+.02)[1]-cam(t-.02)[1])*z*.05,bl=v>1.2?Math.min(9,v):0;m.style.filter=$('#mp').style.filter=bl?`blur(${bl.toFixed(1)}px)`:'';
+ let h=area('BR',t,.25,'#e8b51c',z,2.9,.72,1.3);
+ h+=area('GO',t,3.5,'#c4142a',z,6.2,.78)+area('DF',t,4.4,'#ffc400',z,6.2,1,.4)+circ(...BSB,75,60,t,4.9,6.2,z);
+ VIZ.forEach((q,i)=>h+=area(q[0],t,6.8+i*.2,i%2?'#1c8f7a':'#c4142a',z,9.9,.8,.5));
+ h+=linha('terra',t,10.6,'#ffc400',z,13.1)+linha('costa',t,11.7,'#35d0c0',z,13.1);
+ h+=area('BR',t,13.4,'#c4142a',z,99,.55,.7);
+ if(t<3||t>6.4)h+=NM.map(n=>nome(...n,1)).join('');
+ h+=nome('BRASIL',2600,1010,190,Math.max(io((t-6.7)/.3)*(1-io((t-9.9)/.2)),io((t-10.6)/.3)));
+ h+=SETA.map(a=>seta(a,t)).join('');
+ $('#mp').setAttribute('transform',`translate(${X.toFixed(2)} ${Y.toFixed(2)}) scale(${z.toFixed(5)})`);$('#mp').innerHTML=h;
+ const T=TIT.find(q=>t>=q[0]&&t<q[1]);$('#tt').innerHTML=T?T.slice(2).map((l,i)=>`<text x="960" y="${165+i*140}" font-size="124" stroke="#2a1204" stroke-width="24" paint-order="stroke" stroke-linejoin="round" transform="translate(960 ${125+i*140}) scale(${pop((t-T[0]-i*.12)/.25).toFixed(3)}) translate(-960 ${-125-i*140})">${cor(l)}</text>`).join(''):'';
+ $('#tt').innerHTML+=etq('GOIÁS',560,330,t,4,6.15)+etq('BRASÍLIA',1330,380,t,5,6.15)+etq('QUASE 17 MIL KM POR TERRA',1530,110,t,10.8,13,.74)+etq('MAIS DE 7 MIL KM DE MAR',1530,205,t,11.9,13,.74)+etq('10 VIZINHOS',1560,230,t,6.9,9.85,1.25);const L=LEG.find(q=>t>=q[0]&&t<q[1]);$('#lg').innerHTML=L?`<text x="960" y="1000" font-size="70" fill="#fff" stroke="#2b0412" stroke-width="16" paint-order="stroke" stroke-linejoin="round">${L[2]}</text>`:'';
+ const f=k=>L&&L[3]==k?Math.abs(Math.sin(t*13)):0,po=(id,x,y,s,k,a)=>{const e=f(k),q=pop((t-a)/.35);$(id).setAttribute('transform',`translate(${x} ${y+(1-q)*500-e*26}) scale(${(k=='p'?-1:1)*s*(1-e*.03)} ${s*(1+e*.06)})`);const b=$(id).querySelector('.boca');if(b&&!b.dataset.y)b.dataset.y=1};po('#car',215,868,.76,'c',.1);po('#pom',1715,868,.76,'p',3.5);
+ $('#fl').setAttribute('opacity',Math.max(0,...[13.45].map(q=>t>q&&t<q+.2?.55*(1-(t-q)/.2):0)).toFixed(3))};
+window.READY=true;window.DURATION=17;
+</script></body></html>

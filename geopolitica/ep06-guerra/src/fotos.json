@@ -1,0 +1,74 @@
+{
+"congresso": {
+"w": 1920,
+"h": 1230,
+"nome": "Congresso Nacional",
+"sub": "Brasília",
+"cred": "Foto: P - A - S / CC BY-SA 2.0, via Wikimedia Commons",
+"cy": 45
+},
+"tropa": {
+"w": 1689,
+"h": 622,
+"nome": "Exército Brasileiro",
+"sub": "Dia do Exército, Brasília, abril de 2022",
+"cred": "Foto: MCTI / CC BY 2.0, via Wikimedia Commons",
+"cy": 62
+},
+"tanque": {
+"w": 1920,
+"h": 1209,
+"nome": "Leopard 1 do Exército",
+"sub": "Dia do Exército, Brasília, abril de 2022",
+"cred": "Foto: MCTI / CC BY 2.0, via Wikimedia Commons",
+"cy": 62
+},
+"tanque2": {
+"w": 1498,
+"h": 806,
+"nome": "Leopard 1",
+"sub": "6ª Divisão de Exército, fevereiro de 2020",
+"cred": "Foto: Vice-Presidência da República / CC BY 2.0, via Wikimedia Commons",
+"cy": 50
+},
+"gripen": {
+"w": 1920,
+"h": 1280,
+"nome": "F-39 Gripen da FAB",
+"sub": "Setembro de 2020",
+"cred": "Foto: Anderson Soares, FAB / CC BY-SA 4.0, via Wikimedia Commons",
+"cy": 58
+},
+"pastel": {
+"w": 1881,
+"h": 1569,
+"nome": "",
+"sub": "",
+"cred": "Foto: Avelludo / CC BY-SA 4.0, via Wikimedia Commons",
+"cy": 46
+},
+"const": {
+"w": 1920,
+"h": 1311,
+"nome": "Constituição de 1988",
+"sub": "Ulysses Guimarães, outubro de 1988",
+"cred": "Foto: Arquivo ABr / CC BY 3.0 BR, via Wikimedia Commons",
+"cy": 30
+},
+"amazonia": {
+"w": 1920,
+"h": 1179,
+"nome": "Floresta Amazônica",
+"sub": "Vista aérea, 2009",
+"cred": "Foto: lubasi / CC BY-SA 2.0, via Wikimedia Commons",
+"cy": 50
+},
+"constit": {
+"w": 960,
+"h": 1414,
+"nome": "Constituição de 1988",
+"sub": "Página de assinaturas",
+"cred": "Documento: Arquivo Nacional / domínio público",
+"cy": 30
+}
+}
