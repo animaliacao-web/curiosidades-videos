@@ -1,0 +1,70 @@
+# SIMULADOR: e se o Brasil fosse COMUNISTA? E 100% CAPITALISTA? 🎮🇧🇷
+
+Formato: Shorts, em pé. Duração estimada: cerca de 2 min. Situação inventada.
+Regra do episódio: os dois lados têm 1 ponto bom, 2 ruins e 1 caso real. Sem partido e sem político brasileiro.
+Título: **SIMULEI o Brasil COMUNISTA e depois 100% CAPITALISTA 🎮🇧🇷**
+
+## Falas
+
+**1. O SIMULADOR**
+CARAMELO: [gritando] Tropa! Achei um simulador de Brasil! Tem um botão vermelho e um botão dourado!
+POMBO: [calmo] Vermelho, Brasil comunista. Dourado, cem por cento capitalista.
+CARAMELO: [animado] Vou apertar os dois!
+CARIMBO: [grita] NEGADO! Um de cada vez, animal!
+
+**2. BOTÃO VERMELHO**
+POMBO: [sério] Brasil comunista. Fábrica, fazenda, banco e padaria: tudo do Estado.
+CARAMELO: [eufórico] Então tem emprego, escola e médico pra todo mundo? De graça?
+POMBO: Essa é a promessa. E emprego quase todo mundo tinha mesmo.
+CARAMELO: [orgulhoso] Porra, ganhei! Agora quero um carro!
+POMBO: [seco] Entra na fila. Na Alemanha comunista, demorava uns doze anos.
+CARAMELO: [chocado] Doze anos?! Eu nem vivo isso tudo!
+
+**3. O BUG VERMELHO**
+CARAMELO: [irritado] Então vou reclamar no jornal!
+POMBO: O jornal também é do Estado.
+CARAMELO: [desconfiado] Então eu voto em outro!
+POMBO: [seco] Outro quem? Na prática, esses países tiveram um partido só.
+CARIMBO: [grita] FATO! E na teoria do Marx, nem Estado ia sobrar no final!
+
+**4. BOTÃO DOURADO**
+CARAMELO: [animado] Reinicia! Aperta o dourado!
+POMBO: [calmo] Brasil cem por cento capitalista. Quase zero imposto. Abrir empresa leva um minuto.
+CARAMELO: [eufórico] Caralho! Abri três! E o pão tem quarenta marcas!
+POMBO: Concorrência. Loja cheia e novidade todo dia.
+CARAMELO: [orgulhoso] Agora sim! Tô rico! Ai, torci a pata. Cadê o SUS?
+POMBO: [seco] Não existe. Passa o cartão.
+
+**5. O BUG DOURADO**
+CARAMELO: [preocupado] E quem não tem cartão?
+POMBO: Hoje, uns sete em cada dez brasileiros dependem só do SUS.
+CARAMELO: [indignado] Puta merda! E se pegar fogo na minha casa?
+POMBO: [sério] Nos Estados Unidos, em 2010, uma família não tinha pago a taxa. O bombeiro foi e não apagou.
+CARIMBO: [grita] FATO! E olha que o bombeiro era da prefeitura!
+
+**6. VEREDITO**
+CARAMELO: [nervoso] Desliga essa porra! Qual país é cem por cento de um lado?
+POMBO: [calmo] Nenhum. A China comunista tem bilionário. E Singapura, campeã de mercado livre, tem oito em cada dez pessoas em prédio do governo.
+CARAMELO: [confuso] Então todo mundo mistura?
+POMBO: Mistura. A briga é a receita.
+CARIMBO: [desconfiado] DISCUTÍVEL! Muito discutível!
+CARAMELO: [para o público] E você? Apertava o vermelho ou o dourado? Comenta aí, porra!
+
+## Checagem (por resumos de busca)
+
+| Fala | Situação |
+|---|---|
+| Fila de uns 12 anos por um Trabant | Fontes falam em 10 a 13 anos, média de 12 (Wikipédia, Motorpasión, Cronista) |
+| Quase todo mundo tinha emprego; partido único; preços e produção definidos pelo Estado | Conhecimento histórico geral. A fonte buscada cobre o planejamento central, não o emprego. Reconfirmar antes de gravar |
+| Na teoria de Marx, o Estado desaparece no fim | Ideia clássica de Marx e Engels. Reconfirmar antes de gravar |
+| 7 em cada 10 dependem só do SUS | IBGE, PNS 2019: 71,5% |
+| Casa em South Fulton, Tennessee, 29/9/2010 | NPR, NBC News. Taxa de US$ 75. O corpo de bombeiros era municipal, por isso o carimbo avisa. Não fazer piada com a família |
+| Singapura: cerca de 80% em moradia construída pelo governo | gov.sg. A maioria é dona do apartamento, por isso "prédio do governo" vai com etiqueta "CONSTRUÍDO PELO GOVERNO" |
+| Singapura no topo de liberdade econômica | Heritage Foundation. Em outro índice (Fraser), Hong Kong aparece na frente |
+| China tem bilionários | Conhecimento geral. Reconfirmar antes de gravar |
+
+Links:
+- https://www.motorpasion.com/clasicos/trabant-el-coche-de-la-alemania-comunista
+- https://www.bahianoticias.com.br/saude/noticia/24808-levantamento-do-ibge-mostra-que-715-da-populacao-brasileira-depende-do-sus
+- https://npr.org/2010/10/08/130435529/owner-didnt-pay-fee-so-firefighters-let-home-burn
+- https://www.gov.sg/explainers/evolution-of-public-housing-in-singapore/
