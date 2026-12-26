@@ -41,7 +41,7 @@ CARAMELO: [silêncio, depois baixinho] Puta merda.
 POMBO: [sussurrando] E tem uma coisa na Constituição. O Brasil não tem pena de morte. Só que tem uma exceção.
 CARAMELO: [com medo] Qual?
 POMBO: [sério] Guerra declarada.
-CARAMELO: [assustado] Tá de sacanagem!
+CARAMELO: [assustado] Para de sacanagem!
 CARIMBO: [grita] FATO! Artigo quinto!
 
 **6. VEREDITO**
