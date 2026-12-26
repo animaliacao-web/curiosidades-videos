@@ -1,0 +1,173 @@
+{
+"car": [
+{
+"t": "Socorro! Apertei um botão e o Brasil virou COMUNISTA!",
+"a": 0,
+"b": 4.06
+},
+{
+"t": "Esse aqui, ó! Ih, porra! Agora virou cem por cento CAPITALISTA!",
+"a": 4.55,
+"b": 8.87
+},
+{
+"t": "Então tem emprego, escola e médico pra todo mundo? De graça?",
+"a": 9.29,
+"b": 13.44
+},
+{
+"t": "Porra, ganhei! Agora quero um carro!",
+"a": 13.72,
+"b": 16.62
+},
+{
+"t": "Doze anos?! Eu nem vivo isso tudo!",
+"a": 16.98,
+"b": 19.88
+},
+{
+"t": "Então vou reclamar no jornal!",
+"a": 20.21,
+"b": 21.67
+},
+{
+"t": "Então eu voto em outro!",
+"a": 22.05,
+"b": 23.21
+},
+{
+"t": "Reinicia! Aperta o dourado!",
+"a": 23.54,
+"b": 25.56
+},
+{
+"t": "Caralho! Abri três! E o pão tem quarenta marcas!",
+"a": 26.0,
+"b": 29.61
+},
+{
+"t": "Agora sim! Tô rico! Ai, torci a pata. Cadê o SUS?",
+"a": 30.03,
+"b": 34.74
+},
+{
+"t": "E quem não tem cartão?",
+"a": 35.24,
+"b": 36.43
+},
+{
+"t": "Puta merda! E se pegar fogo na minha casa?",
+"a": 36.82,
+"b": 39.53
+},
+{
+"t": "Desliga essa porra! Qual país é cem por cento de um lado?",
+"a": 39.98,
+"b": 42.89
+},
+{
+"t": "Então todo mundo mistura?",
+"a": 43.27,
+"b": 44.73
+},
+{
+"t": "E você? Apertava o vermelho ou o dourado? Comenta aí, porra!",
+"a": 45.03,
+"b": 48.59
+}
+],
+"pom": [
+{
+"t": "Que botão?!",
+"a": 0,
+"b": 0.52
+},
+{
+"t": "É um simulador de Brasil. Volta do começo. Um de cada vez.",
+"a": 1.17,
+"b": 4.98
+},
+{
+"t": "Brasil comunista. Fábrica, fazenda, banco e padaria: tudo do Estado.",
+"a": 5.78,
+"b": 11.58
+},
+{
+"t": "Essa é a promessa. E emprego quase todo mundo tinha mesmo.",
+"a": 12.66,
+"b": 15.79
+},
+{
+"t": "Entra na fila. Na Alemanha comunista, demorava uns doze anos.",
+"a": 16.61,
+"b": 20.2
+},
+{
+"t": "O jornal também é do Estado.",
+"a": 21.09,
+"b": 22.34
+},
+{
+"t": "Outro quem? Na prática, esses países tiveram um partido só.",
+"a": 23.3,
+"b": 26.21
+},
+{
+"t": "Brasil cem por cento capitalista. Quase zero imposto. Abrir empresa leva um minuto.",
+"a": 27.22,
+"b": 32.62
+},
+{
+"t": "Concorrência. Loja cheia e novidade todo dia.",
+"a": 33.4,
+"b": 36.18
+},
+{
+"t": "Não existe. Passa o cartão.",
+"a": 37.25,
+"b": 38.75
+},
+{
+"t": "Hoje, uns sete em cada dez brasileiros dependem só do SUS.",
+"a": 39.59,
+"b": 43.07
+},
+{
+"t": "Nos Estados Unidos, em 2010, uma família não tinha pago a taxa. O bombeiro foi e não apagou.",
+"a": 43.81,
+"b": 48.89
+},
+{
+"t": "Nenhum. A China comunista tem bilionário. E Singapura, campeã de mercado livre, tem oito em cada dez pessoas em prédio do governo.",
+"a": 49.67,
+"b": 57.38
+},
+{
+"t": "Mistura. A briga é a receita.",
+"a": 58.08,
+"b": 60.33
+}
+],
+"cri": [
+{
+"t": "NEGADO! Larga esse botão, animal!",
+"a": 0,
+"b": 3.08
+},
+{
+"t": "FATO! E na teoria do Marx, nem Estado ia sobrar no final!",
+"a": 3.63,
+"b": 8.56
+},
+{
+"t": "FATO! E olha que o bombeiro era da prefeitura!",
+"a": 9.18,
+"b": 13.04
+},
+{
+"t": "DISCUTÍVEL! Muito discutível!",
+"a": 13.75,
+"b": 17.67
+}
+]
+}

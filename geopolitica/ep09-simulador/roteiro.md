@@ -56,13 +56,13 @@ CARAMELO: [para o público] E você? Apertava o vermelho ou o dourado? Comenta a
 | Fala | Situação |
 |---|---|
 | Fila de uns 12 anos por um Trabant | Fontes falam em 10 a 13 anos, média de 12 (Wikipédia, Motorpasión, Cronista) |
-| Quase todo mundo tinha emprego; partido único; preços e produção definidos pelo Estado | Conhecimento histórico geral. A fonte buscada cobre o planejamento central, não o emprego. Reconfirmar antes de gravar |
-| Na teoria de Marx, o Estado desaparece no fim | Ideia clássica de Marx e Engels. Reconfirmar antes de gravar |
+| Quase todo mundo tinha emprego; partido único; preços e produção definidos pelo Estado | Pleno emprego como meta e desemprego em massa só depois do fim do sistema: estudo publicado pela FGV. Partido único: conhecimento histórico geral |
+| Na teoria de Marx, o Estado desaparece no fim | Confirmado: ideia de Marx, formulada por Engels (marxists.org) |
 | 7 em cada 10 dependem só do SUS | IBGE, PNS 2019: 71,5% |
 | Casa em South Fulton, Tennessee, 29/9/2010 | NPR, NBC News. Taxa de US$ 75. O corpo de bombeiros era municipal, por isso o carimbo avisa. Não fazer piada com a família |
 | Singapura: cerca de 80% em moradia construída pelo governo | gov.sg. A maioria é dona do apartamento, por isso "prédio do governo" vai com etiqueta "CONSTRUÍDO PELO GOVERNO" |
 | Singapura no topo de liberdade econômica | Heritage Foundation. Em outro índice (Fraser), Hong Kong aparece na frente |
-| China tem bilionários | Conhecimento geral. Reconfirmar antes de gravar |
+| China tem bilionários | Confirmado: Forbes 2026 |
 
 Links:
 - https://www.motorpasion.com/clasicos/trabant-el-coche-de-la-alemania-comunista
