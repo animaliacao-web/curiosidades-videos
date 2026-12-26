@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><!-- Desenha a placa do mapa antigo -mundi (7200x4050). Precisa na mesma pasta: d3.min.js, pa.geojson (Natural Earth 50m) e terra.png (elevation-tiles-prod, terrarium, zoom 4, 16x16 blocos). -->
+<style>body{margin:0}</style><canvas id="c" width="7200" height="4050"></canvas><script src="d3.min.js"></script><script>
+const W=7200,H=4050,x=c.getContext('2d',{willReadFrequently:true});
+(async()=>{const J=await(await fetch('pa.geojson')).json(),iso=f=>f.properties.ISO_A2_EH||f.properties.ISO_A2,F=J.features,BR=F.find(f=>iso(f)=='BR');
+const im=new Image();im.src='terra.png';await im.decode();const k=document.createElement('canvas');k.width=im.width;k.height=im.height;const kq=k.getContext('2d');kq.drawImage(im,0,0);const D=kq.getImageData(0,0,k.width,k.height).data,mw=k.width,mh=k.height;
+const P=d3.geoMercator().center([0,24.95]).scale(W/2/Math.PI).translate([W/2,H/2]),g=d3.geoPath(P,x),dr=(f,fi,st,lw)=>{x.beginPath();g(f);if(fi){x.fillStyle=fi;x.fill()}if(st){x.strokeStyle=st;x.lineWidth=lw;x.lineJoin='round';x.stroke()}};
+const T=P([0,0]),mx=X=>X/W*4096,my=Y=>((Y-T[1])/W+.5)*4096;
+const at=(a,b)=>{if(a<0||b<0||a>=mw-1||b>=mh-1)return 0;const i=a|0,j=b|0,u=a-i,v=b-j,p=(m,n)=>{const q=4*(n*mw+m);return Math.max(0,D[q]*256+D[q+1]+D[q+2]/256-32768)/9000};return(p(i,j)*(1-u)+p(i+1,j)*u)*(1-v)+(p(i,j+1)*(1-u)+p(i+1,j+1)*u)*v};
+const l2=document.createElement('canvas');l2.width=W;l2.height=H;const y=l2.getContext('2d'),q=d3.geoPath(P,y);y.fillStyle='#fff';F.forEach(f=>{y.beginPath();q(f);y.fill()});const M=y.getImageData(0,0,W,H).data;
+let s=3;const rn=()=>(s=s*16807%2147483647)/2147483647,n=(i,j)=>Math.sin(i*.0044+Math.sin(j*.0068)*2)*Math.cos(j*.0052+Math.sin(i*.0028)*2)*.7+Math.sin(i*.013+j*.009+Math.sin(j*.011)*2)*.3;
+const I=x.createImageData(W,H),d=I.data;for(let j=0;j<H;j++)for(let i=0;i<W;i++){const o=4*(j*W+i),t=n(i,j)*10+(rn()-.5)*15;let r,G,b;if(M[o+3]>120){const a=mx(i),e=my(j),sh=Math.max(-62,Math.min(48,(at(a+1,e+1)-at(a-1,e-1))*620));r=234+t+sh;G=210+t+sh;b=160+t+sh*.85}else{r=184+t;G=171+t;b=133+t}d[o]=r;d[o+1]=G;d[o+2]=b;d[o+3]=255}x.putImageData(I,0,0);
+// papel dobrado
+[1800,3600,5400].forEach(X=>{const v=x.createLinearGradient(X-46,0,X+46,0);v.addColorStop(0,'rgba(60,30,10,0)');v.addColorStop(.48,'rgba(60,30,10,.2)');v.addColorStop(.52,'rgba(255,240,205,.32)');v.addColorStop(1,'rgba(255,240,205,0)');x.fillStyle=v;x.fillRect(X-46,0,92,H)});[1350,2700].forEach(Y=>{const v=x.createLinearGradient(0,Y-46,0,Y+46);v.addColorStop(0,'rgba(60,30,10,0)');v.addColorStop(.48,'rgba(60,30,10,.2)');v.addColorStop(.52,'rgba(255,240,205,.32)');v.addColorStop(1,'rgba(255,240,205,0)');x.fillStyle=v;x.fillRect(0,Y-46,W,92)});
+x.globalAlpha=.24;x.beginPath();g(d3.geoGraticule().step([15,15])());x.strokeStyle='#5b3a1a';x.lineWidth=3;x.stroke();for(let z=6;z>0;z--){x.globalAlpha=.075;F.forEach(f=>dr(f,0,'#5b3a1a',z*13))}x.globalAlpha=1;
+x.globalCompositeOperation='multiply';const PA=['#dbb378','#d49463','#dfc278','#cf9c68','#c98a60','#c79c74','#dfc688','#cd9270','#d3a872'],C={BR:'#a7bb62',US:'#8fa9b8',CN:'#cf7a5c',CA:'#dcb877',GL:'#e6d9b4'};F.forEach((f,i)=>dr(f,C[iso(f)]||PA[i*7%9]));x.globalCompositeOperation='source-over';
+F.forEach(f=>dr(f,0,'#4a2c12',3.4));['BR','US','CN'].forEach(k=>{const f=F.find(f=>iso(f)==k);dr(f,0,'#2e1807',9);dr(f,0,'#f3dfae',2)});
+// rosa dos ventos
+x.save();x.translate(4450,3350);x.globalAlpha=.8;x.strokeStyle='#4a2c12';x.lineWidth=6;[215,188].forEach(r=>{x.beginPath();x.arc(0,0,r,0,7);x.stroke()});for(let a=0;a<8;a++){x.save();x.rotate(a*Math.PI/4);const L=a%2?165:290,w=a%2?26:40;x.beginPath();x.moveTo(0,-L);x.lineTo(w,-w);x.lineTo(0,0);x.fillStyle='#4a2c12';x.fill();x.beginPath();x.moveTo(0,-L);x.lineTo(-w,-w);x.lineTo(0,0);x.fillStyle=a?'#ecd7a4':'#b3121f';x.fill();x.lineWidth=4;x.stroke();x.restore()}x.restore();
+const o={};for(const[k,v]of Object.entries({US:[-99,39.5],CN:[104,35],BR:[-53,-10],WASH:[-77,38.9],PEQ:[116.4,39.9],BSB:[-47.9,-15.8],SF:[-122,37.4],GOIAS:[-49.5,-14]}))o[k]=P(v).map(Math.round);
+const A={};for(const k of['US','CN','BR','TW']){const f=F.find(f=>iso(f)==k||f.properties.ISO_A3==(k=='TW'?'TWN':'-'));const g2=d3.geoPath(P);A[k]=f?g2({type:'MultiPolygon',coordinates:(f.geometry.type=='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates).filter(p=>d3.geoArea({type:'Polygon',coordinates:p})%(4*Math.PI)>1e-5&&!(k=='US'&&p[0][0][0]>0))}).replace(/(\d+\.\d)\d+/g,'$1'):null}
+window.OUT={o,A};window.READY=1})()
+</script>
