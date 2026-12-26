@@ -1,20 +1,19 @@
-# Ep. 8: Criaram uma EMPRESA só pra carregar a DÍVIDA do banco 🏦
+# Ep. 8: Banco MASTER quebrou e criaram uma EMPRESA só pra DEVER 🏦
 
 Formato: Shorts, em pé. Duração estimada: 1 min 45 a 2 min. Dados de 26/12/2026.
-Título (até 100 letras): **Criaram uma EMPRESA só pra carregar a DÍVIDA do banco 🏦💸**
+Título (até 100 letras): **Banco MASTER quebrou e criaram uma EMPRESA só pra DEVER 🏦💸**
 
 ## Falas (com etiquetas de emoção)
 
-**1. A EMPRESA**
-CARAMELO: [animado] Tropa! Brasília abriu uma empresa nova!
-POMBO: [calmo] Abriu. Pra carregar dívida.
-CARAMELO: [confuso] Ela vende o quê?
-POMBO: [seco] Nada. Ela só deve.
-CARAMELO: [chocado] Porra, essa empresa sou eu!
+**1. O BANCO MASTER**
+CARAMELO: [gritando] Tropa! O Banco Master quebrou e a conta ainda tá rodando!
+POMBO: [calmo] O Banco Central fechou o Master em novembro de 2025. A Polícia Federal investiga fraude de bilhões.
+CARAMELO: [aliviado] Ainda bem que eu não tenho dinheiro lá!
+POMBO: [seco] Você não tem dinheiro em lugar nenhum.
 CARIMBO: [grita] FATO!
 
 **2. O ROLO**
-POMBO: [sério] O BRB é o banco público de Brasília. Ele comprou bilhões em empréstimos de outro banco, o Master.
+POMBO: [sério] Só que um banco público caiu nessa. O BRB, de Brasília. Comprou bilhões em empréstimos do Master.
 CARAMELO: [curioso] E os empréstimos eram bons?
 POMBO: Segundo a Polícia Federal, quase tudo era falso.
 CARAMELO: [indignado] Comprou dívida falsa?! Caralho, nem na feira do rolo!
@@ -22,11 +21,11 @@ POMBO: E ainda quis comprar o Master. O Banco Central disse não.
 CARAMELO: [irritado] Levou golpe e queria casar com o golpista?!
 CARIMBO: [desconfiado] DISCUTÍVEL! A investigação não acabou. O ex-presidente do BRB está preso e nega tudo.
 
-**3. A SOLUÇÃO**
-POMBO: [calmo] Aí, na véspera de Natal, a governadora assinou a lei. Mais de vinte bilhões saem do banco e vão pra empresa nova.
-CARAMELO: [aliviado] Ah, então a dívida sumiu!
-POMBO: Não. Só mudou de gaveta.
-CARAMELO: [orgulhoso] É igual eu, que escondo o boleto embaixo do sofá!
+**3. A EMPRESA QUE SÓ DEVE**
+POMBO: [calmo] Aí, na véspera de Natal, a governadora assinou uma lei. Brasília vai abrir uma empresa nova.
+CARAMELO: [animado] Boa! Ela vende o quê?
+POMBO: [seco] Nada. Ela só deve. Mais de vinte bilhões saem do banco e vão pra ela.
+CARAMELO: [chocado] Porra, essa empresa sou eu!
 POMBO: E a maior parte é dinheiro que a Justiça mandou guardar lá. De gente esperando processo.
 CARAMELO: [baixinho] Puta merda. Tem dono.
 
@@ -61,6 +60,7 @@ CARAMELO: [para o público] E você? Salvava o banco ou deixava quebrar? Comenta
 | Mais de R$ 20 bilhões | Fontes falam em R$ 22 bi (Sou Brasília) e R$ 24 bi (ministro da Fazenda, A Crítica). Por isso "mais de vinte" |
 | "A maior parte" é depósito judicial | A Sou Brasília fala em R$ 22 bi em depósitos judiciais. Também há depósitos administrativos, precatórios e fianças |
 | Carteiras quase todas falsas | Conclusão da PF, via Metrópoles e Terra. Não é condenação |
+| Banco Central liquidou o Master em 18/11/2025 | Wikipédia (Banco Master), Terra, 90min |
 | Banco Central vetou a compra do Master em 3/9/2025 | InfoMoney, O Povo |
 | Ex-presidente do BRB preso desde abril de 2026, nega | Resumo de busca; **reconfirmar antes de gravar** |
 | Governo: sem recurso direto do Tesouro do DF. Oposição: "cheque em branco" | Atualidade Política; O Palaciano (Fábio Félix, PSOL, e Chico Vigilante, PT) |
