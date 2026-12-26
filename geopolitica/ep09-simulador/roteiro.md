@@ -6,11 +6,12 @@ Título: **SIMULEI o Brasil COMUNISTA e depois 100% CAPITALISTA 🎮🇧🇷**
 
 ## Falas
 
-**1. O SIMULADOR**
-CARAMELO: [gritando] Tropa! Achei um simulador de Brasil! Tem um botão vermelho e um botão dourado!
-POMBO: [calmo] Vermelho, Brasil comunista. Dourado, cem por cento capitalista.
-CARAMELO: [animado] Vou apertar os dois!
-CARIMBO: [grita] NEGADO! Um de cada vez, animal!
+**1. O BOTÃO**
+CARAMELO: [desesperado, gritando] Socorro! Apertei um botão e o Brasil virou COMUNISTA!
+POMBO: [alarmado] Que botão?!
+CARAMELO: [em pânico] Esse aqui, ó! Ih, porra! Agora virou cem por cento CAPITALISTA!
+CARIMBO: [grita] NEGADO! Larga esse botão, animal!
+POMBO: [suspira] É um simulador de Brasil. Volta do começo. Um de cada vez.
 
 **2. BOTÃO VERMELHO**
 POMBO: [sério] Brasil comunista. Fábrica, fazenda, banco e padaria: tudo do Estado.
