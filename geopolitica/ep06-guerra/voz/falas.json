@@ -1,0 +1,188 @@
+{
+"car": [
+{
+"t": "Tropa! O Brasil entrou em guerra!",
+"a": 0,
+"b": 3.1
+},
+{
+"t": "Não sei. Eu só li o título.",
+"a": 3.66,
+"b": 5.59
+},
+{
+"t": "O Congresso?! Até eles votarem, já invadiram até Goiás, porra!",
+"a": 6.34,
+"b": 10.41
+},
+{
+"t": "Caralho! É gente pra cacete!",
+"a": 11.17,
+"b": 13.44
+},
+{
+"t": "Sete a um é o caralho!",
+"a": 14.17,
+"b": 16.13
+},
+{
+"t": "E o tanque liga?",
+"a": 16.79,
+"b": 17.9
+},
+{
+"t": "Isso não é tanque, é Fusca com raiva!",
+"a": 18.42,
+"b": 20.46
+},
+{
+"t": "Mas a gente tem caça novo! O Gripen!",
+"a": 21.17,
+"b": 23.53
+},
+{
+"t": "Comprou no site errado, caralho!",
+"a": 24.25,
+"b": 26.24
+},
+{
+"t": "Sete reais não paga nem o pastel da tropa.",
+"a": 27.13,
+"b": 29.3
+},
+{
+"t": "Então chama os amigos!",
+"a": 30.09,
+"b": 31.37
+},
+{
+"t": "Ufa! Os americanos ajudam!",
+"a": 32.01,
+"b": 33.95
+},
+{
+"t": "Puta merda.",
+"a": 34.6,
+"b": 35.8
+},
+{
+"t": "Qual?",
+"a": 36.58,
+"b": 37.11
+},
+{
+"t": "Para de sacanagem!",
+"a": 37.93,
+"b": 39.35
+},
+{
+"t": "Então a gente perde?",
+"a": 40.22,
+"b": 41.33
+},
+{
+"t": "E com mosquito, buraco na pista e boleto!",
+"a": 42.03,
+"b": 44.77
+},
+{
+"t": "E você? Ia pra guerra ou fingia que não viu a mensagem? Comenta aí, porra!",
+"a": 45.54,
+"b": 50.11
+}
+],
+"pom": [
+{
+"t": "Contra quem?",
+"a": 0,
+"b": 1.19
+},
+{
+"t": "Então senta. Guerra não começa assim. O presidente declara, mas o Congresso tem que aprovar.",
+"a": 1.83,
+"b": 6.66
+},
+{
+"t": "Vamos contar a tropa. Uns trezentos e setenta e seis mil militares na ativa.",
+"a": 7.39,
+"b": 12.16
+},
+{
+"t": "Num ranking famoso, o Brasil é o décimo primeiro do mundo. Na frente da Alemanha.",
+"a": 12.87,
+"b": 16.94
+},
+{
+"t": "São quase trezentos, no papel. O principal é alemão, projeto da Guerra Fria. E o plano é usar até 2040.",
+"a": 17.78,
+"b": 25.76
+},
+{
+"t": "Trinta e seis comprados. Era pra chegar tudo até 2024. Chegaram uns dez.",
+"a": 26.54,
+"b": 31.61
+},
+{
+"t": "De cada cem reais da Defesa, uns setenta e cinco pagam gente: salário, aposentadoria e pensão. Pra equipamento e obra, uns sete.",
+"a": 32.32,
+"b": 40.99
+},
+{
+"t": "Tem um tratado de 1947, assinado aqui no Rio. Atacou um país das Américas, atacou todos. Os Estados Unidos assinaram.",
+"a": 41.78,
+"b": 50.45
+},
+{
+"t": "E se quem atacar for o americano?",
+"a": 51.21,
+"b": 52.68
+},
+{
+"t": "E tem uma coisa na Constituição. O Brasil não tem pena de morte. Só que tem uma exceção.",
+"a": 53.23,
+"b": 58.41
+},
+{
+"t": "Guerra declarada.",
+"a": 59.11,
+"b": 60.05
+},
+{
+"t": "Ninguém sabe. Mas invadir o Brasil é outra história. É um país quase do tamanho de um continente, com a maior floresta tropical do mundo no meio.",
+"a": 60.82,
+"b": 69.23
+},
+{
+"t": "O inimigo entra. Sair é que é foda.",
+"a": 70.02,
+"b": 72.49
+}
+],
+"cri": [
+{
+"t": "NEGADO! No recesso, dá pra aprovar depois!",
+"a": 0,
+"b": 3.69
+},
+{
+"t": "DISCUTÍVEL! O ranking conta gente e tamanho. Não conta se o tanque liga.",
+"a": 5.3,
+"b": 11.12
+},
+{
+"t": "FATO!",
+"a": 12.23,
+"b": 13.05
+},
+{
+"t": "FATO! Artigo quinto!",
+"a": 14.63,
+"b": 16.81
+},
+{
+"t": "ACEITO!",
+"a": 18.53,
+"b": 19.43
+}
+]
+}

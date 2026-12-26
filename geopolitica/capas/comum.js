@@ -1,0 +1,3 @@
+// capas verticais (1080x1920): entra no fim do script de src/video.html de cada episodio e troca o renderFrame
+const TT=(s,y,fs,c)=>`<text class="t" transform="translate(540 ${y}) rotate(-4)" font-size="${fs}" stroke-width="${fs*.2}" fill="${c}" filter="url(#s)">${s}</text>`;
+const heroi=(x,y,s)=>{for(const k of['pom','cri'])E[k].style.display='none';E.car.style.display='';tf(E.car,x,y,s,-4,1,1);$('.boca',E.car).setAttribute('transform','translate(0 -6) scale(1 1.6) translate(0 6)');$('.pup',E.car).setAttribute('transform','translate(6 -4)');$('#selo').innerHTML='';$('#bal').innerHTML='';w.style.transform=''};

@@ -1,0 +1,10 @@
+{"fim":23.4,"falas":[
+{"q":"car","a":0.5,"b":3.2,"t":"Bora invadir a Bolívia pelo mar!","m":"dois"},
+{"q":"pom","a":3.2,"b":5.9,"t":"A Bolívia não tem mar, seu animal.","m":"solo"},
+{"q":"car","a":5.9,"b":9.2,"t":"Ué, e a Marinha dela faz o quê? Nada na piscina?","m":"solo"},
+{"q":"pom","a":9.2,"b":11.3,"t":"Navega em lago e rio.","m":"dois"},
+{"q":"pom","a":11.3,"b":15.2,"t":"O litoral ela perdeu pro Chile, na guerra que começou em 1879.","m":"costa"},
+{"q":"car","a":15.2,"b":17.5,"t":"E não dá pra pedir de volta?","m":"dois"},
+{"q":"pom","a":17.5,"b":19.8,"t":"Pediu. Até na Corte de Haia.","m":"solo"},
+{"q":"cri","a":20.3,"b":21.9,"t":"NEGADO, P#@%A!","m":"queda"},
+{"q":"cri","a":21.9,"b":23.4,"t":"PRÓXIMO!","m":"queda"}]}
