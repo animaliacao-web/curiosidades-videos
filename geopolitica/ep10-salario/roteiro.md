@@ -7,15 +7,16 @@ Regra: citar estados e valores, não xingar político. Os seis estados aparecem,
 ## Falas
 
 **1. O GANCHO**
-CARAMELO: [gritando, eufórico] Tropa! Aumento de quase noventa por cento no salário!
-POMBO: [calmo] É. Mas não é o seu.
-CARAMELO: [chocado] Porra! De quem é então?!
-POMBO: [seco] Do governador.
+CARAMELO: [feliz, gritando] Tropa! O salário mínimo subiu cento e vinte e dois reais! Tô rico!
+POMBO: [seco] O do governador subiu quase vinte mil.
+CARAMELO: [chocado, gritando] VINTE MIL?! De salário?!
+POMBO: [calmo] Não. Só de aumento. Por mês.
+CARAMELO: [furioso] Puta que pariu! Qual governador?!
 
 **2. O AUMENTO**
 POMBO: [sério] Rio Grande do Norte. De vinte e um mil e novecentos pra quarenta e um mil e quinhentos reais.
-CARAMELO: [gritando] Caralho! Por mês?!
-POMBO: Por mês. A Assembleia aprovou por unanimidade.
+CARAMELO: [gritando] Caralho! Quase dobrou!
+POMBO: Oitenta e nove por cento. A Assembleia aprovou por unanimidade.
 CARAMELO: [confuso] Unanimidade é doença?
 POMBO: [seco] É quando todo mundo vota igual.
 CARIMBO: [grita] FATO! Lá, ninguém votou contra! Que união bonita!
@@ -29,7 +30,7 @@ CARAMELO: [com pena] Três? Coitado do Paraná!
 POMBO: [seco] Coitado nada. Lá já era trinta e três mil.
 
 **4. O SEU**
-CARAMELO: [esperançoso] E o salário mínimo? Subiu noventa também?
+CARAMELO: [desconfiado] E o meu, subiu quantos por cento?
 POMBO: Sete e meio. Vai pra mil setecentos e quarenta e três.
 CARAMELO: [triste] Então quantos meus dão um dele?
 POMBO: [sério] No Rio Grande do Norte, quase vinte e quatro.
@@ -57,6 +58,7 @@ CARAMELO: [para o público] E no seu estado, subiu? O aumento é justo ou é sac
 | RJ 64,6% (R$ 36 mil), PE cerca de 59% (R$ 35 mil), SC 37,3%, MS 18%, PR 2,99% | Várias fontes que citam levantamento do g1. Situação da lei varia por estado. Oposição foi à Justiça no RJ |
 | Paraná: salário anterior de R$ 33.763 | Confirmado |
 | Salário mínimo de R$ 1.743 em 2027 (cerca de 7,5%) | Decreto publicado, Agência Brasil |
+| Mínimo subiu R$ 122; governador do RN, quase R$ 20 mil | Contas: 1.743 - 1.621 = 122; 41.544,69 - 21.914,76 = 19.629,93 |
 | Quase 24 salários mínimos | Conta: 41.544,69 ÷ 1.743 = 23,8 |
 | RN: reposição da inflação desde 2015 | Justificativa do projeto |
 | Governador eleito do RJ abre mão do salário e recebe como policial civil | Super Rádio Tupi, Enfoco, Diário do Poder. É anúncio dele |
