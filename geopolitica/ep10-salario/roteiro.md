@@ -1,14 +1,14 @@
 # O SALÁRIO DO GOVERNADOR 💰
 
 Formato: Shorts, em pé. Duração estimada: 1min45 a 2 min.
-Título: **Votou, ganhou... e o SALÁRIO do governador subiu quase 90% 💰**
+Título: **Votou, ganhou... e aprovaram quase 90% de AUMENTO pro governador 💰**
 Regra: citar estados e valores, não xingar político. Os seis estados aparecem, com partidos diferentes.
 
 ## Falas
 
 **1. O GANCHO**
 CARAMELO: [feliz, gritando] Tropa! O salário mínimo subiu cento e vinte e dois reais! Tô rico!
-POMBO: [seco] O do governador subiu quase vinte mil.
+POMBO: [seco] Pro governador, aprovaram quase vinte mil.
 CARAMELO: [chocado, gritando] VINTE MIL?! De salário?!
 POMBO: [calmo] Não. Só de aumento. Por mês.
 CARAMELO: [furioso] Puta que pariu! Qual governador?!
@@ -16,7 +16,7 @@ CARAMELO: [furioso] Puta que pariu! Qual governador?!
 **2. O AUMENTO**
 POMBO: [sério] Rio Grande do Norte. De vinte e um mil e novecentos pra quarenta e um mil e quinhentos reais.
 CARAMELO: [gritando] Caralho! Quase dobrou!
-POMBO: Oitenta e nove por cento. A Assembleia aprovou por unanimidade.
+POMBO: Quase noventa por cento. A Assembleia aprovou por unanimidade.
 CARAMELO: [confuso] Unanimidade é doença?
 POMBO: [seco] É quando todo mundo vota igual.
 CARIMBO: [grita] FATO! Lá, ninguém votou contra! Que união bonita!
@@ -53,16 +53,16 @@ CARAMELO: [para o público] E no seu estado, subiu? O aumento é justo ou é sac
 
 | Fala | Situação |
 |---|---|
-| RN: R$ 21.914,76 para R$ 41.544,69 (89,5%), aprovado por unanimidade em 10/12 | Várias fontes. Não achei notícia da sanção: usar etiqueta "APROVADO PELA ASSEMBLEIA" |
+| RN: R$ 21.914,76 para R$ 41.544,69 (89,5%), aprovado por unanimidade em 10/12 | Várias fontes. Até 26/12 não achei sanção: o texto diz "aprovaram" e a tela mostra "APROVADO PELA ASSEMBLEIA" |
 | "Ninguém votou contra" | Vem da votação unânime |
-| RJ 64,6% (R$ 36 mil), PE cerca de 59% (R$ 35 mil), SC 37,3%, MS 18%, PR 2,99% | Várias fontes que citam levantamento do g1. Situação da lei varia por estado. Oposição foi à Justiça no RJ |
+| RJ 64,6% (R$ 36 mil), PE cerca de 59% (R$ 35 mil), SC 37,3%, MS 18%, PR 2,99% | Várias fontes que citam levantamento do g1. PE já promulgada (uma fonte). RJ, SC e PR ainda dependiam de sanção nas últimas notícias. No RJ a Justiça negou liminar contra a votação |
 | Paraná: salário anterior de R$ 33.763 | Confirmado |
 | Salário mínimo de R$ 1.743 em 2027 (cerca de 7,5%) | Decreto publicado, Agência Brasil |
 | Mínimo subiu R$ 122; governador do RN, quase R$ 20 mil | Contas: 1.743 - 1.621 = 122; 41.544,69 - 21.914,76 = 19.629,93 |
 | Quase 24 salários mínimos | Conta: 41.544,69 ÷ 1.743 = 23,8 |
 | RN: reposição da inflação desde 2015 | Justificativa do projeto |
 | Governador eleito do RJ abre mão do salário e recebe como policial civil | Super Rádio Tupi, Enfoco, Diário do Poder. É anúncio dele |
-| "Só votaram depois da eleição" | RN em 10/12 e RJ em 16/12. Confirmar as datas dos outros quatro antes de gravar |
+| "Só votaram depois da eleição" | RN em 10/12 e RJ em 16/12. PE em 9/12, SC e PR em meados de dezembro, MS também em dezembro |
 
 Links:
 - https://francesnews.com.br/post/2026/12/24/50778-salario-de-governadores-sobe-ate-895-em-seis-estados-em-2027-veja-os-valores-e-a-situacao-de-alagoas
