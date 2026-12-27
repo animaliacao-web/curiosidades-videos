@@ -1,7 +1,7 @@
 # SIMULADOR: e se o Brasil fosse COMUNISTA? E 100% CAPITALISTA? 🎮🇧🇷
 
 Formato: Shorts, em pé. Duração estimada: cerca de 2 min. Situação inventada.
-Regra do episódio: os dois lados têm 1 ponto bom, 2 ruins e 1 caso real. Sem partido e sem político brasileiro.
+Regra do episódio: a pedido do dono do canal, defende um pouquinho o lado vermelho, só com dados reais. A fila e o partido único continuam. Sem partido e sem político brasileiro.
 Título: **SIMULEI o Brasil COMUNISTA e depois 100% CAPITALISTA 🎮🇧🇷**
 
 ## Falas
@@ -17,6 +17,11 @@ POMBO: [suspira] É um simulador de Brasil. Volta do começo. Um de cada vez.
 POMBO: [sério] Brasil comunista. Fábrica, fazenda, banco e padaria: tudo do Estado.
 CARAMELO: [eufórico] Então tem emprego, escola e médico pra todo mundo? De graça?
 POMBO: Essa é a promessa. E emprego quase todo mundo tinha mesmo.
+CARAMELO: [curioso] E escola?
+POMBO: Na Rússia, uns três em cada dez sabiam ler. Vinte anos depois da revolução, três em cada quatro.
+CARAMELO: [impressionado] Caralho! E médico?
+POMBO: Cuba chegou a ter uns oito pra cada mil pessoas. Uma das maiores taxas do mundo.
+CARIMBO: [grita] FATO! E foi a União Soviética que botou o primeiro homem no espaço!
 CARAMELO: [orgulhoso] Porra, ganhei! Agora quero um carro!
 POMBO: [seco] Entra na fila. Na Alemanha comunista, demorava uns doze anos.
 CARAMELO: [chocado] Doze anos?! Eu nem vivo isso tudo!
@@ -26,7 +31,7 @@ CARAMELO: [irritado] Então vou reclamar no jornal!
 POMBO: O jornal também é do Estado.
 CARAMELO: [desconfiado] Então eu voto em outro!
 POMBO: [seco] Outro quem? Na prática, esses países tiveram um partido só.
-CARIMBO: [grita] FATO! E na teoria do Marx, nem Estado ia sobrar no final!
+CARIMBO: [grita] CALMA! Na teoria, comunismo nem tem Estado! Isso aí foi a prática!
 
 **4. BOTÃO DOURADO**
 CARAMELO: [animado] Reinicia! Aperta o dourado!
@@ -49,7 +54,7 @@ POMBO: [calmo] Nenhum. A China comunista tem bilionário. E Singapura, campeã d
 CARAMELO: [confuso] Então todo mundo mistura?
 POMBO: Mistura. A briga é a receita.
 CARIMBO: [desconfiado] DISCUTÍVEL! Muito discutível!
-CARAMELO: [para o público] E você? Apertava o vermelho ou o dourado? Comenta aí, porra!
+CARAMELO: [para o público] Eu ia no vermelho! Tem escola e médico! Só quero meu carro antes de morrer, porra! E você? Comenta aí!
 
 ## Checagem (por resumos de busca)
 
@@ -57,6 +62,9 @@ CARAMELO: [para o público] E você? Apertava o vermelho ou o dourado? Comenta a
 |---|---|
 | Fila de uns 12 anos por um Trabant | Fontes falam em 10 a 13 anos, média de 12 (Wikipédia, Motorpasión, Cronista) |
 | Quase todo mundo tinha emprego; partido único; preços e produção definidos pelo Estado | Pleno emprego como meta e desemprego em massa só depois do fim do sistema: estudo publicado pela FGV. Partido único: conhecimento histórico geral |
+| Rússia: 3 em cada 10 sabiam ler; depois 3 em cada 4 | Censo de 1897: 28,4%. Censo de 1937: 75% (Wikipedia, Likbez). A tela avisa os anos |
+| Cuba chegou a ter uns 8 médicos por mil pessoas | OCDE: 8,4. Caiu nos últimos anos, por isso "chegou a ter" |
+| Primeiro homem no espaço | Yuri Gagarin, União Soviética, 12/4/1961 (Folha PE) |
 | Na teoria de Marx, o Estado desaparece no fim | Confirmado: ideia de Marx, formulada por Engels (marxists.org) |
 | 7 em cada 10 dependem só do SUS | IBGE, PNS 2019: 71,5% |
 | Casa em South Fulton, Tennessee, 29/9/2010 | NPR, NBC News. Taxa de US$ 75. O corpo de bombeiros era municipal, por isso o carimbo avisa. Não fazer piada com a família |
