@@ -101,7 +101,7 @@ window.renderFrame=t=>{
    if(em(q,b))o+=ate(10).map(i=>I(JG.predinho(i<8?'#e2304f':'#9a96a8',4+i%2),130+i%5*205,690+Math.floor(i/5)*345,1.02,q+i*.08,b)).join('')}
   if(em(P(30),N(30)))o+=I(JG.panela(t),540,830,1.25,P(30),N(30));
   // painel do jogo
-  {let q=MODO.length-1;while(t<MODO[q][0])q--;const M=MODO[q],g=BUG.some(b=>em(...b)),s=g&&t%.5<.25?'BUG! BUG! BUG!':M[2]?(M[2].length<15&&!/DESL|MIST/.test(M[2])||/100/.test(M[2])?'MODO: ':'')+M[2]:'',w=larg(s,52,'A')+130;if(s)o+=`<rect x="14" y="14" width="1052" height="1160" rx="34" fill="none" stroke="${g&&t%.5<.25?'#fff':M[1]}" stroke-width="14"/><g transform="translate(540 76)"><rect x="${-w/2}" y="-42" width="${w}" height="84" rx="42" fill="#140a06" stroke="${M[1]}" stroke-width="8"/><circle cx="${-w/2+48}" r="15" fill="${t%.8<.4?'#ff3b4e':'#5a1420'}"/><text x="26" y="20" font-size="52" fill="#fff">${s}</text></g>`;
+  {let q=MODO.length-1;while(t<MODO[q][0])q--;const M=MODO[q],g=BUG.some(b=>em(...b)),s=g&&t%.5<.25?'BUG! BUG! BUG!':M[2]?(M[2].length<15&&!/DESL|MIST/.test(M[2])||/100/.test(M[2])?'MODO: ':'')+M[2]:'',w=larg(s,52,'A')+130;if(s)o+=`<g transform="translate(540 76)"><rect x="${-w/2}" y="-42" width="${w}" height="84" rx="42" fill="#140a06" stroke="${M[1]}" stroke-width="8"/><circle cx="${-w/2+48}" r="15" fill="${t%.8<.4?'#ff3b4e':'#5a1420'}"/><text x="26" y="20" font-size="52" fill="#fff">${s}</text></g>`;
    if(g)o+=ate(5).map(i=>{const y=330+(i*191+Math.floor(t*12)*137)%780;return`<rect x="${20+(i*83+Math.floor(t*12)*61)%500}" y="${y}" width="${160+i*70}" height="12" fill="${i%2?'#fff':'#35e0ff'}" opacity=".55"/>`}).join('')}
  }
  if(mapa)o+=ET.map(e=>etq(e,t)).join('');$('#ov').innerHTML=(cri?'':o);
