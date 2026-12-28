@@ -13,7 +13,7 @@ POMBO: [seco] Ninguém.
 
 **2. A DESCULPA**
 CARAMELO: [indignado] Então por que jogaram bomba?!
-POMBO: O governo americano fala em drones e mísseis. Só não mostrou a prova.
+POMBO: O governo americano fala em drones e mísseis. O Trump postou fotos, mas ninguém de fora confirmou.
 CARAMELO: [chocado] Caralho! Eu já vi esse filme!
 POMBO: [seco] Iraque, dois mil e três. Juraram que tinha arma de destruição em massa. Nunca acharam.
 
@@ -44,7 +44,7 @@ CARAMELO: [para o público] E você? Foi defesa ou foi covardia? Comenta aí!
 | Fala | Situação |
 |---|---|
 | Ataque às 2h (Washington) de 28/12; F-35; 32 bombas segundo Trump; estaleiro e instalação militar em Havana | NBC, CNBC, Al Jazeera, Military.com, Agência Brasil |
-| Justificativa: drones e mísseis; prova não apresentada | NBC, ABC News, MS NOW (parlamentares dizem que não receberam prova) |
+| Justificativa: drones e mísseis; Trump postou fotos em 28/12, sem confirmação independente | NBC (não conseguiu verificar), Defence Blog; especialistas ouvidos pelo NYT não veem ameaça urgente |
 | Iraque 2003: armas nunca encontradas | Fato histórico (relatório Duelfer, 2004) |
 | Carta da ONU, artigos 2(4), 42 e 51 | Texto da Carta |
 | Congresso não votou; republicanos Cassidy, Paul e Massie criticaram | Yahoo, NBC. Trump diz que avisou o Congresso pouco antes |
