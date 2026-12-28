@@ -12,7 +12,7 @@ Autorizada pelo dono do canal em 27/12/2026: escolher a notícia, fazer o vídeo
 - 2 ou mais fontes confiáveis para cada fato, com data conferida. Não repetir assunto já feito.
 - Mesma régua para todos os lados. Investigado não é condenado: usar "segundo", "diz que", e dar a versão de quem é criticado.
 - Fora: vítimas, tragédias, massacres, crianças, vida íntima, doença, e acusação sem apuração oficial.
-- Não refazer sem ele pedir: Banco Master (ep. 8) e simulador comunista × capitalista (ep. 9), que ele cancelou.
+- Não refazer sem ele pedir: Banco Master (ep. 8), simulador comunista × capitalista (ep. 9) e família no governo (ep. 12), que ele cancelou.
 
 ## Roteiro
 - 6 partes, 1min30 a 2min. Gancho forte na primeira fala, com palavrão. Caramelo burro e gritão, Pombo seco com os fatos, Carimbo dá FATO, NEGADO, CALMA, DISCUTÍVEL ou APROVADO.
