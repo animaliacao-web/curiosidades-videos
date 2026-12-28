@@ -1,0 +1,108 @@
+{
+"car": [
+{
+"t": "Tropa! Bombardearam Cuba e a briga começou no Brasil, porra!",
+"a": 0,
+"b": 4.53
+},
+{
+"t": "Caralho! E quem atirou primeiro?!",
+"a": 4.96,
+"b": 7.2
+},
+{
+"t": "E o Lula fez o quê?",
+"a": 7.57,
+"b": 8.82
+},
+{
+"t": "Uma carta?! Contra avião de guerra?! Manda por Sedex, pelo menos!",
+"a": 9.12,
+"b": 13.76
+},
+{
+"t": "E o Nikolas?",
+"a": 14.21,
+"b": 15.28
+},
+{
+"t": "O exército sou eu! E eu não vou nem até a padaria!",
+"a": 15.58,
+"b": 19.16
+},
+{
+"t": "Então quem tá certo, porra?!",
+"a": 19.45,
+"b": 21.28
+},
+{
+"t": "Na minha não cabe nem uma! Já sei! Vamos resolver no grupo da família!",
+"a": 21.48,
+"b": 26.34
+},
+{
+"t": "E você? Tá com quem condenou ou com quem comemorou? Comenta aí!",
+"a": 26.76,
+"b": 31.07
+}
+],
+"pom": [
+{
+"t": "Aqui não caiu bomba. Caiu postagem.",
+"a": 0,
+"b": 2.77
+},
+{
+"t": "O governo Lula condenou o ataque. E o presidente do PT chamou de criminoso.",
+"a": 3.57,
+"b": 7.95
+},
+{
+"t": "Chamou reunião de emergência. E vai mandar uma carta pra ONU.",
+"a": 9.03,
+"b": 12.71
+},
+{
+"t": "Do outro lado, aliados de Bolsonaro comemoraram. Eduardo Bolsonaro disse que é um caminho pra liberdade.",
+"a": 13.59,
+"b": 20.36
+},
+{
+"t": "Ironizou. Perguntou se o exército do Lula vai deixar Cuba na mão.",
+"a": 21.4,
+"b": 24.64
+},
+{
+"t": "O governo diz que atacar Cuba é atacar a soberania da América Latina toda.",
+"a": 26.22,
+"b": 30.27
+},
+{
+"t": "A direita responde que Cuba é uma ditadura, e que o povo de lá merece liberdade.",
+"a": 32.59,
+"b": 37.16
+},
+{
+"t": "Dá pra achar que Cuba é ditadura e achar que a bomba foi errada. As duas coisas cabem na mesma cabeça.",
+"a": 38.85,
+"b": 44.9
+}
+],
+"cri": [
+{
+"t": "FATO! A Constituição do Brasil defende a não intervenção!",
+"a": 0,
+"b": 5.17
+},
+{
+"t": "FATO! Cuba tem partido único e prende opositor!",
+"a": 6.59,
+"b": 11.34
+},
+{
+"t": "NEGADO! Aí é que começa a guerra!",
+"a": 15.24,
+"b": 18.35
+}
+]
+}
