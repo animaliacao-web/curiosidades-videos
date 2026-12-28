@@ -3,8 +3,8 @@
 Autorizada pelo dono do canal em 27/12/2026: escolher a notícia, fazer o vídeo e postar sozinho, sem pedir permissão a cada passo. Ele pode parar ou cancelar quando quiser, e isso vale na hora.
 
 ## Limites
-- No máximo **1 vídeo por dia**, às 12h (São Paulo), no YouTube (Shorts) e no TikTok. Se o dia já tem vídeo, não fazer outro.
-- Gemini: 10 vozes por dia (3 por episódio). Se der erro 429, não insistir. Nunca pagar nem usar outra conta.
+- **3 vídeos por dia**, às 12h, 18h e 21h (São Paulo), no YouTube (Shorts) e no TikTok (pedido de 28/12/2026). Assuntos diferentes. Só preencher horário vazio; nunca passar de 3.
+- Gemini: 10 vozes por dia (3 por episódio, 9 no total: quase não sobra para regravar). Se der erro 429, não insistir. Nunca pagar nem usar outra conta.
 - Na dúvida sobre um fato, trocar de assunto. Sem assunto seguro, **não postar** e avisar.
 
 ## Escolha do assunto
