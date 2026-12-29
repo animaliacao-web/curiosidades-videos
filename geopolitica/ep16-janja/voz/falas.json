@@ -1,0 +1,123 @@
+{
+"car": [
+{
+"t": "Tropa! A Justiça chamou o Lula e a Janja, porra!",
+"a": 0.01,
+"b": 3.31
+},
+{
+"t": "Caralho! Vão ser presos?!",
+"a": 3.76,
+"b": 5.45
+},
+{
+"t": "Apoio? Tipo carregar a mala?",
+"a": 5.91,
+"b": 8.5
+},
+{
+"t": "E eu aqui, general, carregando meu próprio osso!",
+"a": 8.83,
+"b": 11.97
+},
+{
+"t": "E reclamaram de quê?",
+"a": 12.29,
+"b": 13.57
+},
+{
+"t": "E alguém conferiu, porra?",
+"a": 14.0,
+"b": 15.71
+},
+{
+"t": "Mas o que faz uma primeira-dama?",
+"a": 16.17,
+"b": 18.04
+},
+{
+"t": "Trabalha e não recebe?! Igual a mim!",
+"a": 18.46,
+"b": 21.21
+},
+{
+"t": "Já sei! Vou assinar um decreto! Três soldados só pra coçar minha barriga!",
+"a": 21.67,
+"b": 26.15
+},
+{
+"t": "E você? Primeira-dama deve ter apoio do governo, sim ou não? Comenta aí!",
+"a": 26.69,
+"b": 31.12
+}
+],
+"pom": [
+{
+"t": "Pra se defender. Numa ação contra um decreto.",
+"a": 0,
+"b": 3.76
+},
+{
+"t": "Em dois mil e vinte e cinco, o Lula assinou um decreto. O gabinete dele passou a dar apoio à primeira-dama.",
+"a": 4.39,
+"b": 9.52
+},
+{
+"t": "Apoio nas atividades de interesse público.",
+"a": 10.12,
+"b": 12.95
+},
+{
+"t": "Dois políticos de direita entraram na Justiça. Lucas Pavanato e Fernando Holiday.",
+"a": 13.5,
+"b": 18.1
+},
+{
+"t": "Dizem que a Constituição e a lei não permitem dar essa estrutura pra ela.",
+"a": 18.69,
+"b": 22.47
+},
+{
+"t": "O governo responde que o trabalho dela é voluntário, sem salário. E que o decreto não aumentou o gasto.",
+"a": 23.11,
+"b": 29.51
+},
+{
+"t": "O Tribunal de Contas analisou viagens e equipe. Arquivou, sem apontar irregularidade.",
+"a": 30.23,
+"b": 35.41
+},
+{
+"t": "Representa o presidente em eventos e projetos. Sem mandar no governo.",
+"a": 36.04,
+"b": 39.91
+},
+{
+"t": "Você não trabalha.",
+"a": 40.53,
+"b": 41.4
+}
+],
+"cri": [
+{
+"t": "CALMA! Não é condenação! É só a hora da defesa!",
+"a": 0,
+"b": 4.22
+},
+{
+"t": "FATO! Primeira-dama não é cargo público! Ninguém vota nela!",
+"a": 4.67,
+"b": 9.69
+},
+{
+"t": "CALMA! Essa ação é outra! A juíza ainda não decidiu!",
+"a": 10.21,
+"b": 14.64
+},
+{
+"t": "NEGADO!",
+"a": 15.23,
+"b": 16.3
+}
+]
+}
