@@ -1,0 +1,128 @@
+{
+"car": [
+{
+"t": "Tropa! O cara xingou o Lula e foi arrancado do avião, porra!",
+"a": 0.18,
+"b": 4.53
+},
+{
+"t": "Caralho! Agora é proibido xingar presidente?!",
+"a": 5.23,
+"b": 7.96
+},
+{
+"t": "E xingou só o Lula?",
+"a": 8.36,
+"b": 9.7
+},
+{
+"t": "Puta merda! Xingou quem traz o biscoito!",
+"a": 10.21,
+"b": 12.47
+},
+{
+"t": "Ué, e é proibido?",
+"a": 12.94,
+"b": 14.24
+},
+{
+"t": "Então foi por política, general!",
+"a": 14.78,
+"b": 16.46
+},
+{
+"t": "E os outros passageiros?",
+"a": 17.08,
+"b": 18.33
+},
+{
+"t": "Mas eu posso criticar o presidente?",
+"a": 18.94,
+"b": 20.79
+},
+{
+"t": "Eu também já fui expulso de um avião!",
+"a": 21.23,
+"b": 23.15
+},
+{
+"t": "Eu mordi o piloto!",
+"a": 23.86,
+"b": 25.03
+},
+{
+"t": "E você? Tirar o cara do avião foi certo ou exagero? Comenta aí!",
+"a": 25.7,
+"b": 29.8
+}
+],
+"pom": [
+{
+"t": "No domingo. Em Confins, Minas Gerais.",
+"a": 0,
+"b": 2.99
+},
+{
+"t": "O voo da Azul ia pra Ipatinga. O passageiro tinha sinais de embriaguez e fez tumulto.",
+"a": 5.21,
+"b": 10.3
+},
+{
+"t": "A tripulação também.",
+"a": 11.71,
+"b": 12.8
+},
+{
+"t": "Mandaram ele descer. Ele não quis. Disse que beber não é proibido.",
+"a": 14.48,
+"b": 18.75
+},
+{
+"t": "A Polícia Federal entrou e tirou ele à força.",
+"a": 20.8,
+"b": 23.02
+},
+{
+"t": "A Azul diz que foi pelo comportamento.",
+"a": 24.85,
+"b": 26.62
+},
+{
+"t": "Segundo a empresa, foram pro voo seguinte.",
+"a": 28.78,
+"b": 30.53
+},
+{
+"t": "Pode. Lula, Bolsonaro, qualquer um. Criticar é direito.",
+"a": 32.85,
+"b": 36.54
+},
+{
+"t": "Por quê?",
+"a": 38.38,
+"b": 38.8
+}
+],
+"cri": [
+{
+"t": "CALMA! Não foi bem assim!",
+"a": 0,
+"b": 2.13
+},
+{
+"t": "FATO! Beber pode! Fazer tumulto no avião, não!",
+"a": 2.79,
+"b": 6.67
+},
+{
+"t": "CALMA! Só não pode atrapalhar o voo!",
+"a": 7.24,
+"b": 9.79
+},
+{
+"t": "NEGADO!",
+"a": 10.33,
+"b": 11.04
+}
+]
+}
