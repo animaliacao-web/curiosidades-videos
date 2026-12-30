@@ -1,0 +1,5 @@
+{
+  "permissions": {
+    "allow": ["mcp__Buffer__create_post"]
+  }
+}
