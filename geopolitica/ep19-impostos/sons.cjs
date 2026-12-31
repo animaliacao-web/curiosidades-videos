@@ -1,0 +1,4 @@
+// Le do video.html os momentos de foto, desenho e corte. Uso: node sons.cjs saida.json
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');
+(async()=>{const d=path.join(__dirname,'src'),s=http.createServer((q,r)=>{const f=path.join(d,decodeURIComponent(q.url.split('?')[0]));fs.readFile(f,(e,b)=>{r.writeHead(e?404:200,{'content-type':f.endsWith('.html')?'text/html':f.endsWith('.js')?'text/javascript':'application/octet-stream'});r.end(b)})}).listen(0);
+const b=await chromium.launch(),p=await b.newPage();p.on('pageerror',e=>console.log('erro',e.message));await p.goto(`http://localhost:${s.address().port}/video.html`);await p.waitForFunction(()=>window.READY,null,{timeout:40000});const o=await p.evaluate(()=>window.SONS);fs.writeFileSync(process.argv[2],JSON.stringify(o));console.log(Object.entries(o).map(([k,v])=>k+' '+v.length).join(', '));await b.close();s.close()})()

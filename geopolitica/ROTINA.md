@@ -9,6 +9,8 @@ Autorizada pelo dono do canal em 27/12/2026: escolher a notícia, fazer o vídeo
 
 ## Escolha do assunto
 - Brasil primeiro, mundo depois. Atual, fácil de explicar em até 2 minutos, rende piada.
+- **Só assunto com peso** (pedido de 30/12/2026): mexe com bolso, direitos ou vida de muita gente; envolve poder de verdade; tem conflito que dá vontade de saber o fim; ou ensina algo. Fora: vereador de cidade pequena, passageiro bêbado, xingamento, gafe, fofoca.
+- Ouvir o fim de cada gravação: o Gemini às vezes inventa palavras depois da última fala.
 - 2 ou mais fontes confiáveis para cada fato, com data conferida. Não repetir assunto já feito.
 - Mesma régua para todos os lados. Investigado não é condenado: usar "segundo", "diz que", e dar a versão de quem é criticado.
 - Fora: vítimas, tragédias, massacres, crianças, vida íntima, doença, e acusação sem apuração oficial.
