@@ -1,0 +1,108 @@
+{
+"car": [
+{
+"t": "Tropa! O Trump chamou Taiwan de China! Fodeu, caralho!",
+"a": 0,
+"b": 3.87
+},
+{
+"t": "Puta merda! Um parêntese pode dar guerra?!",
+"a": 4.35,
+"b": 7.64
+},
+{
+"t": "Tipo o vizinho falar que o meu quintal é dele?",
+"a": 7.98,
+"b": 10.68
+},
+{
+"t": "Então pode ficar com o quintal!",
+"a": 11.15,
+"b": 13.07
+},
+{
+"t": "E os Estados Unidos? Mudaram de lado?!",
+"a": 13.48,
+"b": 15.89
+},
+{
+"t": "Se der treta, eu fico sem celular?!",
+"a": 16.28,
+"b": 18.37
+},
+{
+"t": "Tudo isso por causa de batatinha?!",
+"a": 18.85,
+"b": 21.37
+},
+{
+"t": "Já sei! Vou fazer chip no Brasil! Sabor churrasco!",
+"a": 21.97,
+"b": 26.21
+},
+{
+"t": "E você? Os Estados Unidos deviam defender Taiwan ou ficar fora? Comenta aí!",
+"a": 26.48,
+"b": 31.07
+}
+],
+"pom": [
+{
+"t": "Foi num post. Ele escreveu que quase todo chip é feito na China. E botou Taiwan entre parênteses.",
+"a": 0,
+"b": 6.24
+},
+{
+"t": "Taiwan é uma ilha que tem governo, eleição e exército próprios. Mas a China diz que a ilha é dela.",
+"a": 7.1,
+"b": 13.16
+},
+{
+"t": "Tipo. Só que o vizinho tem bomba atômica.",
+"a": 14.12,
+"b": 16.62
+},
+{
+"t": "A ilha respondeu: Taiwan é Taiwan. E a China respondeu que só existe uma China.",
+"a": 17.5,
+"b": 22.28
+},
+{
+"t": "E por que isso importa? Porque em Taiwan fica a maior fábrica de chips por encomenda do mundo. Seu celular pode ter um.",
+"a": 23.13,
+"b": 29.66
+},
+{
+"t": "Você nem tem celular.",
+"a": 30.28,
+"b": 31.91
+},
+{
+"t": "O Trump tava reclamando de uma lei que limita a venda de chips avançados pra China. Pra ele, isso estraga a relação dos dois países.",
+"a": 32.79,
+"b": 40.68
+}
+],
+"cri": [
+{
+"t": "CALMA! Ninguém declarou guerra!",
+"a": 0,
+"b": 3.1
+},
+{
+"t": "DISCUTÍVEL! O governo americano diz que nada mudou!",
+"a": 3.5,
+"b": 8.03
+},
+{
+"t": "NEGADO! Chip de computador não é batata!",
+"a": 8.45,
+"b": 12.73
+},
+{
+"t": "NEGADO!",
+"a": 13.26,
+"b": 14.22
+}
+]
+}

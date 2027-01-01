@@ -1,0 +1,108 @@
+{
+"car": [
+{
+"t": "Tropa! O imposto da gasolina subiu hoje! Feliz ano novo é o caralho!",
+"a": 0,
+"b": 5.27
+},
+{
+"t": "Puta merda! Eu nem curei a ressaca!",
+"a": 5.55,
+"b": 8.07
+},
+{
+"t": "Ué! Então ainda tem desconto?",
+"a": 8.48,
+"b": 10.72
+},
+{
+"t": "Desconto com validade? Igual iogurte?!",
+"a": 11.09,
+"b": 14.07
+},
+{
+"t": "Sete centavos? Isso não compra nem uma bala!",
+"a": 14.55,
+"b": 17.97
+},
+{
+"t": "Então de cada quatro litros, um é só imposto do estado?!",
+"a": 18.49,
+"b": 22.23
+},
+{
+"t": "Nada? Existe posto assim?!",
+"a": 22.71,
+"b": 25.09
+},
+{
+"t": "Já sei! Vou inventar um carro movido a salsicha!",
+"a": 25.5,
+"b": 28.67
+},
+{
+"t": "E na sua cidade? Quanto tá o litro da gasolina? Comenta aí!",
+"a": 29.22,
+"b": 32.57
+}
+],
+"pom": [
+{
+"t": "Dez centavos por litro, na gasolina que sai da refinaria. E em fevereiro tem outro aumento.",
+"a": 0,
+"b": 5.65
+},
+{
+"t": "O governo federal dava um desconto de oitenta e nove centavos no imposto de cada litro. Agora são setenta e nove.",
+"a": 6.18,
+"b": 12.43
+},
+{
+"t": "Tem. Mas só tá garantido até o fim de janeiro.",
+"a": 13.01,
+"b": 15.69
+},
+{
+"t": "Em primeiro de fevereiro sobe o ICMS, que é o imposto dos estados. Mais sete centavos por litro.",
+"a": 16.22,
+"b": 22.39
+},
+{
+"t": "O litro custa, em média, seis e quarenta e quatro. Só o ICMS já leva quase um quarto disso.",
+"a": 22.92,
+"b": 28.42
+},
+{
+"t": "Quase isso. E ainda faltam os outros impostos.",
+"a": 29.11,
+"b": 31.8
+},
+{
+"t": "Quanto vai subir pra você, ninguém sabe. O posto pode repassar tudo, só um pouco, ou nada.",
+"a": 32.36,
+"b": 38.12
+}
+],
+"cri": [
+{
+"t": "CALMA! Subir o imposto não é a mesma coisa que subir na bomba!",
+"a": 0,
+"b": 4.97
+},
+{
+"t": "NEGADO! Num tanque de cinquenta litros, são três reais e cinquenta!",
+"a": 5.49,
+"b": 10.72
+},
+{
+"t": "DISCUTÍVEL! Pesquisa o preço antes de encher!",
+"a": 11.25,
+"b": 15.02
+},
+{
+"t": "NEGADO!",
+"a": 15.7,
+"b": 16.87
+}
+]
+}
