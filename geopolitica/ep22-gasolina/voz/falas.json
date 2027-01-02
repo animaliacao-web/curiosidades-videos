@@ -1,49 +1,49 @@
 {
 "car": [
 {
-"t": "Tropa! O imposto da gasolina subiu hoje! Feliz ano novo é o caralho!",
+"t": "Tropa! O imposto da gasolina subiu! Feliz ano novo é o caralho!",
 "a": 0,
-"b": 5.27
+"b": 4.94
 },
 {
 "t": "Puta merda! Eu nem curei a ressaca!",
-"a": 5.55,
-"b": 8.07
+"a": 5.22,
+"b": 7.74
 },
 {
 "t": "Ué! Então ainda tem desconto?",
-"a": 8.48,
-"b": 10.72
+"a": 8.15,
+"b": 10.39
 },
 {
 "t": "Desconto com validade? Igual iogurte?!",
-"a": 11.09,
-"b": 14.07
+"a": 10.76,
+"b": 13.74
 },
 {
 "t": "Sete centavos? Isso não compra nem uma bala!",
-"a": 14.55,
-"b": 17.97
+"a": 14.22,
+"b": 17.64
 },
 {
 "t": "Então de cada quatro litros, um é só imposto do estado?!",
-"a": 18.49,
-"b": 22.23
+"a": 18.16,
+"b": 21.9
 },
 {
 "t": "Nada? Existe posto assim?!",
-"a": 22.71,
-"b": 25.09
+"a": 22.38,
+"b": 24.76
 },
 {
 "t": "Já sei! Vou inventar um carro movido a salsicha!",
-"a": 25.5,
-"b": 28.67
+"a": 25.17,
+"b": 28.34
 },
 {
 "t": "E na sua cidade? Quanto tá o litro da gasolina? Comenta aí!",
-"a": 29.22,
-"b": 32.57
+"a": 28.89,
+"b": 32.24
 }
 ],
 "pom": [

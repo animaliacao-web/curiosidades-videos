@@ -1,12 +1,12 @@
 # O IMPOSTO DA GASOLINA SUBIU ⛽
 
 Formato: Shorts, em pé.
-Título: **O imposto da GASOLINA subiu HOJE. E em fevereiro sobe DE NOVO ⛽💸**
+Título: **O imposto da GASOLINA subiu. E em fevereiro sobe DE NOVO ⛽💸**
 
 ## Falas
 
 **1. O GANCHO**
-CARAMELO: [gritando] Tropa! O imposto da gasolina subiu hoje! Feliz ano novo é o caralho!
+CARAMELO: [gritando] Tropa! O imposto da gasolina subiu! Feliz ano novo é o caralho!
 POMBO: [seco] Dez centavos por litro, na gasolina que sai da refinaria. E em fevereiro tem outro aumento.
 CARAMELO: [desesperado] Puta merda! Eu nem curei a ressaca!
 CARIMBO: [grita] CALMA! Subir o imposto não é a mesma coisa que subir na bomba!
@@ -37,7 +37,7 @@ CARAMELO: [animado] Já sei! Vou inventar um carro movido a salsicha!
 CARIMBO: [grita] NEGADO!
 CARAMELO: [para o público] E na sua cidade? Quanto tá o litro da gasolina? Comenta aí!
 
-## Checagem (por resumos de busca, 1/1/2027)
+## Checagem (por resumos de busca, 2/1/2027)
 
 | Fala | Situação |
 |---|---|

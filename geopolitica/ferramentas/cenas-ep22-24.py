@@ -108,6 +108,6 @@ const ET=[['POST DE 27/12/2026',540,1125,P(1)+.4,N(1),.85],['TEM GOVERNO, ELEIÇ
   else if(t<P(19,'comenta'))v=J(JJ.nome('DEFENDER',430),290,1640,1.15,P(19,'deviam'))+J(JJ.nome('FICAR FORA',460),790,1640,1.1,P(19,'ficar'));
 """,
 """ if(cri&&t>P(10,'o governo')&&t<N(10))ti+=etq(['SEGUNDO O DEPARTAMENTO DE ESTADO',540,1420,P(10,'o governo'),N(10),.78],t);""")
-capa('ep22-gasolina',IMP,('IMPOSTO DA',180),('GASOLINA!',210),"${g(540,880,1.3,ND.posto)}",'SUBIU HOJE E VAI','SUBIR DE NOVO',108,130)
+capa('ep22-gasolina',IMP,('IMPOSTO DA',180),('GASOLINA!',210),"${g(540,880,1.3,ND.posto)}",'JÁ SUBIU E VAI','SUBIR DE NOVO',108,130)
 capa('ep23-streaming',IMP,('NOVA LEI DA',180),('NETFLIX!',225),"${g(540,850,1.3,ND.tv('10%','BRASIL'))}",'FILME BRASILEIRO','OBRIGATÓRIO?',108,130)
 capa('ep24-taiwan',IMP,('TAIWAN É',200),('CHINA?!',230),"${g(540,870,1.35,ND.chip)}",'TRUMP POSTOU','E DEU TRETA',118,130)
