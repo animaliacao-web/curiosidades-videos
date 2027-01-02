@@ -1,0 +1,188 @@
+{
+"car": [
+{
+"t": "Tropa! Acabou a briga! Estados Unidos e China fizeram as pazes!",
+"a": 0,
+"b": 4.82
+},
+{
+"t": "Paz com prazo de validade?",
+"a": 5.56,
+"b": 7.74
+},
+{
+"t": "Isso não é paz, porra, é boleto adiado!",
+"a": 8.56,
+"b": 11.42
+},
+{
+"t": "Na mesma semana?!",
+"a": 12.02,
+"b": 13.75
+},
+{
+"t": "A zero?! Caralho! Nem Brasil e Alemanha foi tão feio!",
+"a": 14.45,
+"b": 18.74
+},
+{
+"t": "Ah, o bom não pode. Mas a sobra ele vende.",
+"a": 19.49,
+"b": 22.81
+},
+{
+"t": "E o Trump?",
+"a": 23.39,
+"b": 24.18
+},
+{
+"t": "Então não vai assinar.",
+"a": 24.67,
+"b": 25.98
+},
+{
+"t": "Puta que pariu.",
+"a": 26.47,
+"b": 27.96
+},
+{
+"t": "Com míssil?",
+"a": 28.56,
+"b": 29.38
+},
+{
+"t": "Pedra?!",
+"a": 29.82,
+"b": 30.53
+},
+{
+"t": "Então ela pode fechar a torneira?",
+"a": 31.11,
+"b": 32.91
+},
+{
+"t": "E quem mais tem essa pedra?",
+"a": 33.46,
+"b": 34.99
+},
+{
+"t": "Tamo rico, caralho!",
+"a": 35.53,
+"b": 37.24
+},
+{
+"t": "Tamo rico no papel.",
+"a": 37.81,
+"b": 39.1
+},
+{
+"t": "Então eles tão juntos ou separados?",
+"a": 39.63,
+"b": 41.47
+},
+{
+"t": "Igual meus pais.",
+"a": 41.95,
+"b": 43.07
+},
+{
+"t": "E o Brasil? Fica com quem? Estados Unidos, China ou cobra dos dois? Comenta aí, porra!",
+"a": 43.58,
+"b": 49.67
+}
+],
+"pom": [
+{
+"t": "Por seis meses.",
+"a": 0,
+"b": 0.83
+},
+{
+"t": "Trégua comercial. Ia vencer em janeiro. Esticaram até dez de julho.",
+"a": 1.43,
+"b": 5.52
+},
+{
+"t": "Só que, na mesma semana, o Congresso americano aprovou uma lei contra a China.",
+"a": 6.16,
+"b": 10.82
+},
+{
+"t": "Trezentos e trinta e um a zero na Câmara.",
+"a": 11.55,
+"b": 13.36
+},
+{
+"t": "A lei proíbe vender pra China os chips mais potentes de inteligência artificial. Os mais fracos ainda podem, com licença.",
+"a": 13.9,
+"b": 20.8
+},
+{
+"t": "Disse que a lei pode causar muitos problemas.",
+"a": 21.49,
+"b": 23.91
+},
+{
+"t": "Disse que vai assinar.",
+"a": 24.57,
+"b": 25.52
+},
+{
+"t": "A China não gostou. Prometeu revidar.",
+"a": 26.09,
+"b": 28.3
+},
+{
+"t": "Pior. Com pedra.",
+"a": 29.03,
+"b": 30.76
+},
+{
+"t": "Terras raras. Vai em celular, carro elétrico e até caça. E a China produz mais de dois terços do mundo.",
+"a": 31.61,
+"b": 38.17
+},
+{
+"t": "A segunda maior reserva do mundo é a nossa.",
+"a": 38.96,
+"b": 40.86
+},
+{
+"t": "O Brasil produz meio por cento.",
+"a": 41.61,
+"b": 43.12
+},
+{
+"t": "É como ter a churrasqueira, a carne e o carvão. E pedir pizza.",
+"a": 43.85,
+"b": 47.44
+},
+{
+"t": "Um precisa do chip. O outro precisa da pedra. Ninguém se ama. Mas ninguém consegue sair de casa.",
+"a": 48.21,
+"b": 54.38
+}
+],
+"cri": [
+{
+"t": "ACEITO!",
+"a": 0.05,
+"b": 1.22
+},
+{
+"t": "FATO!",
+"a": 2.85,
+"b": 3.59
+},
+{
+"t": "DISCUTÍVEL! Segundo fontes da Reuters, ela estuda. Não decidiu!",
+"a": 4.6,
+"b": 11.0
+},
+{
+"t": "PRÓXIMO!",
+"a": 12.37,
+"b": 13.34
+}
+]
+}

@@ -1,0 +1,108 @@
+{
+"car": [
+{
+"t": "Tropa! Quase sessenta e nove bilhões de reais pros políticos escolherem onde gastar, porra!",
+"a": 0,
+"b": 6.52
+},
+{
+"t": "Puta merda! Dá pra comprar quanta salsicha?",
+"a": 6.89,
+"b": 10.29
+},
+{
+"t": "Tipo um vale-presente?",
+"a": 10.7,
+"b": 13.0
+},
+{
+"t": "Eu?! Mas eu nem trabalho!",
+"a": 13.5,
+"b": 15.65
+},
+{
+"t": "Caralho! Alguém chama a polícia!",
+"a": 16.1,
+"b": 18.25
+},
+{
+"t": "Então quem manda no dinheiro?!",
+"a": 18.67,
+"b": 20.44
+},
+{
+"t": "E quem tá certo?",
+"a": 20.89,
+"b": 21.97
+},
+{
+"t": "Já sei! Emenda do Caramelo! Um bilhão pra poste novo!",
+"a": 22.37,
+"b": 26.55
+},
+{
+"t": "E você? Quem devia escolher: o presidente ou o Congresso? Comenta aí!",
+"a": 27.14,
+"b": 31.54
+}
+],
+"pom": [
+{
+"t": "Sessenta e oito vírgula sete. É recorde. O Congresso já aprovou.",
+"a": 0,
+"b": 4.8
+},
+{
+"t": "Chama emenda. O deputado ou o senador aponta uma obra, um hospital, uma cidade. E o governo paga.",
+"a": 5.67,
+"b": 12.88
+},
+{
+"t": "Tipo. Só que quem paga o presente é você.",
+"a": 13.7,
+"b": 16.39
+},
+{
+"t": "O governo tinha proposto menos. O Congresso aumentou. E o Lula chamou de quase um assalto.",
+"a": 17.2,
+"b": 23.19
+},
+{
+"t": "E tem mais. Uns quarenta e cinco bilhões são de pagamento obrigatório. O presidente não pode simplesmente dizer não.",
+"a": 24.25,
+"b": 30.85
+},
+{
+"t": "Os dois. Por isso eles vivem brigando.",
+"a": 31.61,
+"b": 33.92
+},
+{
+"t": "Quem defende diz que o deputado conhece a cidade dele. Quem critica diz que falta transparência.",
+"a": 34.92,
+"b": 40.72
+}
+],
+"cri": [
+{
+"t": "CALMA! Esse dinheiro não é salário deles!",
+"a": 0,
+"b": 3.55
+},
+{
+"t": "CALMA! Foi jeito de falar! Emenda tá na Constituição!",
+"a": 4.09,
+"b": 8.99
+},
+{
+"t": "DISCUTÍVEL! Mas dinheiro público tem que ter nota e endereço!",
+"a": 9.7,
+"b": 15.01
+},
+{
+"t": "NEGADO!",
+"a": 15.74,
+"b": 16.64
+}
+]
+}

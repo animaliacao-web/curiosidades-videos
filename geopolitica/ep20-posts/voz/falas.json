@@ -1,0 +1,108 @@
+{
+"car": [
+{
+"t": "Tropa! Tem gente pagando até cem mil dólares por mês pra ler o Trump antes de você, porra!",
+"a": 0,
+"b": 6.34
+},
+{
+"t": "Cem mil dólares?! Eu não leio nem minha conta de luz!",
+"a": 6.65,
+"b": 10.35
+},
+{
+"t": "Mais rápido quanto? Uma semana?",
+"a": 10.73,
+"b": 12.83
+},
+{
+"t": "Dezessete segundos?! Eu demoro mais que isso pra lembrar meu nome!",
+"a": 13.09,
+"b": 17.15
+},
+{
+"t": "Caralho! É tipo ver a prova antes da turma!",
+"a": 17.49,
+"b": 20.45
+},
+{
+"t": "E mandou fechar a lojinha?",
+"a": 20.67,
+"b": 22.54
+},
+{
+"t": "É comum? Então eu também quero vender!",
+"a": 22.84,
+"b": 25.1
+},
+{
+"t": "Meu latido! Cem mil por mês, e você escuta antes do vizinho!",
+"a": 25.52,
+"b": 29.64
+},
+{
+"t": "E você? Isso é negócio ou é sacanagem? Comenta aí!",
+"a": 29.92,
+"b": 33.05
+}
+],
+"pom": [
+{
+"t": "É sério. E um juiz americano disse que isso provavelmente fere a Constituição.",
+"a": 0,
+"b": 4.59
+},
+{
+"t": "A empresa dona da rede social do Trump vende um acesso mais rápido aos posts. Inclusive os dele.",
+"a": 5.34,
+"b": 12.23
+},
+{
+"t": "Dezessete segundos, segundo uma análise citada pelo juiz.",
+"a": 12.99,
+"b": 16.3
+},
+{
+"t": "Um post do presidente pode mexer com o dólar, o petróleo e a bolsa. Quem lê primeiro, negocia primeiro.",
+"a": 16.88,
+"b": 23.66
+},
+{
+"t": "Um site de jornalismo e uma entidade de imprensa processaram. E o juiz viu ali um acesso privilegiado à informação do governo.",
+"a": 24.49,
+"b": 32.28
+},
+{
+"t": "Ainda não. Isso só deve ser decidido depois de quinze de janeiro.",
+"a": 33.08,
+"b": 36.89
+},
+{
+"t": "A empresa diz que vender acesso rápido é comum nesse mercado. E o lado do Trump vai recorrer.",
+"a": 37.73,
+"b": 43.67
+},
+{
+"t": "Vender o quê?",
+"a": 44.56,
+"b": 45.31
+}
+],
+"cri": [
+{
+"t": "CALMA! A decisão é provisória!",
+"a": 0,
+"b": 3.39
+},
+{
+"t": "FATO! Na bolsa, segundo vale dinheiro!",
+"a": 3.8,
+"b": 7.52
+},
+{
+"t": "NEGADO!",
+"a": 7.96,
+"b": 8.9
+}
+]
+}

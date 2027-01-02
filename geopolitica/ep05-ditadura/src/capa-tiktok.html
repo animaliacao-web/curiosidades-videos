@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:A;src:url(fonts/anton-latin-400-normal.woff2)}
+body{margin:0;width:1080px;height:1920px;position:relative;overflow:hidden;background:#120308;font-family:A}div,img,svg{position:absolute;box-sizing:border-box}
+.k{mix-blend-mode:multiply;inset:0;background:#ee4a63}.g{inset:0;background:linear-gradient(0deg,#120308 26%,#120308e0 42%,#12030800 62%),radial-gradient(circle at 50% 35%,#0000 50%,#120308aa 100%)}
+.pt{left:60px;top:1010px;background:#c4123a;color:#fff;font-size:66px;padding:4px 30px 12px}h1{position:absolute;margin:0;left:58px;top:1130px;font-weight:400;color:#fff;line-height:1.13;white-space:nowrap;text-shadow:0 8px 26px #000b}b{font-weight:400;color:#ffc400}
+.mm{left:0;width:1080px;top:250px;text-align:center;color:#fff;font-size:42px;letter-spacing:6px;text-shadow:0 3px 14px #000}.r{border:9px solid #fff;box-shadow:0 24px 50px #000b;object-fit:cover;object-position:50% 12%}.d{box-shadow:0 30px 70px #000c}</style><body><div id="z"></div>
+<script type="module">import {defs,pombo,caramelo} from './personagens.js';
+const i=+new URLSearchParams(location.search).get('i'),f=k=>`fotos/${k}.jpg`,z=document.getElementById('z');z.style.inset=0;
+const bg=(k,st)=>`<img src="${f(k)}" style="${st};filter:grayscale(1) contrast(1.15) brightness(1.1)"><div class="k"></div><div class="g"></div>`;
+const T=['<b>GOLPE</b><br>OU REVOLUÇÃO?','<b>CINCO GENERAIS</b><br>E UMA CONTA','<b>CENSURADO</b><br>PELO GOVERNO','<b>TROCARAM</b><br>DE LADO!','<b>COMO A DITADURA</b><br>ACABOU'],Z=[160,142,176,206,134];
+let h='';
+if(i==1)h=bg('tanques','height:1130px;left:-60px;top:0');
+if(i==2)h=bg('tanques','height:1130px;left:-60px;top:0')+['castelo','costa','medici','geisel','figueiredo'].map((k,n)=>{const[x,y,r]=[[95,340,-4],[390,315,2],[685,340,4],[240,660,-3],[540,660,3]][n];return`<img class="r" src="${f(k)}" style="left:${x}px;top:${y}px;width:300px;height:325px;transform:rotate(${r}deg)">`}).join('');
+if(i==3)h=bg('livros','width:1080px;left:0;top:0')+`<img class="d" src="${f('censura')}" style="width:960px;left:60px;top:345px;transform:rotate(-4deg)"><div style="left:345px;top:706px;width:400px;height:84px;border:8px solid #e2102f;border-radius:50%;transform:rotate(-4deg)"></div>`;
+if(i==4)h=`<img src="p-br.jpg" style="height:1130px;left:-500px;top:0"><div class="g"></div>`+`<svg width="1080" height="1920" style="left:0;top:0">${defs}<g id="ca" filter="url(#s)" stroke="#2b0412" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">${caramelo}</g><g id="po" filter="url(#s)" stroke="#2b0412" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">${pombo}</g></svg>`;
+if(i==5)h=bg('diretas1','height:1130px;left:-420px;top:0');
+z.innerHTML=h+`<div class="mm">MAPA MALUCO</div><div class="pt">PARTE ${i} DE 5</div><h1 style="font-size:${Z[i-1]}px">${T[i-1]}</h1>`;
+if(i==4)for(const[q,cx,flip]of[['ca',265,1],['po',800,-1]]){const g=document.getElementById(q),b=g.getBBox(),s=560/b.height;g.setAttribute('transform',`translate(${cx} 1000) scale(${s*flip} ${s}) translate(${-b.x-b.width/2} ${-b.y-b.height})`)}
+for(const x of document.querySelectorAll('#po .txt')){x.setAttribute('transform','scale(-1 1)');x.setAttribute('text-anchor','middle')}
+await document.fonts.load('50px A');await Promise.all([...document.images].map(x=>x.decode()));document.title=[...document.querySelectorAll('h1')].map(x=>x.offsetWidth+58).join();window.READY=1</script>

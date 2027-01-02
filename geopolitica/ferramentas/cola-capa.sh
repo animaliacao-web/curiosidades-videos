@@ -1,0 +1,2 @@
+# fim.sh <video> <capa> <saida>: cola a capa nos ultimos 0,6 s
+ffmpeg -y -v error -i "$1" -loop 1 -framerate 30 -t 0.6 -i "$2" -f lavfi -t 0.6 -i anullsrc=r=48000:cl=mono -filter_complex "[0:v]setsar=1,format=yuv420p[a];[1:v]scale=1080:1920,setsar=1,format=yuv420p[b];[a][0:a][b][2:a]concat=n=2:v=1:a=1[v][s]" -map "[v]" -map "[s]" -c:v libx264 -preset veryfast -crf 18 -maxrate 6M -bufsize 12M -c:a aac -b:a 160k -movflags +faststart "$3"

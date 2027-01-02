@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="video-size" content="1920x1080">
+<style>@font-face{font-family:L;src:url(fonts/lilita-one-latin-400-normal.woff2)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#5c0d26;font-family:L}canvas,svg{position:absolute;left:0;top:0}
+.t{paint-order:stroke;stroke:#2b0412;stroke-linejoin:round}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js"}}</script></head><body>
+<svg id="o" width="1920" height="1080" viewBox="0 0 1920 1080" style="z-index:2" text-anchor="middle">
+<defs><filter id="s" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="14" dy="18" stdDeviation="9" flood-color="#1c020b" flood-opacity=".6"/></filter>
+<linearGradient id="cv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b3173f"/><stop offset="1" stop-color="#6d0c29"/></linearGradient>
+<linearGradient id="go" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe45c"/><stop offset="1" stop-color="#ffae00"/></linearGradient>
+<filter id="ink"><feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="3" seed="4"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7 5.7"/><feComposite in="SourceGraphic" operator="in"/></filter></defs>
+<g filter="url(#s)" transform="translate(68 28) rotate(-4 480 230) scale(.9)"><text class="t" x="490" y="185" font-size="138" stroke-width="28" fill="#fff">CADÊ MEU MAR,</text>
+<text class="t" x="490" y="385" font-size="220" stroke-width="36" fill="url(#go)">P#@%A?!</text></g>
+<g id="stamp"></g>
+<g filter="url(#s)" transform="translate(430 745) rotate(-7)" stroke="#2b0412" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+ <g fill="none" stroke-width="40"><path d="M-60 185V262M65 185V262"/><path d="M-150 30Q-245 0-225-105M150 20Q250 45 290-40"/></g>
+ <g fill="none" stroke="#ffc400" stroke-width="19"><path d="M-60 185V262M65 185V262"/><path d="M-150 30Q-245 0-225-105M150 20Q250 45 290-40"/></g>
+ <path d="M-105 285q-5-38 45-38 38 0 32 38zM28 285q-4-38 42-38 45 0 50 38z" fill="#fff"/>
+ <rect x="-128" y="-172" width="296" height="372" rx="24" fill="#fff3cf"/><path d="M160-140V175M150-150V185" stroke-width="4"/>
+ <rect x="-155" y="-185" width="300" height="380" rx="26" fill="url(#cv)"/><path d="M-128-160V170" stroke="#ff6f8f" stroke-width="7" opacity=".6"/>
+ <g fill="none" stroke="#ffc400" stroke-width="7"><circle cx="0" cy="140" r="33"/><ellipse cx="0" cy="140" rx="14" ry="33"/><path d="M-33 140H33"/></g>
+ <circle cx="-58" cy="-62" r="54" fill="#fff"/><circle cx="58" cy="-62" r="60" fill="#fff"/><g fill="#2b0412" stroke="none"><circle cx="-40" cy="-60" r="21"/><circle cx="76" cy="-60" r="23"/></g><g fill="#fff" stroke="none"><circle cx="-33" cy="-68" r="7"/><circle cx="84" cy="-69" r="8"/></g>
+ <path d="M-122-128L-22-92M124-138L20-92" stroke-width="22"/>
+ <path d="M-72 28Q0 0 78 24Q88 96 2 98Q-82 96-72 28Z" fill="#2b0412"/><path d="M-36 82Q2 48 44 80Q4 100-36 82Z" fill="#ff5a6e" stroke="none"/><path d="M-60 32Q0 10 68 30L62 46Q0 30-56 48Z" fill="#fff" stroke="none"/>
+ <path d="M-118-190Q-150-275-60-272Q0-315 62-274Q148-272 116-190Z" fill="#fff"/><path d="M-126-215H122V-178H-126Z" fill="#1d4fa8"/><path d="M-3-238v34M-16-228h26M-20-216q17 20 34 0" fill="none" stroke="#ffc400" stroke-width="6"/>
+ <circle cx="-226" cy="-118" r="29" fill="#fff"/><path d="M280-50q-6-32 26-34l58-14q17 2 7 17l-34 12q18 22-4 42-40 20-53-23z" fill="#fff"/>
+</g></svg>
+<script type="module">
+import * as THREE from 'three';
+const img=s=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src=s});
+const [hi,ci]=await Promise.all([img('relevo.png'),img('cores.png'),document.fonts.load('50px L')]);
+const c=document.createElement('canvas');c.width=hi.width;c.height=hi.height;const g=c.getContext('2d');g.drawImage(hi,0,0);const D=g.getImageData(0,0,c.width,c.height).data;
+const W=17.92,H=20.48,nx=896,ny=1024,R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(1920,1080);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;document.body.prepend(R.domElement);
+const ht=(x,y)=>{const i=(Math.min(c.height-1,y)*c.width+Math.min(c.width-1,x))*4;return(D[i]*256+D[i+1])/65535*2};
+const geo=new THREE.PlaneGeometry(W,H,nx,ny),p=geo.attributes.position;for(let i=0;i<p.count;i++)p.setZ(i,ht((i%(nx+1))*2,Math.floor(i/(nx+1))*2));geo.computeVertexNormals();geo.rotateX(-Math.PI/2);
+const tx=new THREE.CanvasTexture(ci);tx.colorSpace=THREE.SRGBColorSpace;tx.anisotropy=8;
+const sc=new THREE.Scene();sc.background=new THREE.Color('#5c0d26');const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({map:tx,roughness:.62,alphaTest:.5}));m.castShadow=m.receiveShadow=true;sc.add(m);
+// guilhoche: as linhas onduladas das páginas de passaporte
+const w=document.createElement('canvas');w.width=w.height=4096;const q=w.getContext('2d');q.fillStyle='#7d0a33';q.fillRect(0,0,4096,4096);q.lineWidth=3;
+for(let k=0;k<70;k++){q.strokeStyle=k%5?'rgba(255,120,150,.20)':'rgba(255,196,0,.42)';q.beginPath();for(let a=0;a<=720;a++){const f=a/360*Math.PI,r=60+k*30+22*Math.sin(f*18+k*.35);q.lineTo(1500+r*Math.cos(f),2150+r*Math.sin(f))}q.stroke()}
+const wt=new THREE.CanvasTexture(w);wt.colorSpace=THREE.SRGBColorSpace;wt.anisotropy=8;
+const sea=new THREE.Mesh(new THREE.PlaneGeometry(40,40),new THREE.MeshStandardMaterial({map:wt,roughness:1}));sea.rotation.x=-Math.PI/2;sea.position.y=-.004;sea.receiveShadow=true;sc.add(sea);
+sc.add(new THREE.HemisphereLight('#fff1dc','#7a1236',1.5));const at=(X,Y,h=0)=>new THREE.Vector3(X/100-W/2,h,Y/100-H/2);
+const T=at(...window.T||[600,1130]);const sun=new THREE.DirectionalLight('#fff0cc',3.4);sun.position.copy(T).add(new THREE.Vector3(-9,8,-7));sun.target.position.copy(T);sun.castShadow=true;sun.shadow.mapSize.set(4096,4096);Object.assign(sun.shadow.camera,{left:-12,right:12,top:12,bottom:-12,far:40});sun.shadow.bias=-.0006;sun.shadow.normalBias=.02;sc.add(sun,sun.target);
+const cam=new THREE.PerspectiveCamera(32,16/9,.1,200);cam.position.copy(T).add(new THREE.Vector3(0,11.5,7.2));cam.lookAt(T);cam.updateMatrixWorld();
+const pr=v=>{v.project(cam);return[(v.x+1)*960,(1-v.y)*540]};
+const [sx,sy]=pr(at(650,1330,.4));document.getElementById('stamp').innerHTML=`<g transform="translate(${sx-85} ${sy+15}) rotate(-13)" filter="url(#ink)"><rect x="-190" y="-88" width="380" height="176" rx="20" fill="#fff3cf" stroke="#c4123a" stroke-width="13"/><rect x="-172" y="-70" width="344" height="140" rx="11" fill="none" stroke="#c4123a" stroke-width="5"/><text y="-22" font-size="42" fill="#c4123a">ACESSO AO MAR</text><text y="54" font-size="84" fill="#c4123a">NEGADO</text></g>`;
+const [bx,by]=pr(at(900,1010,.9));document.getElementById('o').insertAdjacentHTML('beforeend',`<text class="t" x="${bx}" y="${by}" font-size="112" stroke-width="22" fill="#fff" filter="url(#s)">BOLÍVIA</text>`);
+window.renderFrame=()=>R.render(sc,cam);window.READY=true;
+</script></body></html>

@@ -1,0 +1,118 @@
+{
+"car": [
+{
+"t": "Tropa! Os Estados Unidos bombardearam Cuba, porra!",
+"a": 0,
+"b": 4.19
+},
+{
+"t": "E Cuba tinha atacado quem?!",
+"a": 4.81,
+"b": 6.95
+},
+{
+"t": "Então por que jogaram bomba?!",
+"a": 7.59,
+"b": 9.56
+},
+{
+"t": "Caralho! Eu já vi esse filme!",
+"a": 10.27,
+"b": 12.4
+},
+{
+"t": "E o Congresso deles deixou?",
+"a": 12.99,
+"b": 14.82
+},
+{
+"t": "Sessenta anos de castigo?! Que ex rancoroso da porra!",
+"a": 15.51,
+"b": 20.17
+},
+{
+"t": "Puta merda! Quem paga é o povo!",
+"a": 20.78,
+"b": 23.75
+},
+{
+"t": "E se a moda pega? Hoje é Cuba, amanhã é o meu quintal!",
+"a": 24.3,
+"b": 28.57
+},
+{
+"t": "E você? Foi defesa ou foi covardia? Comenta aí!",
+"a": 29.35,
+"b": 32.81
+}
+],
+"pom": [
+{
+"t": "Foi hoje de madrugada. Trinta e duas bombas, segundo o Trump. O alvo foi um estaleiro em Havana.",
+"a": 0.14,
+"b": 5.39
+},
+{
+"t": "Ninguém.",
+"a": 5.96,
+"b": 6.44
+},
+{
+"t": "O governo americano fala em drones e mísseis. O Trump postou fotos, mas ninguém de fora confirmou.",
+"a": 50.76,
+"b": 57.94
+},
+{
+"t": "Iraque, dois mil e três. Juraram que tinha arma de destruição em massa. Nunca acharam.",
+"a": 11.76,
+"b": 15.93
+},
+{
+"t": "Pela Carta da ONU, país só pode atacar pra se defender, ou com aval do Conselho de Segurança.",
+"a": 16.8,
+"b": 21.18
+},
+{
+"t": "Não votou. Até político do partido do Trump reclamou.",
+"a": 21.91,
+"b": 25.05
+},
+{
+"t": "E não é de hoje. Em mil novecentos e sessenta e um, eles bancaram uma invasão. Depois veio o embargo, que já passa de sessenta anos.",
+"a": 25.77,
+"b": 32.59
+},
+{
+"t": "Em outubro, cento e trinta países votaram na ONU pra acabar com o embargo. Só dezessete foram contra.",
+"a": 33.15,
+"b": 38.15
+},
+{
+"t": "E este ano ainda apertaram o petróleo. Especialistas da ONU contaram mais de noventa e seis mil cirurgias na fila.",
+"a": 38.86,
+"b": 44.64
+},
+{
+"t": "Verdade. Mas isso não dá direito de jogar bomba. Quem decide o futuro de Cuba é o povo de Cuba.",
+"a": 45.15,
+"b": 50.87
+}
+],
+"cri": [
+{
+"t": "FATO! E o Brasil condenou o ataque! Chamou de violação do direito internacional!",
+"a": 0.2,
+"b": 7.03
+},
+{
+"t": "CALMA! Os Estados Unidos dizem que foi defesa! E Cuba tem partido único e prende opositor!",
+"a": 7.6,
+"b": 14.9
+},
+{
+"t": "NEGADO! Bomba não é argumento!",
+"a": 15.33,
+"b": 18.67
+}
+]
+}

@@ -1,0 +1,163 @@
+{
+"car": [
+{
+"t": "Tropa! O salário mínimo subiu cento e vinte e dois reais! Tô rico!",
+"a": 0.1,
+"b": 5.42
+},
+{
+"t": "VINTE MIL?! De salário?!",
+"a": 5.96,
+"b": 8.21
+},
+{
+"t": "Puta que pariu! Qual governador?!",
+"a": 8.51,
+"b": 10.98
+},
+{
+"t": "Caralho! Quase dobrou!",
+"a": 11.48,
+"b": 14.12
+},
+{
+"t": "Unanimidade é doença?",
+"a": 14.67,
+"b": 16.43
+},
+{
+"t": "Foi só lá?",
+"a": 16.87,
+"b": 17.72
+},
+{
+"t": "Tem mais?!",
+"a": 18.25,
+"b": 20.05
+},
+{
+"t": "Três? Coitado do Paraná!",
+"a": 20.55,
+"b": 22.13
+},
+{
+"t": "E o meu, subiu quantos por cento?",
+"a": 22.55,
+"b": 24.65
+},
+{
+"t": "Então quantos meus dão um dele?",
+"a": 25.1,
+"b": 27.87
+},
+{
+"t": "Puta merda! Vinte e quatro Caramelos!",
+"a": 28.29,
+"b": 31.33
+},
+{
+"t": "Onze anos sem aumento? Aí é foda também.",
+"a": 31.79,
+"b": 34.78
+},
+{
+"t": "Vai trabalhar de graça?",
+"a": 35.31,
+"b": 36.63
+},
+{
+"t": "Já sei! Vou pedir noventa por cento a mais de ração!",
+"a": 37.11,
+"b": 40.72
+},
+{
+"t": "E no seu estado, subiu? O aumento é justo ou é sacanagem? Comenta aí, porra!",
+"a": 41.21,
+"b": 46.05
+}
+],
+"pom": [
+{
+"t": "Pro governador, aprovaram quase vinte mil.",
+"a": 0,
+"b": 2.56
+},
+{
+"t": "Não. Só de aumento. Por mês.",
+"a": 3.15,
+"b": 5.68
+},
+{
+"t": "Rio Grande do Norte. De vinte e um mil e novecentos pra quarenta e um mil e quinhentos reais.",
+"a": 6.43,
+"b": 11.9
+},
+{
+"t": "Quase noventa por cento. A Assembleia aprovou por unanimidade.",
+"a": 12.81,
+"b": 17.29
+},
+{
+"t": "É quando todo mundo vota igual.",
+"a": 17.9,
+"b": 19.62
+},
+{
+"t": "Seis estados. Rio de Janeiro, sessenta e quatro por cento. Pernambuco, cinquenta e nove. Santa Catarina, trinta e sete.",
+"a": 20.21,
+"b": 28.05
+},
+{
+"t": "Mato Grosso do Sul, dezoito. E Paraná, três.",
+"a": 28.53,
+"b": 31.43
+},
+{
+"t": "Coitado nada. Lá já era trinta e três mil.",
+"a": 31.96,
+"b": 34.6
+},
+{
+"t": "Sete e meio. Vai pra mil setecentos e quarenta e três.",
+"a": 35.07,
+"b": 38.64
+},
+{
+"t": "No Rio Grande do Norte, quase vinte e quatro.",
+"a": 39.27,
+"b": 41.39
+},
+{
+"t": "Calma. Eles têm um argumento. No Rio Grande do Norte, o salário tava parado desde 2015. Dizem que é só a inflação.",
+"a": 42.03,
+"b": 49.57
+},
+{
+"t": "E no Rio, o governador eleito disse que vai abrir mão do salário.",
+"a": 50.21,
+"b": 52.79
+},
+{
+"t": "Não. Vai receber como policial civil.",
+"a": 53.44,
+"b": 55.59
+}
+],
+"cri": [
+{
+"t": "FATO! Lá, ninguém votou contra! Que união bonita!",
+"a": 0,
+"b": 5.12
+},
+{
+"t": "DISCUTÍVEL! E por que só votaram depois da eleição?!",
+"a": 5.57,
+"b": 10.2
+},
+{
+"t": "NEGADO!",
+"a": 10.86,
+"b": 12.14
+}
+]
+}

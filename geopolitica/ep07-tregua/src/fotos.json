@@ -1,0 +1,42 @@
+{
+"capitolio": {
+"w": 1613,
+"h": 975,
+"nome": "Congresso dos EUA",
+"sub": "Capitólio, Washington",
+"cred": "Foto: Martin Falbisoner / CC BY-SA 3.0, via Wikimedia Commons",
+"cy": 58
+},
+"chip": {
+"w": 1613,
+"h": 1015,
+"nome": "Nvidia H100",
+"sub": "Placa de inteligência artificial",
+"cred": "Foto: Geekerwan / CC BY 3.0, via Wikimedia Commons",
+"cy": 45
+},
+"trump": {
+"w": 1638,
+"h": 1598,
+"nome": "Donald Trump",
+"sub": "Presidente dos Estados Unidos",
+"cred": "Foto: Daniel Torok, Casa Branca / domínio público, via Wikimedia Commons",
+"cy": 55
+},
+"terras": {
+"w": 1200,
+"h": 734,
+"nome": "Terras raras",
+"sub": "Óxidos usados na indústria",
+"cred": "Foto: Peggy Greb, USDA / domínio público, via Wikimedia Commons",
+"cy": 60
+},
+"caca": {
+"w": 1772,
+"h": 1207,
+"nome": "Caça F-35",
+"sub": "Usa ímãs de terras raras",
+"cred": "Foto: Força Aérea dos EUA / domínio público, via Wikimedia Commons",
+"cy": 45
+}
+}

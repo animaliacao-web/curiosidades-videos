@@ -1,0 +1,113 @@
+{
+"car": [
+{
+"t": "Tropa! O cachorro andou de carro oficial, porra!",
+"a": 0,
+"b": 4.09
+},
+{
+"t": "Finalmente, um político decente!",
+"a": 4.46,
+"b": 8.64
+},
+{
+"t": "E o cachorro é de qual partido?",
+"a": 8.98,
+"b": 10.75
+},
+{
+"t": "Puta merda! Coitado do meu colega!",
+"a": 11.05,
+"b": 14.58
+},
+{
+"t": "Eu entendo! Eu esqueço até meu nome!",
+"a": 14.97,
+"b": 17.17
+},
+{
+"t": "Caralho! Vão prender o cachorro?!",
+"a": 17.57,
+"b": 20.07
+},
+{
+"t": "Pra salvar cachorro, eu pegava até um tanque!",
+"a": 20.61,
+"b": 23.09
+},
+{
+"t": "Já sei! Lei nova! Todo cachorro com carro oficial e motorista!",
+"a": 23.62,
+"b": 28.64
+},
+{
+"t": "E você? Usar o carro pra salvar o bicho, certo ou errado? Comenta aí!",
+"a": 29.12,
+"b": 33.07
+}
+],
+"pom": [
+{
+"t": "Em Divinópolis, Minas Gerais. No carro da Câmara.",
+"a": 0,
+"b": 3.33
+},
+{
+"t": "O vereador Washington Moreira foi filmado entrando no carro com o cachorro da família.",
+"a": 3.91,
+"b": 8.09
+},
+{
+"t": "Nenhum. Tava doente.",
+"a": 8.66,
+"b": 10.53
+},
+{
+"t": "O vereador diz que levou o bicho pro veterinário. Na pressa, nem lembrou que o carro era da Câmara.",
+"a": 11.26,
+"b": 16.23
+},
+{
+"t": "O presidente da Câmara cobrou uma explicação.",
+"a": 17.03,
+"b": 18.94
+},
+{
+"t": "Não. O vereador pode ficar trinta dias sem usar o carro.",
+"a": 19.37,
+"b": 22.62
+},
+{
+"t": "Ele admite que pode ter errado. Mas diz que não cometeu crime.",
+"a": 23.36,
+"b": 26.96
+},
+{
+"t": "Você não tem carteira.",
+"a": 27.57,
+"b": 28.47
+}
+],
+"cri": [
+{
+"t": "CALMA! Carro oficial é pra trabalho!",
+"a": 0,
+"b": 4.03
+},
+{
+"t": "FATO! A regra só permite usar o carro em serviço!",
+"a": 5.43,
+"b": 9.76
+},
+{
+"t": "CALMA! Ainda não tem punição! Primeiro ele se explica!",
+"a": 11.21,
+"b": 16.49
+},
+{
+"t": "NEGADO!",
+"a": 17.69,
+"b": 18.3
+}
+]
+}

@@ -1,0 +1,158 @@
+{
+"car": [
+{
+"t": "Tropa! O que foi esse golpe do Banco Master? Explica como se eu tivesse dez anos!",
+"a": 0,
+"b": 5.37
+},
+{
+"t": "Boa!",
+"a": 5.92,
+"b": 6.5
+},
+{
+"t": "Toma meu lanche, meu tênis e minha vó!",
+"a": 7.05,
+"b": 9.45
+},
+{
+"t": "E se ele não devolver?",
+"a": 9.86,
+"b": 11.04
+},
+{
+"t": "Então não tem perigo!",
+"a": 11.35,
+"b": 12.65
+},
+{
+"t": "E aí?",
+"a": 13.01,
+"b": 13.61
+},
+{
+"t": "E o Zé devia?",
+"a": 13.97,
+"b": 15.16
+},
+{
+"t": "Coitado do Zé, porra!",
+"a": 15.64,
+"b": 17.53
+},
+{
+"t": "Pagaram dinheiro de verdade por dívida de mentira?!",
+"a": 17.98,
+"b": 21.09
+},
+{
+"t": "Vixe. Chamou a mãe?",
+"a": 21.52,
+"b": 23.28
+},
+{
+"t": "E quem deu o lanche?",
+"a": 23.6,
+"b": 24.78
+},
+{
+"t": "Caralho! E a turma de Brasília?",
+"a": 25.22,
+"b": 27.85
+},
+{
+"t": "E você? Ia dar seu lanche pro menino? Comenta aí, porra!",
+"a": 28.2,
+"b": 31.95
+}
+],
+"pom": [
+{
+"t": "Fácil. Imagina uma escola. Você me empresta dez reais, e eu devolvo onze.",
+"a": 0.05,
+"b": 5.63
+},
+{
+"t": "Aí chega um menino e fala: me dá dez que eu devolvo quinze!",
+"a": 6.41,
+"b": 10.55
+},
+{
+"t": "Esse menino é o Banco Master.",
+"a": 11.64,
+"b": 13.32
+},
+{
+"t": "A turma tem uma caixinha pra emergência. Se ele sumir, a caixinha paga. Até um limite.",
+"a": 14.25,
+"b": 19.88
+},
+{
+"t": "Todo mundo pensou isso. E deu bilhões pra ele.",
+"a": 21.04,
+"b": 24.06
+},
+{
+"t": "Só que pra pagar quinze pra todo mundo, precisa entrar muito dinheiro. E faltou.",
+"a": 25.32,
+"b": 29.93
+},
+{
+"t": "Segundo a polícia, ele inventou uns papeizinhos: o Zé me deve cem, a Ana me deve duzentos.",
+"a": 30.96,
+"b": 37.48
+},
+{
+"t": "O Zé nem sabia! Pegaram o nome dele numa lista velha.",
+"a": 38.08,
+"b": 41.37
+},
+{
+"t": "Aí ele vendeu os papeizinhos pra outra turma: o BRB, o banco público de Brasília.",
+"a": 42.3,
+"b": 47.45
+},
+{
+"t": "Bilhões. A polícia fala em dezessete.",
+"a": 48.25,
+"b": 51.68
+},
+{
+"t": "A professora é o Banco Central. Ela foi conferir: cadê o Pix? Cadê o boleto? Não achou nada.",
+"a": 52.57,
+"b": 60.3
+},
+{
+"t": "Pior. Fechou o banco. E o dono está preso, esperando o fim da investigação.",
+"a": 61.14,
+"b": 66.48
+},
+{
+"t": "A caixinha paga até duzentos e cinquenta mil reais por pessoa. A conta foi calculada em uns quarenta bilhões. Um terço da caixinha!",
+"a": 67.59,
+"b": 77.8
+},
+{
+"t": "Essa ainda está pagando.",
+"a": 79.47,
+"b": 80.6
+}
+],
+"cri": [
+{
+"t": "FATO! A caixinha existe! Chama Fundo Garantidor!",
+"a": 0,
+"b": 4.59
+},
+{
+"t": "DISCUTÍVEL! É o que a polícia diz. Ninguém foi condenado ainda!",
+"a": 5.22,
+"b": 10.4
+},
+{
+"t": "NEGADO! Promessa boa demais, desconfia!",
+"a": 11.38,
+"b": 15.03
+}
+]
+}

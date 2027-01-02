@@ -1,0 +1,108 @@
+{
+"car": [
+{
+"t": "Tropa! O Lula assinou uma lei que mexe na Netflix de todo mundo, porra!",
+"a": 0,
+"b": 4.96
+},
+{
+"t": "Caralho! Vai ter filme meu?!",
+"a": 5.61,
+"b": 7.46
+},
+{
+"t": "Tipo dieta? Sempre começa depois?",
+"a": 8.1,
+"b": 10.52
+},
+{
+"t": "Independente igual eu! Moro na rua e não pago aluguel!",
+"a": 11.29,
+"b": 14.85
+},
+{
+"t": "E a minha mensalidade? Vai subir?!",
+"a": 15.55,
+"b": 17.36
+},
+{
+"t": "Ele fechou a portinha do cachorro?!",
+"a": 18.14,
+"b": 20.62
+},
+{
+"t": "E quem tá certo?",
+"a": 21.35,
+"b": 22.38
+},
+{
+"t": "Já sei! Caramelo, o filme! Três horas correndo atrás de moto!",
+"a": 22.96,
+"b": 27.82
+},
+{
+"t": "E você? Cota de filme brasileiro é boa ou ruim? Comenta aí!",
+"a": 28.35,
+"b": 32.35
+}
+],
+"pom": [
+{
+"t": "É a lei do streaming. Dez por cento do catálogo vai ter que ser brasileiro.",
+"a": 0,
+"b": 4.61
+},
+{
+"t": "Começa com dois por cento, no fim de dois mil e vinte e sete. E sobe todo ano, até chegar em dez, em dois mil e trinta e dois.",
+"a": 5.21,
+"b": 12.74
+},
+{
+"t": "Tipo. E metade tem que ser de produtora independente.",
+"a": 13.64,
+"b": 18.66
+},
+{
+"t": "As plataformas também vão pagar até três por cento do que ganham aqui. Vai pra um fundo que banca filme e série.",
+"a": 20.22,
+"b": 26.11
+},
+{
+"t": "O Congresso tinha deixado uma saída. Quem tivesse mais de setecentas obras brasileiras escapava da cota. O Lula vetou.",
+"a": 26.96,
+"b": 37.49
+},
+{
+"t": "Fechou. Mas o Congresso ainda pode abrir de novo.",
+"a": 38.52,
+"b": 40.87
+},
+{
+"t": "Quem defende diz que a cota fortalece o cinema brasileiro. As plataformas dizem que o veto estraga o equilíbrio da lei.",
+"a": 42.68,
+"b": 51.08
+}
+],
+"cri": [
+{
+"t": "CALMA! A lei só começa a valer daqui a um ano!",
+"a": 0,
+"b": 3.87
+},
+{
+"t": "DISCUTÍVEL! Quem decide o preço é a empresa!",
+"a": 4.35,
+"b": 8.46
+},
+{
+"t": "FATO! Ter no catálogo não te obriga a assistir!",
+"a": 9.02,
+"b": 12.8
+},
+{
+"t": "NEGADO!",
+"a": 13.45,
+"b": 14.44
+}
+]
+}

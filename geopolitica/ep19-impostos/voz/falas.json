@@ -1,0 +1,118 @@
+{
+"car": [
+{
+"t": "Tropa! Vão mudar o imposto de quase tudo que você compra, porra!",
+"a": 0,
+"b": 4.27
+},
+{
+"t": "Ufa! Dá tempo de comprar meu osso!",
+"a": 4.71,
+"b": 8.59
+},
+{
+"t": "Cinco?! Puta que pariu! É imposto ou é time de futsal?",
+"a": 9.12,
+"b": 12.36
+},
+{
+"t": "Que faz mal? Tipo segunda-feira?",
+"a": 12.68,
+"b": 15.58
+},
+{
+"t": "Caralho! Mexeram na minha cervejinha!",
+"a": 15.88,
+"b": 18.65
+},
+{
+"t": "Então vai ficar tudo mais barato?",
+"a": 18.91,
+"b": 20.78
+},
+{
+"t": "Ninguém sabe?! E quem fez essa conta?!",
+"a": 21.05,
+"b": 23.46
+},
+{
+"t": "Imposto que volta?! Isso eu nunca vi!",
+"a": 23.78,
+"b": 26.49
+},
+{
+"t": "Até lá eu já virei múmia!",
+"a": 26.83,
+"b": 28.85
+},
+{
+"t": "Já sei! Vou criar o meu imposto! Cada brasileiro me paga uma salsicha!",
+"a": 29.12,
+"b": 33.95
+},
+{
+"t": "E você? Acha que vai ficar mais caro ou mais barato? Comenta aí!",
+"a": 34.21,
+"b": 37.84
+}
+],
+"pom": [
+{
+"t": "Era pra começar em janeiro. O Supremo adiou pra março.",
+"a": 0,
+"b": 3.62
+},
+{
+"t": "Hoje são cinco impostos diferentes, escondidos dentro do preço.",
+"a": 4.2,
+"b": 8.22
+},
+{
+"t": "A reforma troca os cinco, aos poucos, por dois. E cria um extra, pra coisa que faz mal.",
+"a": 9.26,
+"b": 14.86
+},
+{
+"t": "Não. Tipo cigarro e bebida alcoólica.",
+"a": 15.83,
+"b": 18.63
+},
+{
+"t": "Ninguém sabe ainda. O imposto novo entra, mas o velho sai. Cada produto é um caso.",
+"a": 19.57,
+"b": 25.61
+},
+{
+"t": "Família de baixa renda, no Cadastro Único, vai receber parte do imposto de volta.",
+"a": 26.76,
+"b": 30.77
+},
+{
+"t": "E a troca completa só termina em dois mil e trinta e três.",
+"a": 31.95,
+"b": 34.83
+}
+],
+"cri": [
+{
+"t": "CALMA! O osso já tem imposto hoje!",
+"a": 0,
+"b": 3.69
+},
+{
+"t": "FATO! Mas na cesta básica, o imposto novo é zero!",
+"a": 4.47,
+"b": 9.65
+},
+{
+"t": "CALMA! Quem promete preço agora tá chutando!",
+"a": 10.42,
+"b": 14.24
+},
+{
+"t": "NEGADO!",
+"a": 15.09,
+"b": 15.96
+}
+]
+}

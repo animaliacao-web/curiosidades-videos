@@ -1,0 +1,198 @@
+{
+"car": [
+{
+"t": "Socorro! Apertei um botão e o Brasil virou COMUNISTA!",
+"a": 0,
+"b": 4.44
+},
+{
+"t": "Esse aqui, ó! Ih, porra! Agora virou cem por cento CAPITALISTA!",
+"a": 4.79,
+"b": 9.48
+},
+{
+"t": "Então tem emprego, escola e médico pra todo mundo? De graça?",
+"a": 9.91,
+"b": 13.58
+},
+{
+"t": "E escola?",
+"a": 13.88,
+"b": 14.74
+},
+{
+"t": "Caralho! E médico?",
+"a": 14.93,
+"b": 16.57
+},
+{
+"t": "Porra, ganhei! Agora quero um carro!",
+"a": 16.74,
+"b": 19.19
+},
+{
+"t": "Doze anos?! Eu nem vivo isso tudo!",
+"a": 19.32,
+"b": 22.05
+},
+{
+"t": "Então vou reclamar no jornal!",
+"a": 22.24,
+"b": 23.64
+},
+{
+"t": "Então eu voto em outro!",
+"a": 23.89,
+"b": 25.11
+},
+{
+"t": "Reinicia! Aperta o dourado!",
+"a": 25.29,
+"b": 26.98
+},
+{
+"t": "Caralho! Abri três! E o pão tem quarenta marcas!",
+"a": 27.15,
+"b": 30.5
+},
+{
+"t": "Agora sim! Tô rico! Ai, torci a pata. Cadê o SUS?",
+"a": 30.69,
+"b": 35.92
+},
+{
+"t": "E quem não tem cartão?",
+"a": 36.2,
+"b": 37.41
+},
+{
+"t": "Puta merda! E se pegar fogo na minha casa?",
+"a": 37.77,
+"b": 40.55
+},
+{
+"t": "Desliga essa porra! Qual país é cem por cento de um lado?",
+"a": 40.84,
+"b": 44.04
+},
+{
+"t": "Então todo mundo mistura?",
+"a": 44.41,
+"b": 46.24
+},
+{
+"t": "Eu ia no vermelho! Tem escola e médico! Só quero meu carro antes de morrer, porra! E você? Comenta aí!",
+"a": 46.38,
+"b": 52.48
+}
+],
+"pom": [
+{
+"t": "Que botão?!",
+"a": 0.01,
+"b": 0.61
+},
+{
+"t": "É um simulador de Brasil. Volta do começo. Um de cada vez.",
+"a": 1.23,
+"b": 5.47
+},
+{
+"t": "Brasil comunista. Fábrica, fazenda, banco e padaria: tudo do Estado.",
+"a": 6.41,
+"b": 11.92
+},
+{
+"t": "Essa é a promessa. E emprego quase todo mundo tinha mesmo.",
+"a": 12.7,
+"b": 16.25
+},
+{
+"t": "Na Rússia, uns três em cada dez sabiam ler. Vinte anos depois da revolução, três em cada quatro.",
+"a": 17.02,
+"b": 23.47
+},
+{
+"t": "Cuba chegou a ter uns oito pra cada mil pessoas. Uma das maiores taxas do mundo.",
+"a": 24.3,
+"b": 28.58
+},
+{
+"t": "Entra na fila. Na Alemanha comunista, demorava uns doze anos.",
+"a": 29.29,
+"b": 33.46
+},
+{
+"t": "O jornal também é do Estado.",
+"a": 34.39,
+"b": 35.85
+},
+{
+"t": "Outro quem? Na prática, esses países tiveram um partido só.",
+"a": 36.69,
+"b": 40.56
+},
+{
+"t": "Brasil cem por cento capitalista. Quase zero imposto. Abrir empresa leva um minuto.",
+"a": 41.22,
+"b": 46.99
+},
+{
+"t": "Concorrência. Loja cheia e novidade todo dia.",
+"a": 47.43,
+"b": 50.86
+},
+{
+"t": "Não existe. Passa o cartão.",
+"a": 51.51,
+"b": 53.4
+},
+{
+"t": "Hoje, uns sete em cada dez brasileiros dependem só do SUS.",
+"a": 54.19,
+"b": 57.71
+},
+{
+"t": "Nos Estados Unidos, em 2010, uma família não tinha pago a taxa. O bombeiro foi e não apagou.",
+"a": 58.43,
+"b": 65.8
+},
+{
+"t": "Nenhum. A China comunista tem bilionário. E Singapura, campeã de mercado livre, tem oito em cada dez pessoas em prédio do governo.",
+"a": 66.56,
+"b": 73.97
+},
+{
+"t": "Mistura. A briga é a receita.",
+"a": 74.58,
+"b": 77.29
+}
+],
+"cri": [
+{
+"t": "NEGADO! Larga esse botão, animal!",
+"a": 0,
+"b": 3.21
+},
+{
+"t": "FATO! E foi a União Soviética que botou o primeiro homem no espaço!",
+"a": 3.91,
+"b": 8.71
+},
+{
+"t": "CALMA! Na teoria, comunismo nem tem Estado! Isso aí foi a prática!",
+"a": 9.55,
+"b": 15.71
+},
+{
+"t": "FATO! E olha que o bombeiro era da prefeitura!",
+"a": 16.85,
+"b": 20.16
+},
+{
+"t": "DISCUTÍVEL! Muito discutível!",
+"a": 21.1,
+"b": 25.27
+}
+]
+}

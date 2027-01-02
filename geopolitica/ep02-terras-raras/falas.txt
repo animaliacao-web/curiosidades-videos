@@ -1,0 +1,37 @@
+# arquivo | cena | pausa antes | texto ( / troca o balao) | inicio de cada palavra no audio + fim
+car1|dois|0|Tropa! / O Brasil tá rico! / Eu achei terra!|.08 .72 .8 1.2 1.44 2.08 2.28 2.56 3.02
+pom1|solo|.3|Terra tem em todo lugar, Caramelo.|.069 .4 .64 .84 1 1.547 2.27
+car1|solo|.2|Mas essa é rara!|4.44 4.56 4.88 5.08 5.58
+pom1|podio|.3|Dessa vez ele acertou. / O Brasil tem a segunda maior reserva de terras raras do mundo.|3.68 4 4.2 4.32 5.28 5.44 5.84 5.96 6.12 6.56 6.92 7.32 7.44 7.76 8.08 8.24 8.76
+car1|solo|.2|E isso serve pra quê?|6.688 6.8 7.12 7.44 7.6 7.9
+pom1|ima|.2|Pra fazer ímã. / Vai em celular, carro elétrico, turbina e até míssil.|9.44 9.6 9.92 10.64 10.8 10.96 11.64 11.84 12.52 13.2 13.36 13.6 14.2
+car1|solo|.1|Míssil?! / Quero!|9.093 9.92 10.38
+pom1|barra1|.25|Calma. / Em 2025, a China produziu umas 270 mil toneladas.|14.56 15.36 15.48 16.4 16.56 16.84 17.32 17.52 18.8 18.96 19.96
+car1|solo|.2|E a gente?|11.44 11.52 11.68 12.12
+pom1|barra2|.45|Duas mil.|20.32 20.8 21.18
+cri1|VERGONHA|.45|VERGONHA!|.16 1.18
+car1|solo|.25|P#RRA, e o resto tá onde?|13.406 13.76 13.84 13.92 14.24 14.48 14.94
+pom1|solo|.45|No chão.|21.68 21.84 22.36
+car1|solo|.4|Então a gente é rico enterrado.|16.194 16.4 16.48 16.8 16.96 17.32 18.2
+pom1|eua|.25|Exatamente. / E quem mais quer esse chão? / Os Estados Unidos.|22.56 23.76 23.92 24.12 24.4 24.56 24.72 25.5 25.6 26.08 26.77
+car1|solo|.2|Mas eles não brigaram com a gente?|19.387 19.52 19.72 19.84 20.28 20.36 20.48 20.86
+pom1|tarifa|.25|Brigaram. / Em julho botaram mais 25% de tarifa em vários produtos brasileiros.|27.04 27.92 28.12 28.48 28.8 29.12 30.16 30.36 30.76 30.92 31.28 31.68 32.44
+car1|solo|.12|Que sacanagem!|21.97 22.04 23.18
+pom2|isentos|.25|Só que uma lista enorme ficou de fora. / Café, carne... / o que eles não querem pagar mais caro.|.08 .32 .4 .72 1.04 1.52 1.84 2.04 2.72 3.68 4.629 4.72 4.8 5 5.32 5.6 5.84 6.08 6.58
+car1|solo|.12|Espertinhos do C#RALHO!|23.89 24.56 24.8 25.43
+pom2|troco|.3|Agora o governo brasileiro estuda dar o troco. / Segurar a terra rara, / ou cobrar imposto pra ela sair.|8.533 8.84 8.92 9.28 9.76 10.24 10.36 10.48 11.28 11.64 11.76 12.08 12.64 12.8 13.12 13.6 13.68 13.88 14.36
+car2|solo|.15|Boa! / Fecha a mina!|.16 .88 1.24 1.52 1.83
+pom2|goias|.35|Tem um detalhe. / A única mina que produz em escala comercial fica em Goiás. / E foi vendida.|15.52 15.64 15.84 16.64 16.8 17.12 17.36 17.56 17.8 17.92 18.24 18.88 19.04 19.16 20.16 20.4 20.6 21.71
+car2|solo|.2|Pra quem?|3.013 3.2 3.58
+pom2|vendida|.4|Pra uma empresa americana.|22.387 22.48 22.72 22.92 24
+cri1|VENDIDO|.42|VENDIDO!|2.87 3.9
+car2|solo|.2|P#TA QUE PARIU!|4.88 5.44 5.76 6.38
+pom2|contrato|.35|E ela tem contrato de 15 anos. / Toda a primeira fase vai pra uma empresa / bancada pelo governo dos Estados Unidos.|24.32 24.4 24.56 24.72 25.24 25.44 25.92 26.613 26.8 26.907 27.28 27.6 27.72 27.84 28.12 28.36 28.84 29 29.44 29.6 29.92 30.74
+car2|solo|.3|Então a gente ameaça trancar uma porta...|7.867 8.08 8.2 8.48 9.04 9.52 10.08 10.46
+pom2|chave|.12|...que a chave tá com o vizinho.|30.8 30.96 31.12 31.4 31.52 31.627 31.68 32.5
+car2|dois|.4|E agora?|11.667 11.8 12.28
+pom2|dois|.25|Por enquanto é só ameaça. / Nada foi decidido.|32.56 32.72 33.12 33.173 33.28 34.16 34.48 34.667 35.46
+car2|solo|.35|Vou cavar meu quintal.|13.44 13.6 13.88 14.04 14.6
+pom2|solo|.7|Achou alguma coisa?|35.52 35.76 36.04 36.45
+car2|solo|.35|Um osso!|15.96 16.16 16.72
+cri0|PRÓXIMO|.45|PRÓXIMO!|8.133 8.82

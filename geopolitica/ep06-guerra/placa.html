@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><!-- Desenha a placa do mapa antigo (4800x2700). Precisa na mesma pasta: d3.min.js, pa.geojson (Natural Earth 50m) e relevo.png do ep. 4. -->
+<style>body{margin:0}</style><canvas id="c" width="4800" height="2700"></canvas><script src="d3.min.js"></script><script>
+const W=4800,H=2700,x=c.getContext('2d',{willReadFrequently:true});
+(async()=>{const J=await(await fetch('pa.geojson')).json(),iso=f=>f.properties.ISO_A2_EH||f.properties.ISO_A2,F=J.features,BR=F.find(f=>iso(f)=='BR');
+const im=new Image();im.src='relevo.png';await im.decode();const k=document.createElement('canvas');k.width=im.width;k.height=im.height;const kq=k.getContext('2d');kq.drawImage(im,0,0);const D=kq.getImageData(0,0,k.width,k.height).data,mw=k.width,mh=k.height;
+const P=d3.geoMercator().center([-58,-16]).scale(2500).translate([W/2,H/2]),g=d3.geoPath(P,x),dr=(f,fi,st,lw)=>{x.beginPath();g(f);if(fi){x.fillStyle=fi;x.fill()}if(st){x.strokeStyle=st;x.lineWidth=lw;x.lineJoin='round';x.stroke()}};
+const T=P([0,0]),mx=X=>(( (X-T[0])/2500/(2*Math.PI)+.5)*32-1)*256,my=Y=>(((Y-T[1])/2500/(2*Math.PI)+.5)*32-2)*256;
+const at=(a,b)=>{if(a<0||b<0||a>=mw-1||b>=mh-1)return 0;const i=a|0,j=b|0,u=a-i,v=b-j,p=(m,n)=>{const q=4*(n*mw+m);return(D[q]*256+D[q+1])/65535};return(p(i,j)*(1-u)+p(i+1,j)*u)*(1-v)+(p(i,j+1)*(1-u)+p(i+1,j+1)*u)*v};
+const l2=document.createElement('canvas');l2.width=W;l2.height=H;const y=l2.getContext('2d'),q=d3.geoPath(P,y);y.fillStyle='#fff';F.forEach(f=>{y.beginPath();q(f);y.fill()});const M=y.getImageData(0,0,W,H).data;
+let s=3;const rn=()=>(s=s*16807%2147483647)/2147483647,n=(i,j)=>Math.sin(i*.0044+Math.sin(j*.0068)*2)*Math.cos(j*.0052+Math.sin(i*.0028)*2)*.7+Math.sin(i*.013+j*.009+Math.sin(j*.011)*2)*.3;
+const I=x.createImageData(W,H),d=I.data;for(let j=0;j<H;j++)for(let i=0;i<W;i++){const o=4*(j*W+i),t=n(i,j)*10+(rn()-.5)*15;let r,G,b;if(M[o+3]>120){const a=mx(i),e=my(j),sh=Math.max(-62,Math.min(48,(at(a+1,e+1)-at(a-1,e-1))*1500));r=234+t+sh;G=210+t+sh;b=160+t+sh*.85}else{r=184+t;G=171+t;b=133+t}d[o]=r;d[o+1]=G;d[o+2]=b;d[o+3]=255}x.putImageData(I,0,0);
+// papel dobrado
+[1200,2400,3600].forEach(X=>{const v=x.createLinearGradient(X-46,0,X+46,0);v.addColorStop(0,'rgba(60,30,10,0)');v.addColorStop(.48,'rgba(60,30,10,.2)');v.addColorStop(.52,'rgba(255,240,205,.32)');v.addColorStop(1,'rgba(255,240,205,0)');x.fillStyle=v;x.fillRect(X-46,0,92,H)});[900,1800].forEach(Y=>{const v=x.createLinearGradient(0,Y-46,0,Y+46);v.addColorStop(0,'rgba(60,30,10,0)');v.addColorStop(.48,'rgba(60,30,10,.2)');v.addColorStop(.52,'rgba(255,240,205,.32)');v.addColorStop(1,'rgba(255,240,205,0)');x.fillStyle=v;x.fillRect(0,Y-46,W,92)});
+x.globalAlpha=.24;x.beginPath();g(d3.geoGraticule().step([10,10])());x.strokeStyle='#5b3a1a';x.lineWidth=3;x.stroke();for(let z=6;z>0;z--){x.globalAlpha=.075;F.forEach(f=>dr(f,0,'#5b3a1a',z*17))}x.globalAlpha=1;
+x.globalCompositeOperation='multiply';dr(BR,'#a7bb62');const C={AR:'#dbb378',BO:'#d49463',PE:'#dfc278',CO:'#cf9c68',VE:'#c98a60',PY:'#c79c74',UY:'#dfc688',CL:'#cd9270',EC:'#d3a872',GY:'#d8b47c',SR:'#cc9a6a',CU:'#d08f62',MX:'#dcb877',US:'#c9a06e'};F.forEach(f=>C[iso(f)]&&dr(f,C[iso(f)]));x.globalCompositeOperation='source-over';
+F.forEach(f=>dr(f,0,'#4a2c12',5));dr(BR,0,'#2e1807',15);dr(BR,0,'#f3dfae',3);
+// rosa dos ventos
+x.save();x.translate(4130,2130);x.globalAlpha=.8;x.strokeStyle='#4a2c12';x.lineWidth=6;[215,188].forEach(r=>{x.beginPath();x.arc(0,0,r,0,7);x.stroke()});for(let a=0;a<8;a++){x.save();x.rotate(a*Math.PI/4);const L=a%2?165:290,w=a%2?26:40;x.beginPath();x.moveTo(0,-L);x.lineTo(w,-w);x.lineTo(0,0);x.fillStyle='#4a2c12';x.fill();x.beginPath();x.moveTo(0,-L);x.lineTo(-w,-w);x.lineTo(0,0);x.fillStyle=a?'#ecd7a4':'#b3121f';x.fill();x.lineWidth=4;x.stroke();x.restore()}x.restore();
+const o={};for(const[k,v]of Object.entries({BRASILIA:[-47.9,-15.8],BRASIL:[-52.5,-9],RIO:[-43.2,-22.9],SP:[-46.6,-23.5],POA:[-51.2,-30],RECIFE:[-34.9,-8],BELEM:[-48.5,-1.4],MANAUS:[-60,-3.1],AR:[-65,-35],BO:[-64.5,-17],PE:[-75.2,-9.8],CO:[-73,4],VE:[-66,7.3],PY:[-58.6,-23.2],UY:[-56,-32.8],CL:[-71,-28],EC:[-78.4,-1.5],GY:[-58.9,4.9]}))o[k]=P(v).map(Math.round);
+console.log(JSON.stringify(o));window.READY=1})()
+</script>

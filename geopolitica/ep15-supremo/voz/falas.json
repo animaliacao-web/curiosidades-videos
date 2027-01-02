@@ -1,0 +1,123 @@
+{
+"car": [
+{
+"t": "Tropa! Um ministro do Supremo mandou uma coisa, e outro ministro mandou desfazer, porra!",
+"a": 0,
+"b": 6.36
+},
+{
+"t": "Caralho! Supremo contra Supremo?! E quem é o juiz dessa luta?!",
+"a": 6.71,
+"b": 11.33
+},
+{
+"t": "Ué, por quê?",
+"a": 11.85,
+"b": 12.73
+},
+{
+"t": "Puta merda! Apertou o botão de desfazer no colega!",
+"a": 13.16,
+"b": 16.83
+},
+{
+"t": "Para, porra! Tô mais perdido que cachorro em mudança!",
+"a": 17.46,
+"b": 20.08
+},
+{
+"t": "E quem ganhou?",
+"a": 20.46,
+"b": 21.29
+},
+{
+"t": "Peraí! Precisa de regra pra isso?!",
+"a": 21.62,
+"b": 23.92
+},
+{
+"t": "Lá em casa é igual! Minha mãe proíbe e meu pai libera!",
+"a": 24.25,
+"b": 27.38
+},
+{
+"t": "A vó.",
+"a": 27.73,
+"b": 28.27
+},
+{
+"t": "E você? Um ministro pode derrubar a ordem do outro? Comenta aí!",
+"a": 28.57,
+"b": 32.37
+}
+],
+"pom": [
+{
+"t": "No mesmo dia. Sobre o mesmo diploma.",
+"a": 0,
+"b": 2.88
+},
+{
+"t": "Deltan Dallagnol foi eleito senador pelo Paraná. Flávio Dino mandou segurar o diploma dele.",
+"a": 3.56,
+"b": 8.93
+},
+{
+"t": "A Justiça Eleitoral ainda julga se ele podia ser candidato. A maioria já votou que não.",
+"a": 9.77,
+"b": 14.06
+},
+{
+"t": "Aí o Luiz Fux derrubou a ordem do Dino. No mesmo dia.",
+"a": 15.02,
+"b": 18.71
+},
+{
+"t": "Depois, a turma do Dino ficou com o Dino. E o Fux mandou o diploma valer de novo.",
+"a": 19.57,
+"b": 24.26
+},
+{
+"t": "Dino queria esperar o fim do julgamento. Fux diz que diploma é assunto da Justiça Eleitoral, não do Dino.",
+"a": 25.16,
+"b": 31.49
+},
+{
+"t": "Por enquanto, o diploma tá valendo.",
+"a": 32.96,
+"b": 34.61
+},
+{
+"t": "Agora o presidente do Supremo, Edson Fachin, propôs uma regra. Ministro sozinho não derruba ordem de outro.",
+"a": 35.41,
+"b": 41.76
+},
+{
+"t": "Gilmar Mendes já tinha proposto parecido. Tá dois a um, e parado.",
+"a": 42.63,
+"b": 46.97
+},
+{
+"t": "E quem decide?",
+"a": 48.11,
+"b": 48.95
+}
+],
+"cri": [
+{
+"t": "CALMA! Um ministro pediu mais tempo! O julgamento não acabou!",
+"a": 0,
+"b": 4.8
+},
+{
+"t": "FATO! Mas a palavra final é da Justiça Eleitoral!",
+"a": 5.21,
+"b": 9.51
+},
+{
+"t": "CALMA! A proposta nova nem tem data pra ser votada!",
+"a": 9.96,
+"b": 14.27
+}
+]
+}

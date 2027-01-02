@@ -1,0 +1,113 @@
+{
+"car": [
+{
+"t": "Tropa! O governador botou o pai, a esposa e o primo no governo!",
+"a": 0.06,
+"b": 4.97
+},
+{
+"t": "Caralho! Isso é governo ou almoço de domingo?!",
+"a": 5.23,
+"b": 8.49
+},
+{
+"t": "Puta merda! E o cachorro da família, ninguém chama?!",
+"a": 8.78,
+"b": 11.99
+},
+{
+"t": "Gêmeo?! E como vão saber quem é o governador?!",
+"a": 12.27,
+"b": 15.38
+},
+{
+"t": "Mas pode botar parente, porra?",
+"a": 15.67,
+"b": 17.48
+},
+{
+"t": "Então prende todo mundo!",
+"a": 17.73,
+"b": 19.31
+},
+{
+"t": "Cinco a três? E quem fez os gols?!",
+"a": 19.57,
+"b": 21.99
+},
+{
+"t": "Vou montar meu governo! Minha mãe na Ração, meu tio no Osso e minha prima no Sofá!",
+"a": 22.23,
+"b": 27.41
+},
+{
+"t": "E você? Se fosse governador, chamava a família ou não chamava nem a pau? Comenta aí!",
+"a": 27.73,
+"b": 32.54
+}
+],
+"pom": [
+{
+"t": "Em Sergipe. O pai na Casa Civil, a esposa na Assistência Social e o primo na Saúde.",
+"a": 0,
+"b": 5.9
+},
+{
+"t": "E não é só lá. No Paraná, Sergio Moro escolheu a esposa pra cuidar da área social.",
+"a": 6.69,
+"b": 12.08
+},
+{
+"t": "O cachorro não tem currículo.",
+"a": 12.79,
+"b": 14.72
+},
+{
+"t": "Em Minas, Cleitinho convidou o irmão gêmeo. Pra uma secretaria anticorrupção.",
+"a": 15.32,
+"b": 21.43
+},
+{
+"t": "Nem precisou. O irmão recusou. Disse que vai ser deputado em Brasília.",
+"a": 21.85,
+"b": 26.23
+},
+{
+"t": "Em cargo comum, não. O Supremo proíbe desde dois mil e oito. Chama nepotismo.",
+"a": 26.76,
+"b": 31.65
+},
+{
+"t": "Não. Secretário é cargo político. Hoje, só ser parente não torna ilegal.",
+"a": 32.06,
+"b": 37.3
+},
+{
+"t": "E o Supremo tá julgando isso de novo. Até agora, cinco a três pra continuar podendo.",
+"a": 37.83,
+"b": 42.84
+},
+{
+"t": "Os ministros. Faltam dois votos. Moro diz que a esposa tem experiência na área. O governo de Sergipe não respondeu à imprensa.",
+"a": 43.33,
+"b": 51.21
+}
+],
+"cri": [
+{
+"t": "CALMA! Essa secretaria nem existe ainda! Precisa passar pela Assembleia!",
+"a": 0,
+"b": 6.47
+},
+{
+"t": "FATO! Mas se tiver fraude ou parente sem preparo, dá pra contestar!",
+"a": 7.23,
+"b": 13.84
+},
+{
+"t": "NEGADO!",
+"a": 14.99,
+"b": 16.01
+}
+]
+}
